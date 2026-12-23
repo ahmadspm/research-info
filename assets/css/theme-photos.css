@@ -1,0 +1,20 @@
+/* Photographic theme headers, used on research, engagement, innovation and teaching pages. */
+.photo-theme-header { background: #fff; border-bottom: 1px solid #dce6ef; padding: 1.15rem 0 .7rem; }
+.photo-theme-grid { display: grid; gap: .9rem; align-items: stretch; }
+.photo-theme-grid-four { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.photo-theme-grid-six { grid-template-columns: repeat(6,minmax(0,1fr)); }
+.photo-theme-card { display: flex; flex-direction: column; min-width: 0; min-height: 100%; color: #173f68; background: #f7fafc; border: 1px solid #dbe5ee; overflow: hidden; border-radius: .55rem; text-decoration: none; transition: border-color .15s ease, box-shadow .15s ease; }
+.photo-theme-card img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; display: block; }
+.photo-theme-card span { min-height: 2.8rem; display: flex; flex: 1; justify-content: center; align-items: center; padding: .55rem .45rem; color: #173f68; font-size: .84rem; font-weight: 650; line-height: 1.25; text-align: center; }
+.photo-theme-card:hover, .photo-theme-card:focus-visible { border-color: #3e79a9; box-shadow: 0 3px 15px rgba(20,47,80,.12); }
+.photo-theme-card:focus-visible { outline: 2px solid #173f68; outline-offset: 3px; }
+.photo-theme-credits { text-align: right; font-size: .72rem; line-height: 1.4; color: #60758a; margin-top: .55rem; }
+.photo-theme-credits summary { cursor: pointer; display: inline-block; }
+.photo-theme-credits summary:hover { text-decoration: underline; }
+.photo-theme-credits ul { text-align: left; padding-left: 1.25rem; margin: .65rem 0 .3rem; }
+.photo-theme-credits li { margin: .25rem 0; }
+.photo-theme-credits a { color: #285f8d; }
+.research-focus-card[id], .discovery-card[id], main h2[id] { scroll-margin-top: 1.25rem; }
+@media(max-width: 960px) { .photo-theme-grid-six { grid-template-columns: repeat(3,minmax(0,1fr)); } .photo-theme-grid-four { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media(max-width: 660px) { .photo-theme-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem; } .photo-theme-card span { font-size: .82rem; } .photo-theme-header { padding-top: .8rem; } }
+@media(prefers-reduced-motion: reduce) { .photo-theme-card { transition: none; } }
