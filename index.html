@@ -137,4 +137,147 @@
     </nav>
   </footer>
 </body>
+</html>  <style>
+/* Homepage-only editorial layout; the other portfolio pages retain their existing design. */
+.home-page { background:#fff; color:#334155; }
+.home-page .container { max-width:1080px; }
+.home-page .main-header .container { max-width:1180px; }
+.home-page .main-header { box-shadow:none; }
+.home-page main { padding-bottom:2rem; }
+.profile-intro { display:grid; grid-template-columns:minmax(0,1fr) 184px; gap:clamp(1.5rem,5vw,4rem); align-items:center; padding-block:clamp(2.2rem,5vw,4.2rem) 2rem; }
+.profile-identity { min-width:0; }
+.profile-identity h1 { font-size:clamp(2.35rem,5vw,3.55rem); line-height:1.08; letter-spacing:-.045em; margin:0 0 .45rem; color:#102542; font-weight:750; }
+.profile-role { margin:0; font-size:clamp(1rem,1.7vw,1.15rem); line-height:1.5; font-weight:650; color:#193e68; }
+.profile-affiliation { margin:.35rem 0 1.35rem; color:#586778; font-size:.96rem; line-height:1.5; }
+.profile-affiliation a { color:inherit; }
+.profile-vision { margin:0 0 .55rem; font-size:clamp(1.25rem,2.4vw,1.65rem); line-height:1.35; font-weight:700; letter-spacing:-.02em; color:#142f51; }
+.profile-description { font-size:1.02rem; line-height:1.7; margin:0; max-width:68ch; color:#45566a; }
+.profile-portrait { margin:0; align-self:start; }
+.profile-portrait img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:12px; border:1px solid #e2e8ef; }
+.profile-links { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem 1rem; margin-top:1.15rem; font-size:.92rem; }
+.profile-links a { color:#164c86; font-weight:650; text-decoration:none; line-height:1.55; }
+.profile-links a:hover,.profile-links a:focus-visible { text-decoration:underline; }
+.profile-links .profile-primary { display:inline-block; padding:.55rem .95rem; border-radius:6px; background:#133e70; color:white; }
+.profile-links .profile-primary:hover,.profile-links .profile-primary:focus-visible { background:#09294e; color:white; }
+.home-page .home-impact { padding:.9rem 0; border:0; border-top:1px solid #dfe7ef; border-bottom:1px solid #dfe7ef; border-radius:0; background:#fff; }
+.home-page .home-impact-item { padding:.25rem 1rem; border-color:#e0e7ef; }
+.home-page .home-impact-item:first-child { padding-left:0; }
+.home-page .home-impact-item strong { font-size:clamp(1.35rem,2.4vw,1.75rem); font-weight:700; }
+.home-page .home-impact-item span { font-size:.88rem; line-height:1.4; }
+.editorial-section { padding-block:2.25rem 1.8rem; border-bottom:1px solid #dfe7ef; }
+.editorial-heading { display:flex; justify-content:space-between; gap:.75rem 1.5rem; flex-wrap:wrap; align-items:baseline; margin-bottom:1.15rem; }
+.editorial-heading h2 { margin:0; font-size:clamp(1.5rem,2.6vw,1.95rem); letter-spacing:-.025em; line-height:1.22; color:#102542; }
+.editorial-heading>a { font-size:.92rem; font-weight:650; text-decoration:none; }
+.editorial-heading>a:hover { text-decoration:underline; }
+.themes-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.45rem 2.6rem; }
+.theme-item { border-left:2px solid #9ebbd5; padding-left:1rem; min-width:0; }
+.theme-item h3 { margin:0 0 .38rem; font-size:1.14rem; line-height:1.4; letter-spacing:-.012em; }
+.theme-item h3 a { color:#173e6b; text-decoration:none; }
+.theme-item h3 a:hover,.theme-item h3 a:focus-visible { text-decoration:underline; }
+.theme-item p { font-size:.96rem; color:#516173; line-height:1.6; margin:0; }
+.selected-work { display:grid; gap:0; }
+.work-row { display:grid; grid-template-columns:200px minmax(0,1fr); align-items:center; gap:1.35rem; padding:1.15rem 0; border-top:1px solid #e4eaf0; }
+.work-row:first-child { border-top:0; padding-top:0; }
+.work-row:last-child { padding-bottom:0; }
+.work-row img { width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; display:block; background:#f3f6f9; border-radius:5px; border:1px solid #e1e8f0; }
+.work-row .work-meta { margin:0 0 .35rem; color:#5f6d80; font-size:.82rem; line-height:1.4; }
+.work-row h3 { margin:0 0 .35rem; font-size:1.12rem; line-height:1.38; }
+.work-row h3 a { text-decoration:none; color:#173e6b; }
+.work-row h3 a:hover,.work-row h3 a:focus-visible { text-decoration:underline; }
+.work-row p { margin:0; font-size:.95rem; line-height:1.6; color:#516173; }
+.work-links { display:flex; gap:1rem; flex-wrap:wrap; margin-top:.45rem; font-size:.88rem; font-weight:650; }
+.opportunity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+.opportunity-grid h3 { margin:0 0 .4rem; font-size:1.08rem; }
+.opportunity-grid p { margin:0 0 .55rem; color:#516173; font-size:.95rem; line-height:1.55; }
+.opportunity-grid a { font-size:.91rem; font-weight:650; }
+.home-page .home-footer { border-top:0; }
+@media(max-width:760px) {
+ .profile-intro { grid-template-columns:minmax(0,1fr) 130px; gap:1.25rem; padding-top:2rem; }
+ .themes-grid { gap:1.25rem 1.5rem; }
+ .work-row { grid-template-columns:150px minmax(0,1fr); gap:1rem; }
+ .opportunity-grid { grid-template-columns:1fr; gap:1.25rem; }
+}
+@media(max-width:540px) {
+ .profile-intro { grid-template-columns:1fr; gap:1rem; padding-block:1.65rem; }
+ .profile-portrait { grid-row:1; width:112px; }
+ .profile-identity h1 { font-size:2.45rem; }
+ .home-page .home-impact { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 0; }
+ .home-page .home-impact-item:nth-child(odd) { padding-left:0; }
+ .home-page .home-impact-item:nth-child(2n) { border-right:0; }
+ .themes-grid { grid-template-columns:1fr; gap:1.2rem; }
+ .editorial-section { padding-block:1.75rem 1.45rem; }
+ .work-row { grid-template-columns:1fr; gap:.8rem; }
+ .work-row img { max-width:260px; }
+ .profile-links { gap:.5rem .8rem; }
+}
+  </style>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="main-header"><nav class="container" aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="pages/research.html">Research</a><a href="pages/publications.html">Publications</a><a href="pages/grants.html">Grants</a><a href="pages/engagement.html">Engagement</a><a href="pages/innovation.html">Innovation</a><a href="pages/teaching.html">Academics</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a></nav></header>
+  <main id="main">
+    <section class="container profile-intro" aria-labelledby="home-title">
+      <div class="profile-identity">
+        <h1 id="home-title">Dr Ahmad Mohsin</h1>
+        <p class="profile-role">Senior Research Fellow · Academic Scientist &amp; Industry Fellow</p>
+        <p class="profile-affiliation">Centre for Securing Digital Futures · <a href="https://www.ecu.edu.au/schools/science/staff/profiles/research-staff/post-doctoral-research-fellows/dr-ahmad-mohsin">Edith Cowan University</a>, Australia</p>
+        <p class="profile-vision">Research for secure, resilient and trustworthy systems</p>
+        <p class="profile-description">My research connects systems engineering, trustworthy AI, cybersecurity and digital twins to design, secure and evaluate complex systems. I work with academic, industry and government partners to advance the resilience of critical infrastructure and dependable AI-enabled operations.</p>
+        <nav class="profile-links" aria-label="Profile and research links">
+          <a class="profile-primary" href="pages/research.html">Explore research</a>
+          <a href="https://scholar.google.com/citations?user=t8exO3cAAAAJ">Google Scholar</a>
+          <a href="https://orcid.org/0000-0001-9023-0851">ORCID</a>
+          <a href="https://github.com/ahmadspm">GitHub</a>
+          <a href="pages/contact.html">Contact</a>
+        </nav>
+      </div>
+      <figure class="profile-portrait"><img src="assets/images/profile/ahmad-mohsin.jpg" alt="Portrait of Dr Ahmad Mohsin" width="300" height="300" fetchpriority="high"></figure>
+    </section>
+
+    <section class="container home-impact" aria-label="Research at a glance">
+      <div class="home-impact-item"><strong>800+</strong><span>Citations</span></div>
+      <div class="home-impact-item"><strong>40</strong><span>Publications</span></div>
+      <div class="home-impact-item"><strong>6</strong><span>PhD research projects</span></div>
+      <div class="home-impact-item"><strong>AUD $749K+</strong><span>Listed project funding</span></div>
+    </section>
+
+    <section class="container editorial-section" aria-labelledby="focus-title">
+      <div class="editorial-heading"><h2 id="focus-title">Research themes</h2><a href="pages/research.html">All research areas →</a></div>
+      <div class="themes-grid">
+        <article class="theme-item"><h3><a href="pages/research.html#ai-governance">Trustworthy AI &amp; Governed Autonomy</a></h3><p>Investigating AI safety, security, governance and assurance for AI agents that operate within defined authority and dependable safeguards.</p></article>
+        <article class="theme-item"><h3><a href="pages/research.html#critical-infrastructure">Critical Infrastructure &amp; Cybersecurity</a></h3><p>Engineering resilient cyber-physical systems across energy, manufacturing, transport and other operational technology environments.</p></article>
+        <article class="theme-item"><h3><a href="pages/innovation.html#secure-digital-twins">AI-Enabled Digital Twins</a></h3><p>Developing digital twins that integrate system modelling, domain knowledge and AI agents for threat reasoning, simulation and security evaluation.</p></article>
+        <article class="theme-item"><h3><a href="pages/research.html#human-ai-collaboration">Human–AI Collaboration &amp; Cyber Defence</a></h3><p>Designing trustworthy human–AI teaming, explainable cybersecurity analytics and oversight for security operations.</p></article>
+      </div>
+    </section>
+
+    <section class="container editorial-section" aria-labelledby="work-title">
+      <div class="editorial-heading"><h2 id="work-title">Selected research</h2><a href="pages/publications.html">All publications →</a></div>
+      <div class="selected-work">
+        <article class="work-row"><a href="papers/human-ai-collaboration-security-operations-centers.html" aria-label="Read research summary: A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy"><img src="assets/images/thumbnails/human-ai-soc-simple.webp" alt="" width="1100" height="619" loading="lazy"></a><div><p class="work-meta">ACM Transactions on Internet Technology · 2026</p><h3><a href="papers/human-ai-collaboration-security-operations-centers.html">A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy</a></h3><p>A structured framework for calibrating AI autonomy and human oversight in security operations.</p><div class="work-links"><a href="https://doi.org/10.1145/3837073">Published article</a></div></div></article>
+        <article class="work-row"><a href="papers/bridg-ics-knowledge-graphs-threat-analytics.html" aria-label="Read research summary: BRIDG-ICS: AI-grounded Knowledge Graphs for Intelligent Threat Analytics"><img src="assets/images/thumbnails/bridg-ics-simple.webp" alt="" width="1100" height="619" loading="lazy"></a><div><p class="work-meta">Cybersecurity, Springer Nature · 2026</p><h3><a href="papers/bridg-ics-knowledge-graphs-threat-analytics.html">BRIDG-ICS: AI-grounded Knowledge Graphs for Intelligent Threat Analytics</a></h3><p>Industrial knowledge graphs connect assets, vulnerabilities and adversarial behaviour to support context-aware threat analysis.</p><div class="work-links"><a href="https://doi.org/10.1186/s42400-026-00597-0">Published article</a></div></div></article>
+        <article class="work-row"><a href="papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html" aria-label="Read research summary: CyberAlly: LLMs and Knowledge Graphs to Empower Cyber Defenders"><img src="assets/images/thumbnails/cyberally-simple.webp" alt="" width="1100" height="619" loading="lazy"></a><div><p class="work-meta">ACM WWW Conference Companion · 2025</p><h3><a href="papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html">CyberAlly: LLMs and Knowledge Graphs to Empower Cyber Defenders</a></h3><p>Combining language models and connected evidence to support security analysts.</p></div></article>
+      </div>
+    </section>
+
+    <section class="container editorial-section" aria-labelledby="connect-title">
+      <div class="editorial-heading"><h2 id="connect-title">Collaboration &amp; academic work</h2></div>
+      <div class="opportunity-grid">
+        <article><h3>Research partnerships</h3><p>Joint projects, applied cybersecurity research and funding opportunities.</p><a href="pages/grants.html">Projects and funding →</a></article>
+        <article><h3>Industry &amp; innovation</h3><p>Applied R&amp;D, pilot evaluation, demonstrations and industry engagement.</p><a href="pages/innovation.html">Innovation</a> · <a href="pages/engagement.html">Engagement</a></article>
+        <article><h3>Teaching &amp; supervision</h3><p>Academic teaching, professional workshops and HDR research supervision.</p><a href="pages/teaching.html">Academic activities →</a></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container home-footer">
+    <p>© Dr Ahmad Mohsin</p>
+    <nav aria-label="Research profiles">
+      <a href="https://scholar.google.com/citations?user=t8exO3cAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0001-9023-0851">ORCID</a>
+      <a href="https://www.researchgate.net/profile/Ahmad-Mohsin-2">ResearchGate</a>
+      <a href="https://github.com/ahmadspm">GitHub</a>
+    </nav>
+  </footer>
+</body>
 </html>
