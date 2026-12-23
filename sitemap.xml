@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ahmadspm.github.io/research-info/</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/research.html</loc></url>
-  <url><loc>https://ahmadspm.github.io/research-info/pages/publications.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://ahmadspm.github.io/research-info/pages/publications.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/grants.html</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/engagement.html</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/innovation.html</loc></url>
@@ -36,10 +36,26 @@
   <url><loc>https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://ahmadspm.github.io/research-info/pages/teaching.html</loc><lastmod>2026-11-24</lastmod></url></urlset>
+<url><loc>https://ahmadspm.github.io/research-info/pages/teaching.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html</loc><lastmod>2026-12-23</lastmod></url>
+
+  <url><loc>https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html</loc><lastmod>2026-12-23</lastmod></url>
+</urlset>
