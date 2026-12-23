@@ -1,0 +1,22 @@
+/* Shared research portfolio footer */
+footer.portfolio-footer.container {
+  box-sizing: border-box; margin: 2rem auto 0; padding: 1.5rem 1.2rem 1.1rem;
+  background: #f6f9fc; border: 1px solid #dbe5ee; border-radius: .75rem .75rem 0 0;
+  color: #52657a; font-size: .91rem; line-height: 1.4; text-align: center; display: block;
+}
+.portfolio-footer .pf-section { margin: 0; padding: .8rem 0; }
+.portfolio-footer .pf-section + .pf-section { border-top: 1px solid #dbe5ee; }
+.portfolio-footer .pf-title { font-size: .82rem; font-weight: 700; letter-spacing: .045em; text-transform: uppercase; color: #254563; margin: 0 0 .7rem; }
+.portfolio-footer .pf-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .55rem .8rem; }
+.portfolio-footer .pf-links a { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 42px; margin: 0; border: 1px solid transparent; padding: .42rem .7rem; border-radius: .45rem; background: #fff; color: #234c74; text-decoration: none; font-weight: 600; }
+.portfolio-footer .pf-publishers a { width: 154px; min-height: 64px; border-color: #e1e8f0; }
+.portfolio-footer .pf-publishers img { display: block; width: 130px; height: 46px; max-width: 100%; object-fit: contain; }
+.portfolio-footer .pf-funders a { border-color: #e1e8f0; }
+.portfolio-footer .pf-profiles a { border-color: #e1e8f0; }
+.portfolio-footer .pf-profiles svg { flex: none; display: block; width: 22px; height: 22px; }
+.portfolio-footer .pf-links a:hover, .portfolio-footer .pf-links a:focus-visible { border-color: #6594bc; background: #edf5fd; text-decoration: none; }
+.portfolio-footer .pf-links a:focus-visible { outline: 2px solid #245a89; outline-offset: 3px; }
+.portfolio-footer .pf-note { margin: .6rem 0 0; font-size: .78rem; }
+.portfolio-footer .pf-bottom { border-top: 1px solid #dbe5ee; padding-top: .8rem; margin: .4rem 0 0; font-size: .83rem; }
+.portfolio-footer .pf-bottom a { color: #234c74; }
+@media (max-width: 560px) { footer.portfolio-footer.container { padding: 1rem .65rem; } .portfolio-footer .pf-links { gap: .45rem; } .portfolio-footer .pf-publishers a { width: calc(50% - .45rem); max-width: 154px; } .portfolio-footer .pf-profiles a { font-size: .82rem; padding: .4rem .55rem; } }
