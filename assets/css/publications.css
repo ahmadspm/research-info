@@ -33,3 +33,17 @@
   .publication-main p { font-size: .95rem; }
   .category-heading { margin-top: 2.5rem; }
 }
+
+/* Publisher and repository marks are used as links to their respective websites. */
+.publication-logos { background: #fff; border-bottom: 1px solid #dce6ef; padding: 1.25rem 0 1.15rem; }
+.publication-logos h2 { font-size: .85rem; color: #486078; font-weight: 650; letter-spacing: .025em; text-align: center; margin: 0 0 .8rem; }
+.publisher-logo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; gap: .85rem 1.75rem; }
+.publisher-logo-grid a, .repository-logo-grid a { display: flex; min-width: 0; align-items: center; justify-content: center; height: 66px; padding: 6px 10px; border-radius: 6px; text-decoration: none; }
+.publisher-logo-grid img, .repository-logo-grid img { width: 100%; height: 100%; max-width: 205px; object-fit: contain; display: block; }
+.publisher-text { font-size: .9rem; color: #30475e; font-weight: 650; text-align: center; }
+.publisher-logo-grid a:focus-visible, .repository-logo-grid a:focus-visible { outline: 2px solid #173f68; outline-offset: 4px; }
+.repository-logos { border-top: 1px solid #e4ebf1; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1rem; padding-top: .9rem; }
+.repository-logos h2 { margin: 0; }
+.repository-logo-grid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .8rem 1.2rem; }
+.repository-logo-grid a { width: 108px; height: 44px; padding: 4px 8px; }
+@media (max-width: 650px) { .publisher-logo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; } .publisher-logo-grid a { height: 57px; } .repository-logos { flex-direction: column; } .repository-logo-grid { gap: .4rem; } .repository-logo-grid a { width: 88px; } }
