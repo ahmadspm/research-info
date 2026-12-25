@@ -1,0 +1,460 @@
+[
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+    "name": "Constituent System Design: A Software Architecture Approach",
+    "description": "A software architecture approach addresses the design of constituent systems within a larger system of systems.",
+    "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Paulo Gabriel Teixeira"
+      },
+      {
+        "@type": "Person",
+        "name": "Bruno Gabriel Araujo Lebtag"
+      },
+      {
+        "@type": "Person",
+        "name": "Rodrigo Pereira dos Santos"
+      },
+      {
+        "@type": "Person",
+        "name": "Juliana Fernandes"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Mohamad Kassab"
+      },
+      {
+        "@type": "Person",
+        "name": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Constituent System Design: A Software Architecture Approach",
+    "datePublished": "2020-03",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2020 IEEE International Conference on Software Architecture Companion (ICSA-C)"
+    },
+    "identifier": "https://doi.org/10.1109/icsa-c50368.2020.00045",
+    "sameAs": "https://doi.org/10.1109/icsa-c50368.2020.00045",
+    "pageStart": "218",
+    "pageEnd": "225",
+    "keywords": [
+      "Constituent Systems",
+      "Software Architecture",
+      "Systems-of-Systems Design"
+    ],
+    "recordType": "Conference paper · 2020"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+    "name": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
+    "description": "A taxonomy organizes modeling approaches for dynamic systems-of-systems architecture and identifies research gaps.",
+    "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      },
+      {
+        "@type": "Person",
+        "name": "Syed M.S. Islam"
+      },
+      {
+        "@type": "Person",
+        "name": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
+    "datePublished": "2019-05",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2019 14th Annual Conference System of Systems Engineering (SoSE)"
+    },
+    "identifier": "https://doi.org/10.1109/sysose.2019.8753877",
+    "sameAs": "https://doi.org/10.1109/sysose.2019.8753877",
+    "pageStart": "49",
+    "pageEnd": "56",
+    "keywords": [
+      "Dynamic Architecture Modeling",
+      "Systems-of-Systems Taxonomy",
+      "Adaptive Systems"
+    ],
+    "recordType": "Conference paper · 2019"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+    "name": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
+    "description": "A measurement framework quantifies fault tolerance in web-centric mobile applications.",
+    "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Syed Irfan Raza Naqvi"
+      },
+      {
+        "@type": "Person",
+        "name": "Aman Ullah Khan"
+      },
+      {
+        "@type": "Person",
+        "name": "Tariq Naeem"
+      },
+      {
+        "@type": "Person",
+        "name": "Muhammad Ali AsadUllah"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
+    "datePublished": "2017-04",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2017 International Conference on Communication Technologies (ComTech)"
+    },
+    "identifier": "https://doi.org/10.1109/comtech.2017.8065752",
+    "sameAs": "https://doi.org/10.1109/comtech.2017.8065752",
+    "pageStart": "65",
+    "pageEnd": "71",
+    "keywords": [
+      "Fault-Tolerance Metrics",
+      "Mobile Application Reliability",
+      "Dependability"
+    ],
+    "recordType": "Conference paper · 2017"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+    "name": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
+    "description": "Rule-based runtime inspection detects malicious code in SOAP messages during service communication.",
+    "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Sundas Asghar"
+      },
+      {
+        "@type": "Person",
+        "name": "Tariq Naeem"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
+    "datePublished": "2016-12",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2016 19th International Multi-Topic Conference (INMIC)"
+    },
+    "identifier": "https://doi.org/10.1109/inmic.2016.7840097",
+    "sameAs": "https://doi.org/10.1109/inmic.2016.7840097",
+    "pageStart": "1",
+    "pageEnd": "10",
+    "keywords": [
+      "SOAP Message Security",
+      "Rule-Based Detection",
+      "Runtime Web Service Protection"
+    ],
+    "recordType": "Conference paper · 2016"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+    "name": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
+    "description": "A rule-based multicriteria method supports selection among software-as-a-service application architectures.",
+    "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Falak Nawaz"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Syda Fatima"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
+    "datePublished": "2015",
+    "isPartOf": {
+      "@type": "Book",
+      "name": "IFIP Advances in Information and Communication Technology",
+      "isbn": "9783319252605"
+    },
+    "identifier": "https://doi.org/10.1007/978-3-319-25261-2_12",
+    "sameAs": "https://doi.org/10.1007/978-3-319-25261-2_12",
+    "pageStart": "129",
+    "pageEnd": "138",
+    "keywords": [
+      "SaaS Architecture Selection",
+      "Multicriteria Decision-Making",
+      "Cloud Architecture"
+    ],
+    "recordType": "Conference paper · 2015"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+    "name": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
+    "description": "A comparison of Solaris and Linux thread models examines the transition from M:N to 1:1 threading semantics.",
+    "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Syed Irfan Raza"
+      },
+      {
+        "@type": "Person",
+        "name": "Syda Fatima"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
+    "datePublished": "2014",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "First International Conference on Modern Communication & Computing Technologies"
+    },
+    "keywords": [
+      "Thread Model Semantics",
+      "Multicore Concurrency",
+      "Solaris and Linux"
+    ],
+    "recordType": "Conference paper · 2014"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "name": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Muhammad Summair Raza"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      }
+    ],
+    "datePublished": "2014",
+    "description": "Proposes a lightweight approach to representing nonfunctional requirements in software design artifacts early in development.",
+    "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+    "identifier": "https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework",
+    "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
+    "keywords": [
+      "Requirements Engineering",
+      "Nonfunctional Requirements",
+      "Software Design"
+    ],
+    "recordType": "Conference paper · 2014"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+    "name": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
+    "description": "An integration approach addresses semantic mismatch among commercial off-the-shelf software components.",
+    "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Muhammad Summair Raza"
+      },
+      {
+        "@type": "Person",
+        "name": "Shafqat Hussain Majoka"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
+    "datePublished": "2010-12-21",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Proceedings of the 8th International Conference on Frontiers of Information Technology"
+    },
+    "identifier": "https://doi.org/10.1145/1943628.1943636",
+    "sameAs": "https://doi.org/10.1145/1943628.1943636",
+    "pageStart": "1",
+    "pageEnd": "9",
+    "keywords": [
+      "COTS Integration",
+      "Semantic Interoperability",
+      "Component-Based Software Engineering"
+    ],
+    "recordType": "Conference paper · 2010"
+  },
+  {
+    "@type": "Thesis",
+    "name": "A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      }
+    ],
+    "datePublished": "2021",
+    "description": "Develops a stochastic architecture modeling and analysis framework for complex systems-of-systems, integrating formal representations, model checking, and simulation-based validation.",
+    "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+    "identifier": "https://ro.ecu.edu.au/theses/2472/",
+    "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#webpage"
+    },
+    "inLanguage": "en",
+    "keywords": [
+      "Systems-of-Systems",
+      "Formal Modeling",
+      "Stochastic Verification",
+      "Modeling and Simulation"
+    ],
+    "recordType": "PhD thesis · 2021"
+  },
+  {
+    "@type": "Dataset",
+    "name": "Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Padmeswari Nandiya"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "datePublished": "2026",
+    "description": "Integrates industrial cybersecurity knowledge and machine learning resources to support threat intelligence, knowledge graph research, and AI-driven analysis of smart manufacturing environments.",
+    "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+    "identifier": "https://ro.ecu.edu.au/datasets/167/",
+    "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#webpage"
+    },
+    "inLanguage": "en",
+    "creator": [
+      {
+        "@type": "Person",
+        "name": "Padmeswari Nandiya"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "keywords": [
+      "Advanced Manufacturing",
+      "Industry 5.0",
+      "Cyber Threat Intelligence",
+      "Knowledge Graphs"
+    ],
+    "recordType": "Research dataset · 2026"
+  }
+]
