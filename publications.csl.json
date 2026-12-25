@@ -1,0 +1,1491 @@
+[
+  {
+    "id": "mohsin-output-1",
+    "type": "article-journal",
+    "title": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
+    "author": [
+      {
+        "literal": "Hira Nasir"
+      },
+      {
+        "literal": "Eiman Javed"
+      },
+      {
+        "literal": "Balawal Shabir"
+      },
+      {
+        "literal": "Zunera Jalil"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ]
+    },
+    "container-title": "International Journal of Computational Intelligence Systems",
+    "DOI": "10.1007/s44196-026-01717-x",
+    "URL": "https://doi.org/10.1007/s44196-026-01717-x",
+    "note": "Journal article · International Journal of Computational Intelligence Systems · 27 November 2026"
+  },
+  {
+    "id": "mohsin-output-2",
+    "type": "article-journal",
+    "title": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
+    "author": [
+      {
+        "literal": "Padmeswari Nandiya"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          5
+        ]
+      ]
+    },
+    "container-title": "International Journal of Information Security",
+    "volume": "25",
+    "issue": "6",
+    "DOI": "10.1007/s10207-026-01345-8",
+    "URL": "https://doi.org/10.1007/s10207-026-01345-8",
+    "note": "Journal article · 2026"
+  },
+  {
+    "id": "mohsin-output-3",
+    "type": "article-journal",
+    "title": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Seyit A. Camtepe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          1
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Internet Technology",
+    "volume": "26",
+    "issue": "4",
+    "page": "1-34",
+    "DOI": "10.1145/3837073",
+    "URL": "https://doi.org/10.1145/3837073"
+  },
+  {
+    "id": "mohsin-output-4",
+    "type": "article-journal",
+    "title": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
+    "author": [
+      {
+        "literal": "Padmeswari Nandiya"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          14
+        ]
+      ]
+    },
+    "container-title": "Cybersecurity",
+    "volume": "9",
+    "issue": "1",
+    "DOI": "10.1186/s42400-026-00597-0",
+    "URL": "https://doi.org/10.1186/s42400-026-00597-0"
+  },
+  {
+    "id": "mohsin-output-5",
+    "type": "article-journal",
+    "title": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
+    "author": [
+      {
+        "literal": "Kelvin J. Mwiga"
+      },
+      {
+        "literal": "Mussa A. Dida"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          10
+        ]
+      ]
+    },
+    "container-title": "New Generation Computing",
+    "volume": "44",
+    "issue": "2",
+    "DOI": "10.1007/s00354-026-00318-8",
+    "URL": "https://doi.org/10.1007/s00354-026-00318-8",
+    "note": "Journal article · 2026"
+  },
+  {
+    "id": "mohsin-output-6",
+    "type": "article-journal",
+    "title": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
+    "author": [
+      {
+        "literal": "Kelvin Mwiga"
+      },
+      {
+        "literal": "Mussa Dida"
+      },
+      {
+        "literal": "Leandros Maglaras"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          24
+        ]
+      ]
+    },
+    "container-title": "Sensors",
+    "volume": "26",
+    "issue": "5",
+    "page": "1421",
+    "DOI": "10.3390/s26051421",
+    "URL": "https://doi.org/10.3390/s26051421",
+    "note": "Journal article · 2026"
+  },
+  {
+    "id": "mohsin-output-7",
+    "type": "article-journal",
+    "title": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
+    "author": [
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Leandros Maglaras"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          20
+        ]
+      ]
+    },
+    "container-title": "npj Artificial Intelligence",
+    "volume": "2",
+    "issue": "1",
+    "DOI": "10.1038/s44387-025-00065-z",
+    "URL": "https://doi.org/10.1038/s44387-025-00065-z",
+    "note": "Journal article · 2026"
+  },
+  {
+    "id": "mohsin-output-8",
+    "type": "article-journal",
+    "title": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
+    "author": [
+      {
+        "literal": "Mousa Tayseer Jafar"
+      },
+      {
+        "literal": "Lu-Xing Yang"
+      },
+      {
+        "literal": "Gang Li"
+      },
+      {
+        "literal": "Robin Doss"
+      },
+      {
+        "literal": "Kon Mouzakis"
+      },
+      {
+        "literal": "Rajesh Vasa"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Ahmed Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Kristen Moore"
+      },
+      {
+        "literal": "Seyit Camtepe"
+      },
+      {
+        "literal": "Diksha Goel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    },
+    "container-title": "Information Sciences",
+    "volume": "726",
+    "page": "122753",
+    "DOI": "10.1016/j.ins.2025.122753",
+    "URL": "https://doi.org/10.1016/j.ins.2025.122753",
+    "note": "Journal article · 2026"
+  },
+  {
+    "id": "mohsin-output-9",
+    "type": "article-journal",
+    "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+    "author": [
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Asif Gill"
+      },
+      {
+        "literal": "Leandros Maglaras"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "container-title": "ICT Express",
+    "volume": "10",
+    "issue": "4",
+    "page": "935-958",
+    "DOI": "10.1016/j.icte.2024.05.007",
+    "URL": "https://doi.org/10.1016/j.icte.2024.05.007",
+    "note": "Journal article · 2024"
+  },
+  {
+    "id": "mohsin-output-10",
+    "type": "article-journal",
+    "title": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
+    "author": [
+      {
+        "literal": "Md Zubair"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Leandros Maglaras"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          7
+        ]
+      ]
+    },
+    "container-title": "Sensors",
+    "volume": "24",
+    "issue": "12",
+    "page": "3712",
+    "DOI": "10.3390/s24123712",
+    "URL": "https://doi.org/10.3390/s24123712",
+    "note": "Journal article · 2024"
+  },
+  {
+    "id": "mohsin-output-11",
+    "type": "article-journal",
+    "title": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      },
+      {
+        "literal": "Syed M. S. Islam"
+      },
+      {
+        "literal": "Muhammad Ali Babar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "IEEE Access",
+    "volume": "8",
+    "page": "177580-177603",
+    "DOI": "10.1109/access.2020.3025934",
+    "URL": "https://doi.org/10.1109/access.2020.3025934",
+    "note": "Journal article · 2020"
+  },
+  {
+    "id": "mohsin-output-12",
+    "type": "article-journal",
+    "title": "Service description languages in cloud computing: state-of-the-art and research issues",
+    "author": [
+      {
+        "literal": "Falak Nawaz"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          6
+        ]
+      ]
+    },
+    "container-title": "Service Oriented Computing and Applications",
+    "volume": "13",
+    "issue": "2",
+    "page": "109-125",
+    "DOI": "10.1007/s11761-019-00263-z",
+    "URL": "https://doi.org/10.1007/s11761-019-00263-z",
+    "note": "Journal article · 2019"
+  },
+  {
+    "id": "mohsin-output-13",
+    "type": "article-journal",
+    "title": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          24
+        ]
+      ]
+    },
+    "container-title": "Service Oriented Computing and Applications",
+    "volume": "12",
+    "issue": "3-4",
+    "page": "183-200",
+    "DOI": "10.1007/s11761-018-0245-1",
+    "URL": "https://doi.org/10.1007/s11761-018-0245-1",
+    "note": "Journal article · 2018"
+  },
+  {
+    "id": "mohsin-output-14",
+    "type": "article-journal",
+    "title": "An Automated Approach for Web Services Architectural Style Selection",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Syda Fatima"
+      },
+      {
+        "literal": "Aman Ullah Khan"
+      },
+      {
+        "literal": "Falak Nawaz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf",
+    "note": "Journal article · 2016"
+  },
+  {
+    "id": "mohsin-output-15",
+    "type": "article-journal",
+    "title": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Muhammad Imran Rafique"
+      },
+      {
+        "literal": "Sumbul Aziz Khan"
+      },
+      {
+        "literal": "Qurratulain Munir"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "International Journal of Information Technology and Electrical Engineering",
+    "URL": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+    "note": "Journal article · 2013"
+  },
+  {
+    "id": "mohsin-output-16",
+    "type": "chapter",
+    "title": "Security Risks and Privacy Challenges in Digital Twins",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "David Holmes"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Surya Nepal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Foundations of Digital Twins",
+    "page": "239-252",
+    "DOI": "10.1016/B978-0-443-43896-7.00016-9",
+    "URL": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9"
+  },
+  {
+    "id": "mohsin-output-17",
+    "type": "manuscript",
+    "title": "Efficient Phishing Website Detection with Typed Decision Models",
+    "author": [
+      {
+        "literal": "Georg Goldenits"
+      },
+      {
+        "literal": "Sebastian Raubitzek"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Andreas Ekelhart"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2612.16558",
+    "note": "Preprint · 2026"
+  },
+  {
+    "id": "mohsin-output-18",
+    "type": "manuscript",
+    "title": "Expertise capture in workplace AI",
+    "author": [
+      {
+        "literal": "Andreas Ekelhart"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2611.21456",
+    "note": "Preprint or research manuscript · 2026"
+  },
+  {
+    "id": "mohsin-output-19",
+    "type": "manuscript",
+    "title": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
+    "author": [
+      {
+        "literal": "Md. Samiul Islam"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Chadni Islam"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2608.00006",
+    "note": "Preprint or research manuscript · 2026"
+  },
+  {
+    "id": "mohsin-output-20",
+    "type": "manuscript",
+    "title": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
+    "author": [
+      {
+        "literal": "David Holmes"
+      },
+      {
+        "literal": "Ahmad Moshin"
+      },
+      {
+        "literal": "Surya Nepal"
+      },
+      {
+        "literal": "Leslie Sikos"
+      },
+      {
+        "literal": "Iqbal Sarker"
+      },
+      {
+        "literal": "Helge Yanicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2605.11682",
+    "note": "Preprint or research manuscript · 2026"
+  },
+  {
+    "id": "mohsin-output-21",
+    "type": "manuscript",
+    "title": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Adrian Wood"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Leandros Maglaras"
+      },
+      {
+        "literal": "Naeem Janjua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2406.12513",
+    "note": "Preprint or research manuscript · 2024"
+  },
+  {
+    "id": "mohsin-output-22",
+    "type": "manuscript",
+    "title": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
+    "author": [
+      {
+        "literal": "Zhen Wang"
+      },
+      {
+        "literal": "Kristen Moore"
+      },
+      {
+        "literal": "Qin Wang"
+      },
+      {
+        "literal": "Guangsheng Yu"
+      },
+      {
+        "literal": "Minjune Kim"
+      },
+      {
+        "literal": "Diksha Goel"
+      },
+      {
+        "literal": "Gang Li"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2606.21059",
+    "note": "Preprint or research manuscript · 2026"
+  },
+  {
+    "id": "mohsin-output-23",
+    "type": "manuscript",
+    "title": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      },
+      {
+        "literal": "Syed M. S. Islam"
+      },
+      {
+        "literal": "Martin Masek"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4519603",
+    "note": "Research manuscript · 2023"
+  },
+  {
+    "id": "mohsin-output-24",
+    "type": "manuscript",
+    "title": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",
+    "author": [
+      {
+        "literal": "Valdemar Vicente Graciano Neto"
+      },
+      {
+        "literal": "Bruno Gabriel Araújo Lebtag"
+      },
+      {
+        "literal": "Paulo Gabriel Teixeira"
+      },
+      {
+        "literal": "Priscilla Batista"
+      },
+      {
+        "literal": "Vinícius Carvalho Lopes"
+      },
+      {
+        "literal": "Jamal El-Hachem"
+      },
+      {
+        "literal": "Jérémy Buisson"
+      },
+      {
+        "literal": "Flavio Oquendo"
+      },
+      {
+        "literal": "Juliana Fernandes"
+      },
+      {
+        "literal": "Francisco Ferreira"
+      },
+      {
+        "literal": "Rodrigo Pereira dos Santos"
+      },
+      {
+        "literal": "Davi Viana"
+      },
+      {
+        "literal": "Everton Cavalcante"
+      },
+      {
+        "literal": "Mohamad Kassab"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Roberto Oliveira"
+      },
+      {
+        "literal": "Vânia Neves"
+      },
+      {
+        "literal": "Maria Istela Cagnin"
+      },
+      {
+        "literal": "Elisa Yumi Nakagawa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2103.14100",
+    "note": "Preprint · 2021"
+  },
+  {
+    "id": "mohsin-output-25",
+    "type": "paper-conference",
+    "title": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+    "author": [
+      {
+        "literal": "Narendra Neupane"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Leslie F. Sikos"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Procedia Computer Science",
+    "volume": "292",
+    "page": "1966-1975",
+    "DOI": "10.1016/j.procs.2026.09.272",
+    "URL": "https://doi.org/10.1016/j.procs.2026.09.272",
+    "note": "Conference paper · 2026"
+  },
+  {
+    "id": "mohsin-output-26",
+    "type": "paper-conference",
+    "title": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
+    "author": [
+      {
+        "literal": "Valdemar Neto"
+      },
+      {
+        "literal": "Mohamad Kassab"
+      },
+      {
+        "literal": "Diana Santos"
+      },
+      {
+        "literal": "Andrey França"
+      },
+      {
+        "literal": "Edson OliveiraJr"
+      },
+      {
+        "literal": "Rafael Frantz"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Marcos Kalinowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 28th International Conference on Enterprise Information Systems",
+    "page": "1423-1430",
+    "DOI": "10.5220/0014573100004018",
+    "URL": "https://doi.org/10.5220/0014573100004018",
+    "note": "Conference paper · 2026"
+  },
+  {
+    "id": "mohsin-output-27",
+    "type": "paper-conference",
+    "title": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
+    "author": [
+      {
+        "literal": "Kristen Moore"
+      },
+      {
+        "literal": "Diksha Goel"
+      },
+      {
+        "literal": "Cody James Christopher"
+      },
+      {
+        "literal": "Zhen Wang"
+      },
+      {
+        "literal": "Minjune Kim"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Seyit Camtepe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          8
+        ]
+      ]
+    },
+    "container-title": "2025 IEEE Annual Computer Security Applications Conference (ACSAC)",
+    "page": "1238-1254",
+    "DOI": "10.1109/acsac67867.2025.00097",
+    "URL": "https://doi.org/10.1109/acsac67867.2025.00097",
+    "note": "Conference paper · 2025"
+  },
+  {
+    "id": "mohsin-output-28",
+    "type": "paper-conference",
+    "title": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
+    "author": [
+      {
+        "literal": "Minjune Kim"
+      },
+      {
+        "literal": "Jeff Wang"
+      },
+      {
+        "literal": "Kristen Moore"
+      },
+      {
+        "literal": "Diksha Goel"
+      },
+      {
+        "literal": "Derui Wang"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Robin Doss"
+      },
+      {
+        "literal": "Seyit Camtepe"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          8
+        ]
+      ]
+    },
+    "container-title": "Companion Proceedings of the ACM on Web Conference 2025",
+    "page": "2851-2854",
+    "DOI": "10.1145/3701716.3715171",
+    "URL": "https://doi.org/10.1145/3701716.3715171",
+    "note": "Conference paper · 2025"
+  },
+  {
+    "id": "mohsin-output-29",
+    "type": "paper-conference",
+    "title": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
+    "author": [
+      {
+        "literal": "Mahnaz Reza Hosseini"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Saeed Ur Rahman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11
+        ]
+      ]
+    },
+    "container-title": "2025 IEEE International Conference on E-Business Engineering (ICEBE)",
+    "page": "217-222",
+    "DOI": "10.1109/icebe68123.2025.00041",
+    "URL": "https://doi.org/10.1109/icebe68123.2025.00041",
+    "note": "Conference paper · 2025"
+  },
+  {
+    "id": "mohsin-output-30",
+    "type": "paper-conference",
+    "title": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Helge Janicke"
+      },
+      {
+        "literal": "Surya Nepal"
+      },
+      {
+        "literal": "David Holmes"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ]
+    },
+    "container-title": "2023 5th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)",
+    "page": "277-286",
+    "DOI": "10.1109/tps-isa58951.2023.00042",
+    "URL": "https://doi.org/10.1109/tps-isa58951.2023.00042",
+    "note": "Conference paper · 2023"
+  },
+  {
+    "id": "mohsin-output-31",
+    "type": "paper-conference",
+    "title": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
+    "author": [
+      {
+        "literal": "Syed Irfan Raza Naqvi"
+      },
+      {
+        "literal": "Zheng Jiang Bin"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Muhammad Pervez Akhter"
+      },
+      {
+        "literal": "Muhammad Mueez Ur Rahman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          20
+        ]
+      ]
+    },
+    "container-title": "2023 17th International Conference on Open Source Systems and Technologies (ICOSST)",
+    "page": "1-7",
+    "DOI": "10.1109/icosst60641.2023.10414234",
+    "URL": "https://doi.org/10.1109/icosst60641.2023.10414234",
+    "note": "Conference paper · 2023"
+  },
+  {
+    "id": "mohsin-output-32",
+    "type": "paper-conference",
+    "title": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      },
+      {
+        "literal": "Martin Masek"
+      },
+      {
+        "literal": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          17
+        ]
+      ]
+    },
+    "container-title": "2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS)",
+    "page": "285-294",
+    "DOI": "10.1109/icacsis51025.2020.9263119",
+    "URL": "https://doi.org/10.1109/icacsis51025.2020.9263119",
+    "note": "Conference paper · 2020"
+  },
+  {
+    "id": "mohsin-output-33",
+    "type": "paper-conference",
+    "title": "Constituent System Design: A Software Architecture Approach",
+    "author": [
+      {
+        "literal": "Paulo Gabriel Teixeira"
+      },
+      {
+        "literal": "Bruno Gabriel Araujo Lebtag"
+      },
+      {
+        "literal": "Rodrigo Pereira dos Santos"
+      },
+      {
+        "literal": "Juliana Fernandes"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Mohamad Kassab"
+      },
+      {
+        "literal": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          3
+        ]
+      ]
+    },
+    "container-title": "2020 IEEE International Conference on Software Architecture Companion (ICSA-C)",
+    "page": "218-225",
+    "DOI": "10.1109/icsa-c50368.2020.00045",
+    "URL": "https://doi.org/10.1109/icsa-c50368.2020.00045",
+    "note": "Conference paper · 2020"
+  },
+  {
+    "id": "mohsin-output-34",
+    "type": "paper-conference",
+    "title": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      },
+      {
+        "literal": "Syed M.S. Islam"
+      },
+      {
+        "literal": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "container-title": "2019 14th Annual Conference System of Systems Engineering (SoSE)",
+    "page": "49-56",
+    "DOI": "10.1109/sysose.2019.8753877",
+    "URL": "https://doi.org/10.1109/sysose.2019.8753877",
+    "note": "Conference paper · 2019"
+  },
+  {
+    "id": "mohsin-output-35",
+    "type": "paper-conference",
+    "title": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Syed Irfan Raza Naqvi"
+      },
+      {
+        "literal": "Aman Ullah Khan"
+      },
+      {
+        "literal": "Tariq Naeem"
+      },
+      {
+        "literal": "Muhammad Ali AsadUllah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          4
+        ]
+      ]
+    },
+    "container-title": "2017 International Conference on Communication Technologies (ComTech)",
+    "page": "65-71",
+    "DOI": "10.1109/comtech.2017.8065752",
+    "URL": "https://doi.org/10.1109/comtech.2017.8065752",
+    "note": "Conference paper · 2017"
+  },
+  {
+    "id": "mohsin-output-36",
+    "type": "paper-conference",
+    "title": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Sundas Asghar"
+      },
+      {
+        "literal": "Tariq Naeem"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          12
+        ]
+      ]
+    },
+    "container-title": "2016 19th International Multi-Topic Conference (INMIC)",
+    "page": "1-10",
+    "DOI": "10.1109/inmic.2016.7840097",
+    "URL": "https://doi.org/10.1109/inmic.2016.7840097",
+    "note": "Conference paper · 2016"
+  },
+  {
+    "id": "mohsin-output-37",
+    "type": "paper-conference",
+    "title": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
+    "author": [
+      {
+        "literal": "Falak Nawaz"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Syda Fatima"
+      },
+      {
+        "literal": "Naeem Khalid Janjua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "IFIP Advances in Information and Communication Technology",
+    "page": "129-138",
+    "DOI": "10.1007/978-3-319-25261-2_12",
+    "URL": "https://doi.org/10.1007/978-3-319-25261-2_12",
+    "note": "Conference paper · 2015"
+  },
+  {
+    "id": "mohsin-output-38",
+    "type": "paper-conference",
+    "title": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Syed Irfan Raza"
+      },
+      {
+        "literal": "Syda Fatima"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "First International Conference on Modern Communication & Computing Technologies",
+    "URL": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+    "note": "Conference paper · 2014"
+  },
+  {
+    "id": "mohsin-output-39",
+    "type": "paper-conference",
+    "title": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
+    "author": [
+      {
+        "literal": "Muhammad Summair Raza"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework",
+    "note": "Conference paper · 2014"
+  },
+  {
+    "id": "mohsin-output-40",
+    "type": "paper-conference",
+    "title": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
+    "author": [
+      {
+        "literal": "Muhammad Summair Raza"
+      },
+      {
+        "literal": "Shafqat Hussain Majoka"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          12,
+          21
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 8th International Conference on Frontiers of Information Technology",
+    "page": "1-9",
+    "DOI": "10.1145/1943628.1943636",
+    "URL": "https://doi.org/10.1145/1943628.1943636",
+    "note": "Conference paper · 2010"
+  },
+  {
+    "id": "mohsin-output-41",
+    "type": "thesis",
+    "title": "A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems",
+    "author": [
+      {
+        "literal": "Ahmad Mohsin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://ro.ecu.edu.au/theses/2472/",
+    "note": "PhD thesis · 2021"
+  },
+  {
+    "id": "mohsin-output-42",
+    "type": "dataset",
+    "title": "Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis",
+    "author": [
+      {
+        "literal": "Padmeswari Nandiya"
+      },
+      {
+        "literal": "Ahmad Mohsin"
+      },
+      {
+        "literal": "Iqbal H. Sarker"
+      },
+      {
+        "literal": "Ahmed Ibrahim"
+      },
+      {
+        "literal": "Helge Janicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://ro.ecu.edu.au/datasets/167/",
+    "note": "Research dataset · 2026"
+  }
+]
