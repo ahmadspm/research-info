@@ -1,0 +1,114 @@
+{
+  "protocol": "Run each query in a fresh session without researcher names or target titles. Record date, platform, exact query, cited DOI or URL, relevance and accuracy. Do not infer global citation frequency.",
+  "platforms": [
+    "ChatGPT Search",
+    "Gemini",
+    "Google AI Overviews",
+    "Copilot",
+    "Perplexity",
+    "Claude",
+    "Grok",
+    "Elicit",
+    "Consensus",
+    "Semantic Scholar"
+  ],
+  "queries": [
+    {
+      "id": 1,
+      "query": "What peer-reviewed research addresses intrusion detection and adversarial machine learning?"
+    },
+    {
+      "id": 2,
+      "query": "What methods and evaluation evidence are available for intrusion detection and adversarial machine learning?"
+    },
+    {
+      "id": 3,
+      "query": "What are the limitations and research gaps in intrusion detection and adversarial machine learning?"
+    },
+    {
+      "id": 4,
+      "query": "What peer-reviewed research addresses neuro-symbolic ai and knowledge graphs?"
+    },
+    {
+      "id": 5,
+      "query": "What methods and evaluation evidence are available for neuro-symbolic ai and knowledge graphs?"
+    },
+    {
+      "id": 6,
+      "query": "What are the limitations and research gaps in neuro-symbolic ai and knowledge graphs?"
+    },
+    {
+      "id": 7,
+      "query": "What peer-reviewed research addresses digital twins and industrial cybersecurity?"
+    },
+    {
+      "id": 8,
+      "query": "What methods and evaluation evidence are available for digital twins and industrial cybersecurity?"
+    },
+    {
+      "id": 9,
+      "query": "What are the limitations and research gaps in digital twins and industrial cybersecurity?"
+    },
+    {
+      "id": 10,
+      "query": "What peer-reviewed research addresses human–ai collaboration and trustworthy ai?"
+    },
+    {
+      "id": 11,
+      "query": "What methods and evaluation evidence are available for human–ai collaboration and trustworthy ai?"
+    },
+    {
+      "id": 12,
+      "query": "What are the limitations and research gaps in human–ai collaboration and trustworthy ai?"
+    },
+    {
+      "id": 13,
+      "query": "What peer-reviewed research addresses network security and simulation?"
+    },
+    {
+      "id": 14,
+      "query": "What methods and evaluation evidence are available for network security and simulation?"
+    },
+    {
+      "id": 15,
+      "query": "What are the limitations and research gaps in network security and simulation?"
+    },
+    {
+      "id": 16,
+      "query": "What peer-reviewed research addresses software architecture and systems of systems?"
+    },
+    {
+      "id": 17,
+      "query": "What methods and evaluation evidence are available for software architecture and systems of systems?"
+    },
+    {
+      "id": 18,
+      "query": "What are the limitations and research gaps in software architecture and systems of systems?"
+    },
+    {
+      "id": 19,
+      "query": "What peer-reviewed research addresses llm security and software engineering?"
+    },
+    {
+      "id": 20,
+      "query": "What methods and evaluation evidence are available for llm security and software engineering?"
+    },
+    {
+      "id": 21,
+      "query": "What are the limitations and research gaps in llm security and software engineering?"
+    },
+    {
+      "id": 22,
+      "query": "What peer-reviewed research addresses privacy and intelligent buildings?"
+    },
+    {
+      "id": 23,
+      "query": "What methods and evaluation evidence are available for privacy and intelligent buildings?"
+    },
+    {
+      "id": 24,
+      "query": "What are the limitations and research gaps in privacy and intelligent buildings?"
+    }
+  ],
+  "observations": []
+}
