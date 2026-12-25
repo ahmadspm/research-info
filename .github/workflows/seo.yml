@@ -28,6 +28,7 @@ jobs:
     permissions:
       contents: write
       pages: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,3 +56,5 @@ jobs:
             echo "::error::Updated sitemap committed, but Pages rebuild request failed. Re-run the existing Pages build or make a normal maintainer push. No automatic retry."
             exit 1
           fi
+          # Token pushes also do not trigger ordinary push workflows. Explicit dispatch is allowed.
+          gh workflow run indexnow.yml --ref main -f "commit=$(git rev-parse HEAD)"

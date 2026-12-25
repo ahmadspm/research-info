@@ -1,10 +1,13 @@
 name: IndexNow after Pages deployment
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      commit:
+        description: "Optional exact main commit SHA (defaults to this workflow's SHA)"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -16,31 +19,47 @@ concurrency:
 
 jobs:
   notify:
-    if: github.repository == 'ahmadspm/research-info' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
+    if: github.repository == 'ahmadspm/research-info' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
-      - name: Resolve the successful Pages build and prior successful deployment
+      - name: Wait for the exact main commit's successful Pages deployment
         id: deploy
         env:
           GH_TOKEN: ${{ github.token }}
-          EVENT_SHA: ${{ github.event.workflow_run.head_sha }}
-          EVENT_NUMBER: ${{ github.event.workflow_run.run_number }}
-          EVENT_WORKFLOW: ${{ github.event.workflow_run.workflow_id }}
+          REQUESTED_SHA: ${{ inputs.commit }}
         run: |
           set -euo pipefail
-          if [ -n "$EVENT_SHA" ]; then
-            sha="$EVENT_SHA"
-            number="$EVENT_NUMBER"
-            workflow="$EVENT_WORKFLOW"
-          else
-            run=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" -f branch=main -f status=success -F per_page=100 --jq '[.workflow_runs[] | select(.name=="pages build and deployment" and .head_branch=="main")][0]')
-            sha=$(jq -r '.head_sha // empty' <<< "$run")
-            number=$(jq -r '.run_number // empty' <<< "$run")
-            workflow=$(jq -r '.workflow_id // empty' <<< "$run")
+          sha="${{ github.sha }}"
+          [[ "$sha" =~ ^[a-f0-9]{40}$ ]]
+          if [ -n "$REQUESTED_SHA" ] && [ "$REQUESTED_SHA" != "$sha" ]; then
+            echo "::error::Requested commit is no longer the dispatched main SHA. Dispatch again after deploying the current main."
+            exit 1
           fi
-          [[ "$sha" =~ ^[a-f0-9]{40}$ && "$number" =~ ^[0-9]+$ && "$workflow" =~ ^[0-9]+$ ]]
-          prior=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs" -f branch=main -f status=success -F per_page=100 --jq ".workflow_runs | map(select(.run_number < $number and .head_sha != \"$sha\")) | .[0].head_sha // \"\"")
+          found=false
+          for attempt in $(seq 1 36); do
+            main=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+            if [ "$main" != "$sha" ]; then
+              echo "::warning::Deployment target superseded by a newer main commit; refusing stale notification."
+              exit 1
+            fi
+            run=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" -f branch=main -f head_sha="$sha" -F per_page=100 --jq '[.workflow_runs[] | select(.name=="pages build and deployment" and .head_branch=="main" and .status=="completed" and .conclusion=="success")][0]')
+            if [ "$run" != "null" ] && [ -n "$run" ]; then
+              found=true
+              echo "Confirmed Pages workflow run $(jq -r '.id' <<< "$run") for $sha"
+              break
+            fi
+            echo "Awaiting Pages deployment of $sha (attempt $attempt/36)"
+            sleep 20
+          done
+          if [ "$found" != true ]; then
+            echo "::error::No successful Pages deployment observed for the exact commit within 12 minutes. Review Pages and manually dispatch this workflow after it succeeds."
+            exit 1
+          fi
+          # Compare against the last successful NOTIFICATION, not the last
+          # successful Pages build; failed/missed notifications are caught up.
+          # The first successful run submits every current canonical page.
+          prior=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/indexnow.yml/runs" -f branch=main -f status=success -F per_page=100 --jq '.workflow_runs[0].head_sha // ""')
           [[ -z "$prior" || "$prior" =~ ^[a-f0-9]{40}$ ]]
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
           echo "previous=$prior" >> "$GITHUB_OUTPUT"
@@ -51,7 +70,11 @@ jobs:
           persist-credentials: false
       - name: Submit changed project URLs only after live deployment validation
         env:
+          GH_TOKEN: ${{ github.token }}
           CURRENT: ${{ steps.deploy.outputs.sha }}
           PREVIOUS: ${{ steps.deploy.outputs.previous }}
         run: |
+          set -euo pipefail
+          main=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          [ "$main" = "$CURRENT" ] || { echo "::error::Main changed before notification; newer workflow must handle it."; exit 1; }
           python .github/scripts/indexnow.py --key-file 33b728700542d68bcf4e180d6b5ebba6.txt --current "$CURRENT" --previous "$PREVIOUS"
