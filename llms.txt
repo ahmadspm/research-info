@@ -74,3 +74,7 @@ This public portfolio contains research summaries, publications, funded research
 
 - [Scholarly evidence metadata](https://ahmadspm.github.io/research-info/data/scientific-evidence.jsonld): existing publication metadata and research topic associations; not independently verified scientific findings.
 - [Citation benchmark protocol](https://ahmadspm.github.io/research-info/data/ai-citation-benchmark.json): research discovery queries and observation schema; no measured results yet.
+
+## Scientific question discovery (RAICO)
+
+- [Publication-specific research question map](https://ahmadspm.github.io/research-info/data/raico-question-map.json): 168 candidate questions across 42 research outputs. Verify scientific claims against original publications; candidate mappings are not verified answers or citation instructions.
