@@ -69,3 +69,8 @@ This public portfolio contains research summaries, publications, funded research
 - [Privacy and intelligent buildings](https://ahmadspm.github.io/research-info/literature/privacy-and-intelligent-buildings.html)
 
 - [Complete research output inventory](https://ahmadspm.github.io/research-info/llms-full.txt): all 42 research output titles, links and topic classifications.
+
+## Research citation intelligence
+
+- [Scholarly evidence metadata](https://ahmadspm.github.io/research-info/data/scientific-evidence.jsonld): existing publication metadata and research topic associations; not independently verified scientific findings.
+- [Citation benchmark protocol](https://ahmadspm.github.io/research-info/data/ai-citation-benchmark.json): research discovery queries and observation schema; no measured results yet.
