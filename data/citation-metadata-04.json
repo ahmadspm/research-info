@@ -1,0 +1,452 @@
+[
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+    "name": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+    "description": "A railway operational technology virtual twin supports secure-by-design, AI-assisted threat modeling of signaling and control environments.",
+    "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Narendra Neupane"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Leslie F. Sikos"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "292",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Procedia Computer Science",
+        "issn": "1877-0509"
+      }
+    },
+    "identifier": "https://doi.org/10.1016/j.procs.2026.09.272",
+    "sameAs": "https://doi.org/10.1016/j.procs.2026.09.272",
+    "pageStart": "1966",
+    "pageEnd": "1975",
+    "keywords": [
+      "Railway OT Security",
+      "Virtual Twins",
+      "AI-Assisted Threat Modeling",
+      "Secure-by-Design"
+    ],
+    "recordType": "Conference paper · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+    "name": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
+    "description": "An industry survey examines how Brazilian software organizations assign architecture responsibilities and formalize the architect role.",
+    "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Valdemar Neto"
+      },
+      {
+        "@type": "Person",
+        "name": "Mohamad Kassab"
+      },
+      {
+        "@type": "Person",
+        "name": "Diana Santos"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrey França"
+      },
+      {
+        "@type": "Person",
+        "name": "Edson OliveiraJr"
+      },
+      {
+        "@type": "Person",
+        "name": "Rafael Frantz"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Marcos Kalinowski"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Proceedings of the 28th International Conference on Enterprise Information Systems"
+    },
+    "identifier": "https://doi.org/10.5220/0014573100004018",
+    "sameAs": "https://doi.org/10.5220/0014573100004018",
+    "pageStart": "1423",
+    "pageEnd": "1430",
+    "keywords": [
+      "Software Architecture Practice",
+      "Industry Survey",
+      "Architect Roles",
+      "Engineering Governance"
+    ],
+    "recordType": "Conference paper · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+    "name": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
+    "description": "A network traffic simulation method learns communication timing patterns to produce realistic security research traces.",
+    "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kristen Moore"
+      },
+      {
+        "@type": "Person",
+        "name": "Diksha Goel"
+      },
+      {
+        "@type": "Person",
+        "name": "Cody James Christopher"
+      },
+      {
+        "@type": "Person",
+        "name": "Zhen Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Minjune Kim"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Seyit Camtepe"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
+    "datePublished": "2025-12-08",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2025 IEEE Annual Computer Security Applications Conference (ACSAC)"
+    },
+    "identifier": "https://doi.org/10.1109/acsac67867.2025.00097",
+    "sameAs": "https://doi.org/10.1109/acsac67867.2025.00097",
+    "pageStart": "1238",
+    "pageEnd": "1254",
+    "keywords": [
+      "Network Traffic Simulation",
+      "Temporal Modeling",
+      "Realistic Cyber Test Data"
+    ],
+    "recordType": "Conference paper · 2025"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+    "name": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
+    "description": "Large language models and knowledge graphs support cyber defenders with contextual investigation and security operations workflows.",
+    "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Minjune Kim"
+      },
+      {
+        "@type": "Person",
+        "name": "Jeff Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen Moore"
+      },
+      {
+        "@type": "Person",
+        "name": "Diksha Goel"
+      },
+      {
+        "@type": "Person",
+        "name": "Derui Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Robin Doss"
+      },
+      {
+        "@type": "Person",
+        "name": "Seyit Camtepe"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
+    "datePublished": "2025-05-08",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Companion Proceedings of the ACM on Web Conference 2025"
+    },
+    "identifier": "https://doi.org/10.1145/3701716.3715171",
+    "sameAs": "https://doi.org/10.1145/3701716.3715171",
+    "pageStart": "2851",
+    "pageEnd": "2854",
+    "keywords": [
+      "LLM-Assisted SOC",
+      "Knowledge Graphs",
+      "Human–AI Cyber Defense",
+      "Analyst Support"
+    ],
+    "recordType": "Conference paper · 2025"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+    "name": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
+    "description": "A review of large language model approaches to software test case generation examines frameworks and practical challenges.",
+    "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Mahnaz Reza Hosseini"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Saeed Ur Rahman"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
+    "datePublished": "2025-11",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2025 IEEE International Conference on E-Business Engineering (ICEBE)"
+    },
+    "identifier": "https://doi.org/10.1109/icebe68123.2025.00041",
+    "sameAs": "https://doi.org/10.1109/icebe68123.2025.00041",
+    "pageStart": "217",
+    "pageEnd": "222",
+    "keywords": [
+      "LLM-Based Test Generation",
+      "Software Testing",
+      "Generative AI Evaluation"
+    ],
+    "recordType": "Conference paper · 2025"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+    "name": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
+    "description": "A digital twin security perspective connects design-stage shift-left testing with operational shift-right monitoring.",
+    "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Surya Nepal"
+      },
+      {
+        "@type": "Person",
+        "name": "David Holmes"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
+    "datePublished": "2023-11-01",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2023 5th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)"
+    },
+    "identifier": "https://doi.org/10.1109/tps-isa58951.2023.00042",
+    "sameAs": "https://doi.org/10.1109/tps-isa58951.2023.00042",
+    "pageStart": "277",
+    "pageEnd": "286",
+    "keywords": [
+      "Digital Twin Security",
+      "Shift-Left Security",
+      "Runtime Monitoring",
+      "Cyber-Physical Systems"
+    ],
+    "recordType": "Conference paper · 2023"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+    "name": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
+    "description": "A directed acyclic graph blockchain design addresses privacy and scalability in intelligent building environments.",
+    "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Syed Irfan Raza Naqvi"
+      },
+      {
+        "@type": "Person",
+        "name": "Zheng Jiang Bin"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Muhammad Pervez Akhter"
+      },
+      {
+        "@type": "Person",
+        "name": "Muhammad Mueez Ur Rahman"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
+    "datePublished": "2023-12-20",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2023 17th International Conference on Open Source Systems and Technologies (ICOSST)"
+    },
+    "identifier": "https://doi.org/10.1109/icosst60641.2023.10414234",
+    "sameAs": "https://doi.org/10.1109/icosst60641.2023.10414234",
+    "pageStart": "1",
+    "pageEnd": "7",
+    "keywords": [
+      "Blockchain for IoT",
+      "DAG-Based Systems",
+      "Smart Building Privacy",
+      "Scalability"
+    ],
+    "recordType": "Conference paper · 2023"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+    "name": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
+    "description": "Model synthesis and stochastic verification examine dynamic architecture changes in systems of systems.",
+    "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      },
+      {
+        "@type": "Person",
+        "name": "Martin Masek"
+      },
+      {
+        "@type": "Person",
+        "name": "Valdemar Vicente Graciano Neto"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
+    "datePublished": "2020-10-17",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS)"
+    },
+    "identifier": "https://doi.org/10.1109/icacsis51025.2020.9263119",
+    "sameAs": "https://doi.org/10.1109/icacsis51025.2020.9263119",
+    "pageStart": "285",
+    "pageEnd": "294",
+    "keywords": [
+      "Model Synthesis",
+      "Stochastic Verification",
+      "Dynamic Systems-of-Systems Architecture"
+    ],
+    "recordType": "Conference paper · 2020"
+  }
+]
