@@ -1,0 +1,57 @@
+name: IndexNow after Pages deployment
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: indexnow-research-info
+  cancel-in-progress: true
+
+jobs:
+  notify:
+    if: github.repository == 'ahmadspm/research-info' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Resolve the successful Pages build and prior successful deployment
+        id: deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_SHA: ${{ github.event.workflow_run.head_sha }}
+          EVENT_NUMBER: ${{ github.event.workflow_run.run_number }}
+          EVENT_WORKFLOW: ${{ github.event.workflow_run.workflow_id }}
+        run: |
+          set -euo pipefail
+          if [ -n "$EVENT_SHA" ]; then
+            sha="$EVENT_SHA"
+            number="$EVENT_NUMBER"
+            workflow="$EVENT_WORKFLOW"
+          else
+            run=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" -f branch=main -f status=success -F per_page=100 --jq '[.workflow_runs[] | select(.name=="pages build and deployment" and .head_branch=="main")][0]')
+            sha=$(jq -r '.head_sha // empty' <<< "$run")
+            number=$(jq -r '.run_number // empty' <<< "$run")
+            workflow=$(jq -r '.workflow_id // empty' <<< "$run")
+          fi
+          [[ "$sha" =~ ^[a-f0-9]{40}$ && "$number" =~ ^[0-9]+$ && "$workflow" =~ ^[0-9]+$ ]]
+          prior=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs" -f branch=main -f status=success -F per_page=100 --jq ".workflow_runs | map(select(.run_number < $number and .head_sha != \"$sha\")) | .[0].head_sha // \"\"")
+          [[ -z "$prior" || "$prior" =~ ^[a-f0-9]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "previous=$prior" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.deploy.outputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Submit changed project URLs only after live deployment validation
+        env:
+          CURRENT: ${{ steps.deploy.outputs.sha }}
+          PREVIOUS: ${{ steps.deploy.outputs.previous }}
+        run: |
+          python .github/scripts/indexnow.py --key-file 33b728700542d68bcf4e180d6b5ebba6.txt --current "$CURRENT" --previous "$PREVIOUS"
