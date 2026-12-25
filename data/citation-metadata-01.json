@@ -1,0 +1,475 @@
+[
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+    "name": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
+    "description": "LARAR combines layer-wise vulnerability analysis and adaptive regularization with adversarial training to improve network intrusion detection robustness against adversarial and transfer attacks.",
+    "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Hira Nasir"
+      },
+      {
+        "@type": "Person",
+        "name": "Eiman Javed"
+      },
+      {
+        "@type": "Person",
+        "name": "Balawal Shabir"
+      },
+      {
+        "@type": "Person",
+        "name": "Zunera Jalil"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
+    "datePublished": "2026-11-27",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "International Journal of Computational Intelligence Systems"
+    },
+    "identifier": "https://doi.org/10.1007/s44196-026-01717-x",
+    "sameAs": "https://doi.org/10.1007/s44196-026-01717-x",
+    "keywords": [
+      "Adversarial Machine Learning",
+      "Robust Intrusion Detection",
+      "Layer-wise Regularization"
+    ],
+    "recordType": "Journal article · International Journal of Computational Intelligence Systems · 27 November 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+    "name": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
+    "description": "Graph-grounded neuro-symbolic reasoning combines knowledge graph retrieval and language models for explainable threat intelligence in advanced manufacturing.",
+    "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Padmeswari Nandiya"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
+    "datePublished": "2026-11-05",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "6",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "25",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "International Journal of Information Security",
+          "issn": "1615-5270"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1007/s10207-026-01345-8",
+    "sameAs": "https://doi.org/10.1007/s10207-026-01345-8",
+    "keywords": [
+      "Neuro-Symbolic AI",
+      "Graph RAG",
+      "Explainable Threat Intelligence",
+      "Industrial Cybersecurity"
+    ],
+    "recordType": "Journal article · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "headline": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Seyit A. Camtepe"
+      }
+    ],
+    "datePublished": "2026-10-01",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "4",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "26",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "ACM Transactions on Internet Technology",
+          "issn": "1533-5399"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1145/3837073",
+    "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+    "description": "A framework for human–AI collaboration in security operations centers that connects five levels of AI autonomy with human oversight and task-specific trust thresholds.",
+    "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+    "name": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#webpage"
+    },
+    "inLanguage": "en",
+    "sameAs": "https://doi.org/10.1145/3837073",
+    "pageStart": "1",
+    "pageEnd": "34"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "headline": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Padmeswari Nandiya"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      }
+    ],
+    "datePublished": "2026-05-14",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "1",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "9",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Cybersecurity",
+          "issn": "2523-3246"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1186/s42400-026-00597-0",
+    "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+    "description": "BRIDG-ICS connects industrial assets, vulnerabilities, and adversarial behavior in an AI-enriched knowledge graph for multi-stage attack path analysis.",
+    "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+    "name": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#webpage"
+    },
+    "inLanguage": "en",
+    "sameAs": "https://doi.org/10.1186/s42400-026-00597-0"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+    "name": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
+    "description": "Generative oversampling, concept drift handling, and explainable AI support minority-class anomaly detection on cybersecurity datasets.",
+    "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kelvin J. Mwiga"
+      },
+      {
+        "@type": "Person",
+        "name": "Mussa A. Dida"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
+    "datePublished": "2026-02-10",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "2",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "44",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "New Generation Computing",
+          "issn": "0288-3635"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1007/s00354-026-00318-8",
+    "sameAs": "https://doi.org/10.1007/s00354-026-00318-8",
+    "keywords": [
+      "Synthetic Data Generation",
+      "Imbalanced Intrusion Data",
+      "Concept Drift",
+      "Explainable AI"
+    ],
+    "recordType": "Journal article · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+    "name": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
+    "description": "Graph neural networks and deep Q-learning optimize intrusion detection while explaining network security predictions.",
+    "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kelvin Mwiga"
+      },
+      {
+        "@type": "Person",
+        "name": "Mussa Dida"
+      },
+      {
+        "@type": "Person",
+        "name": "Leandros Maglaras"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
+    "datePublished": "2026-02-24",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "5",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "26",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Sensors",
+          "issn": "1424-8220"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.3390/s26051421",
+    "sameAs": "https://doi.org/10.3390/s26051421",
+    "pageStart": "1421",
+    "keywords": [
+      "Graph Neural Networks",
+      "Reinforcement Learning",
+      "Explainable Intrusion Detection"
+    ],
+    "recordType": "Journal article · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+    "name": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
+    "description": "A trust and ethics framework examines responsible adoption of AI and large language models in small and medium enterprises.",
+    "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Leandros Maglaras"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
+    "datePublished": "2026-01-20",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "1",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "2",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "npj Artificial Intelligence",
+          "issn": "3005-1460"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1038/s44387-025-00065-z",
+    "sameAs": "https://doi.org/10.1038/s44387-025-00065-z",
+    "keywords": [
+      "Responsible AI",
+      "LLM Governance",
+      "SME Adoption",
+      "Trust and Ethics"
+    ],
+    "recordType": "Journal article · 2026"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+    "name": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
+    "description": "A Flip-It cyber game and epidemic model examine strategies to limit malware spread across networks with arbitrary topologies.",
+    "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Mousa Tayseer Jafar"
+      },
+      {
+        "@type": "Person",
+        "name": "Lu-Xing Yang"
+      },
+      {
+        "@type": "Person",
+        "name": "Gang Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Robin Doss"
+      },
+      {
+        "@type": "Person",
+        "name": "Kon Mouzakis"
+      },
+      {
+        "@type": "Person",
+        "name": "Rajesh Vasa"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Ibrahim"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmed Mohsin"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Kristen Moore"
+      },
+      {
+        "@type": "Person",
+        "name": "Seyit Camtepe"
+      },
+      {
+        "@type": "Person",
+        "name": "Diksha Goel"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
+    "datePublished": "2026-02",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "726",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Information Sciences",
+        "issn": "0020-0255"
+      }
+    },
+    "identifier": "https://doi.org/10.1016/j.ins.2025.122753",
+    "sameAs": "https://doi.org/10.1016/j.ins.2025.122753",
+    "pageStart": "122753",
+    "keywords": [
+      "Malware Propagation",
+      "Cyber Game Theory",
+      "Epidemic Modeling",
+      "Network Resilience"
+    ],
+    "recordType": "Journal article · 2026"
+  }
+]
