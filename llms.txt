@@ -2,7 +2,7 @@
 
 > Senior Research Fellow, Academic Scientist and Industry Fellow. Research in trustworthy AI, cybersecurity, digital twins, resilient critical infrastructure and human–AI collaboration.
 
-This public portfolio contains research summaries, publications, funded research, teaching, engagement and applied research capabilities. Individual publications link to their official publisher or DOI where available. For article details, consult the linked manuscript or publisher record.
+This public portfolio contains research summaries, publications, funded research, teaching, engagement and applied research capabilities. Individual publications link to their official publisher or DOI where available. Peer-reviewed publications, research manuscripts, and funded projects have different evidence and status; consult individual records to confirm their current publication and funding details. For bibliographic and article details, use the linked manuscript or publisher record.
 
 ## Research portfolio
 
@@ -15,6 +15,29 @@ This public portfolio contains research summaries, publications, funded research
 - [Academics](https://ahmadspm.github.io/research-info/pages/teaching.html): teaching, training and research supervision.
 - [About](https://ahmadspm.github.io/research-info/pages/about.html): professional background.
 - [Contact](https://ahmadspm.github.io/research-info/pages/contact.html): research collaboration enquiries.
+
+## Research expertise
+
+- [Expertise overview](https://ahmadspm.github.io/research-info/expertise/): ten research themes, their context and selected sources.
+- [Agentic AI](https://ahmadspm.github.io/research-info/expertise/agentic-ai.html): Research on AI agents, knowledge-grounded reasoning, workplace AI and secure code generation; see related research manuscripts and publications.
+- [Trustworthy AI and AI governance](https://ahmadspm.github.io/research-info/expertise/trustworthy-ai-governance.html): AI safety, security, explainability, human oversight and trusted autonomy in complex systems.
+- [Digital twin cybersecurity](https://ahmadspm.github.io/research-info/expertise/digital-twin-cybersecurity.html): Digital-twin modelling, threat analysis, security evaluations, and lifecycle assurance.
+- [Advanced manufacturing and Industry 5.0](https://ahmadspm.github.io/research-info/expertise/advanced-manufacturing.html): Industrial cybersecurity, knowledge graphs and digital-twin methods for smart manufacturing.
+- [Critical infrastructure cyber resilience](https://ahmadspm.github.io/research-info/expertise/critical-infrastructure.html): Cyber-physical system security, threat modelling and resilient engineering.
+- [EV charging and energy security](https://ahmadspm.github.io/research-info/expertise/ev-energy-security.html): Research on trusted monitoring and power-system stability in the CSIRO–AEMO AR-PST Stage 5 project.
+- [Space cybersecurity](https://ahmadspm.github.io/research-info/expertise/space-cybersecurity.html): Cybersecurity and science operations for the Australian Space Agency ELO2 Consortium Trailblazer Stage 2 Roo-ver lunar mission.
+- [Human–AI collaboration](https://ahmadspm.github.io/research-info/expertise/human-ai-collaboration.html): Human–AI collaboration, security operations, trusted autonomy and cyber defence.
+- [Industrial CPS security datasets](https://ahmadspm.github.io/research-info/expertise/industrial-cps-datasets.html): Research dataset documentation, industrial assets, knowledge graphs and digital-twin resources.
+- [Industry collaboration](https://ahmadspm.github.io/research-info/expertise/industry-collaboration.html): Applied university–industry research, joint research proposals, and funded projects.
+
+## Selected research publications and project evidence
+
+- [NeuroGraph](https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html): explainable threat reasoning in advanced manufacturing using graph-driven neuro-symbolic AI.
+- [BRIDG-ICS](https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html): industrial threat analytics using AI-grounded knowledge graphs.
+- [Human–AI Collaboration in Security Operations Centers](https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html): trusted autonomy and human–AI security operations.
+- [CyberAlly](https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html): LLMs and knowledge graphs for cyber defence.
+- [Explainable AI for cybersecurity in digital twins](https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html): methods, taxonomy, challenges and prospects.
+- [Research grants and funding](https://ahmadspm.github.io/research-info/pages/grants.html): named funding programs, project descriptions and researcher roles. Distinguish project funding and collaborative roles from personal funding totals; refer to the grant page for particulars.
 
 ## Research resources
 

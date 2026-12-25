@@ -34,6 +34,20 @@ class SeoTests(unittest.TestCase):
             write_sitemap(root/"sitemap.xml", urls)
             self.assertEqual(sitemap_urls(root/"sitemap.xml"), set(urls))
 
+    def test_llms_requires_current_canonical_urls(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "index.html").write_text(page("index.html"))
+            (root / "expertise").mkdir()
+            (root / "expertise/index.html").write_text(page("expertise/index.html"))
+            (root / "legacy.html").write_text('<meta name="robots" content="noindex">')
+            (root / "llms.txt").write_text(f"[Hub]({BASE}expertise/)\n[External](https://example.com/)\n[Sitemap]({BASE}sitemap.xml)")
+            _, errors = check_pages(root)
+            self.assertEqual(errors, [])
+            (root / "llms.txt").write_text(f"[Alias]({BASE}legacy.html)\n[Unpublished]({BASE}expertise/new.html)\n")
+            _, errors = check_pages(root)
+            self.assertEqual(len([e for e in errors if e.startswith("llms.txt:")]), 2)
+
     def test_invalid_page_and_missing_anchor(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)

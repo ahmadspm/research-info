@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ahmadspm.github.io/research-info/</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/advanced-manufacturing.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/agentic-ai.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/critical-infrastructure.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/digital-twin-cybersecurity.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/ev-energy-security.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/human-ai-collaboration.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/industrial-cps-datasets.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/industry-collaboration.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/space-cybersecurity.html</loc></url>
+  <url><loc>https://ahmadspm.github.io/research-info/expertise/trustworthy-ai-governance.html</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/industrial-cps-model-lab/</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/about.html</loc></url>
   <url><loc>https://ahmadspm.github.io/research-info/pages/contact.html</loc></url>
