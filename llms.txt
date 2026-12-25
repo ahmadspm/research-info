@@ -1,0 +1,30 @@
+# Dr Ahmad Mohsin — academic research portfolio
+
+> Senior Research Fellow, Academic Scientist and Industry Fellow. Research in trustworthy AI, cybersecurity, digital twins, resilient critical infrastructure and human–AI collaboration.
+
+This public portfolio contains research summaries, publications, funded research, teaching, engagement and applied research capabilities. Individual publications link to their official publisher or DOI where available. For article details, consult the linked manuscript or publisher record.
+
+## Research portfolio
+
+- [Home](https://ahmadspm.github.io/research-info/): academic identity and research themes.
+- [Research](https://ahmadspm.github.io/research-info/pages/research.html): trustworthy AI, industrial cybersecurity, digital twins and critical infrastructure research.
+- [Publications](https://ahmadspm.github.io/research-info/pages/publications.html): journal articles, conference papers, book chapters, datasets and other scholarly outputs.
+- [Grants](https://ahmadspm.github.io/research-info/pages/grants.html): government-funded and industry-linked research.
+- [Innovation](https://ahmadspm.github.io/research-info/pages/innovation.html): applied research and demonstrations.
+- [Engagement](https://ahmadspm.github.io/research-info/pages/engagement.html): research talks, workshops and collaboration.
+- [Academics](https://ahmadspm.github.io/research-info/pages/teaching.html): teaching, training and research supervision.
+- [About](https://ahmadspm.github.io/research-info/pages/about.html): professional background.
+- [Contact](https://ahmadspm.github.io/research-info/pages/contact.html): research collaboration enquiries.
+
+## Research resources
+
+- [Experimental digital twin workbench](https://ahmadspm.github.io/research-info/industrial-cps-model-lab/): interactive research demonstrator.
+- [Industrial CPS Security Datasets](https://ahmadspm.github.io/industrial-cps-security-datasets/): related dataset documentation.
+- [Canonical sitemap](https://ahmadspm.github.io/research-info/sitemap.xml): current portfolio and individual scholarly-output pages.
+
+## Academic profiles
+
+- [ORCID](https://orcid.org/0000-0001-9023-0851)
+- [Google Scholar](https://scholar.google.com/citations?user=t8exO3cAAAAJ)
+- [GitHub](https://github.com/ahmadspm)
+- [DBLP](https://dblp.org/pid/43/9280.html)

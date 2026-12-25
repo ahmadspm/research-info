@@ -1,0 +1,57 @@
+name: SEO sitemap and validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request' || github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python .github/scripts/seo.py check
+      - run: python -m unittest discover -s .github/scripts -p 'test_*.py'
+
+  synchronize:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python .github/scripts/seo.py generate
+      - run: python .github/scripts/seo.py check
+      - run: python -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Commit sitemap only if changed and request branch-based Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- sitemap.xml; then
+            echo 'Sitemap is current; existing Pages deployment remains unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- sitemap.xml
+          git commit -m "Regenerate canonical sitemap [SEO]"
+          git push origin HEAD:main
+          # GitHub-token pushes do not automatically rebuild branch-based Pages.
+          # Explicitly request one existing Pages build, without changing its source.
+          if ! gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"; then
+            echo "::error::Updated sitemap committed, but Pages rebuild request failed. Re-run the existing Pages build or make a normal maintainer push. No automatic retry."
+            exit 1
+          fi
