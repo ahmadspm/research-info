@@ -211,3 +211,389 @@ This index covers all 42 research outputs currently listed in the portfolio. Top
 
 - Record: https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html
 - Research topics: Digital twins and industrial cybersecurity
+
+## Existing publication summaries and bibliographic metadata
+
+These summaries are transcribed from portfolio records, not independently verified full-text findings.
+
+### Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach
+
+LARAR combines layer-wise vulnerability analysis and adaptive regularization with adversarial training to improve network intrusion detection robustness against adversarial and transfer attacks.
+
+Authors: Hira Nasir, Eiman Javed, Balawal Shabir, Zunera Jalil, Ahmad Mohsin
+Date: 2026-11-27
+Status: Journal article · International Journal of Computational Intelligence Systems · 27 November 2026
+Source: https://doi.org/10.1007/s44196-026-01717-x
+
+### NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing
+
+Graph-grounded neuro-symbolic reasoning combines knowledge graph retrieval and language models for explainable threat intelligence in advanced manufacturing.
+
+Authors: Padmeswari Nandiya, Ahmad Mohsin, Iqbal H. Sarker, Ahmed Ibrahim, Helge Janicke
+Date: 2026-11-05
+Status: Journal article · 2026
+Source: https://doi.org/10.1007/s10207-026-01345-8
+
+### A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy
+
+A framework for human–AI collaboration in security operations centers that connects five levels of AI autonomy with human oversight and task-specific trust thresholds.
+
+Authors: Ahmad Mohsin, Helge Janicke, Ahmed Ibrahim, Iqbal H. Sarker, Seyit A. Camtepe
+Date: 2026-10-01
+Status: See record
+Source: https://doi.org/10.1145/3837073
+
+### Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems
+
+BRIDG-ICS connects industrial assets, vulnerabilities, and adversarial behavior in an AI-enriched knowledge graph for multi-stage attack path analysis.
+
+Authors: Padmeswari Nandiya, Ahmad Mohsin, Ahmed Ibrahim, Iqbal H. Sarker, Helge Janicke
+Date: 2026-05-14
+Status: See record
+Source: https://doi.org/10.1186/s42400-026-00597-0
+
+### A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis
+
+Generative oversampling, concept drift handling, and explainable AI support minority-class anomaly detection on cybersecurity datasets.
+
+Authors: Kelvin J. Mwiga, Mussa A. Dida, Ahmad Mohsin, Iqbal H. Sarker
+Date: 2026-02-10
+Status: Journal article · 2026
+Source: https://doi.org/10.1007/s00354-026-00318-8
+
+### Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis
+
+Graph neural networks and deep Q-learning optimize intrusion detection while explaining network security predictions.
+
+Authors: Kelvin Mwiga, Mussa Dida, Leandros Maglaras, Ahmad Mohsin, Helge Janicke, Iqbal H. Sarker
+Date: 2026-02-24
+Status: Journal article · 2026
+Source: https://doi.org/10.3390/s26051421
+
+### SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs
+
+A trust and ethics framework examines responsible adoption of AI and large language models in small and medium enterprises.
+
+Authors: Iqbal H. Sarker, Helge Janicke, Ahmad Mohsin, Leandros Maglaras
+Date: 2026-01-20
+Status: Journal article · 2026
+Source: https://doi.org/10.1038/s44387-025-00065-z
+
+### Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling
+
+A Flip-It cyber game and epidemic model examine strategies to limit malware spread across networks with arbitrary topologies.
+
+Authors: Mousa Tayseer Jafar, Lu-Xing Yang, Gang Li, Robin Doss, Kon Mouzakis, Rajesh Vasa, Helge Janicke, Ahmed Ibrahim, Ahmed Mohsin, Iqbal H. Sarker, Kristen Moore, Seyit Camtepe, Diksha Goel
+Date: 2026-02
+Status: Journal article · 2026
+Source: https://doi.org/10.1016/j.ins.2025.122753
+
+### Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects
+
+A taxonomy reviews explainable AI methods for security automation and trustworthy digital twins, with challenges and research directions.
+
+Authors: Iqbal H. Sarker, Helge Janicke, Ahmad Mohsin, Asif Gill, Leandros Maglaras
+Date: 2024-08
+Status: Journal article · 2024
+Source: https://doi.org/10.1016/j.icte.2024.05.007
+
+### Automated Sensor Node Malicious Activity Detection with Explainability Analysis
+
+Explainable machine learning helps detect malicious sensor node behavior in connected systems.
+
+Authors: Md Zubair, Helge Janicke, Ahmad Mohsin, Leandros Maglaras, Iqbal H. Sarker
+Date: 2024-06-07
+Status: Journal article · 2024
+Source: https://doi.org/10.3390/s24123712
+
+### SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems
+
+Stochastic software architecture models and verification techniques assess behavior and reliability in complex systems of systems.
+
+Authors: Ahmad Mohsin, Naeem Khalid Janjua, Syed M. S. Islam, Muhammad Ali Babar
+Date: 2020
+Status: Journal article · 2020
+Source: https://doi.org/10.1109/access.2020.3025934
+
+### Service description languages in cloud computing: state-of-the-art and research issues
+
+A state-of-the-art review examines cloud service description languages and open research challenges for service interoperability.
+
+Authors: Falak Nawaz, Ahmad Mohsin, Naeem Khalid Janjua
+Date: 2019-06
+Status: Journal article · 2019
+Source: https://doi.org/10.1007/s11761-019-00263-z
+
+### A review and future directions of SOA-based software architecture modeling approaches for System of Systems
+
+A review of service-oriented architecture modeling for systems of systems identifies approaches and future research needs.
+
+Authors: Ahmad Mohsin, Naeem Khalid Janjua
+Date: 2018-10-24
+Status: Journal article · 2018
+Source: https://doi.org/10.1007/s11761-018-0245-1
+
+### An Automated Approach for Web Services Architectural Style Selection
+
+A rule-based decision-support method combines weighted criteria and software quality requirements to help select an appropriate architecture for web services.
+
+Authors: Ahmad Mohsin, Syda Fatima, Aman Ullah Khan, Falak Nawaz
+Date: 2016
+Status: Journal article · 2016
+Source: https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf
+
+### Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique
+
+A hybrid round-robin and shortest-job-first scheduling method targets lower average waiting time in multicore systems.
+
+Authors: Ahmad Mohsin, Muhammad Imran Rafique, Sumbul Aziz Khan, Qurratulain Munir
+Date: 2013
+Status: Journal article · 2013
+Source: https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html
+
+### Security Risks and Privacy Challenges in Digital Twins
+
+Examines security and privacy risks across digital twin architectures and lifecycles, using design-stage and operational safeguards and a smart manufacturing case study.
+
+Authors: Ahmad Mohsin, Helge Janicke, David Holmes, Iqbal H. Sarker, Surya Nepal
+Date: 2026
+Status: See record
+Source: https://doi.org/10.1016/B978-0-443-43896-7.00016-9
+
+### Efficient Phishing Website Detection with Typed Decision Models
+
+A two-stage phishing website detector combines typed decision models with selective escalation to a stronger model, improving runtime efficiency and supporting adaptation to changing data.
+
+Authors: Georg Goldenits, Sebastian Raubitzek, Ahmad Mohsin, Helge Janicke, Andreas Ekelhart
+Date: 2026
+Status: Preprint · 2026
+Source: https://arxiv.org/abs/2612.16558
+
+### Expertise capture in workplace AI
+
+A framework traces how workplace AI absorbs professional knowledge and examines attribution, separation, and revocation of worker contributions.
+
+Authors: Andreas Ekelhart, Ahmad Mohsin, Iqbal H. Sarker, Helge Janicke
+Date: 2026
+Status: Preprint or research manuscript · 2026
+Source: https://arxiv.org/abs/2611.21456
+
+### Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis
+
+Retrieval-augmented generation grounds SME question answering in contextual knowledge to address misinformation from large language models.
+
+Authors: Md. Samiul Islam, Iqbal H. Sarker, Chadni Islam, Ahmad Mohsin, Ahmed Ibrahim, Helge Janicke
+Date: 2026
+Status: Preprint or research manuscript · 2026
+Source: https://arxiv.org/abs/2608.00006
+
+### HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems
+
+A semantic cyber-physical digital twin combines deterministic rules and fuzzy reasoning for interpretable security monitoring.
+
+Authors: David Holmes, Ahmad Moshin, Surya Nepal, Leslie Sikos, Iqbal Sarker, Helge Yanicke
+Date: 2026
+Status: Preprint or research manuscript · 2026
+Source: https://arxiv.org/abs/2605.11682
+
+### Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs
+
+A secure code generation framework evaluates in-context learning, security patterns, and code quality across large language models.
+
+Authors: Ahmad Mohsin, Helge Janicke, Adrian Wood, Iqbal H. Sarker, Leandros Maglaras, Naeem Janjua
+Date: 2024
+Status: Preprint or research manuscript · 2024
+Source: https://arxiv.org/abs/2406.12513
+
+### DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense
+
+Knowledge graph grounding supports large language model reasoning for blue-team cyber defense and security decision-making.
+
+Authors: Zhen Wang, Kristen Moore, Qin Wang, Guangsheng Yu, Minjune Kim, Diksha Goel, Gang Li, Ahmed Ibrahim, Ahmad Mohsin, Helge Janicke
+Date: 2026
+Status: Preprint or research manuscript · 2026
+Source: https://arxiv.org/abs/2606.21059
+
+### Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics
+
+Investigates simulation-based prediction and validation of smart system architecture properties using Markovian semantics.
+
+Authors: Ahmad Mohsin, Naeem Khalid Janjua, Syed M. S. Islam, Martin Masek, Helge Janicke, Iqbal H. Sarker
+Date: 2023
+Status: Research manuscript · 2023
+Source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4519603
+
+### Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems
+
+Establishes conceptual foundations for systems-of-information systems, examining their defining characteristics, practical implications, and future research directions.
+
+Authors: Valdemar Vicente Graciano Neto, Bruno Gabriel Araújo Lebtag, Paulo Gabriel Teixeira, Priscilla Batista, Vinícius Carvalho Lopes, Jamal El-Hachem, Jérémy Buisson, Flavio Oquendo, Juliana Fernandes, Francisco Ferreira, Rodrigo Pereira dos Santos, Davi Viana, Everton Cavalcante, Mohamad Kassab, Ahmad Mohsin, Roberto Oliveira, Vânia Neves, Maria Istela Cagnin, Elisa Yumi Nakagawa
+Date: 2021
+Status: Preprint · 2021
+Source: https://arxiv.org/abs/2103.14100
+
+### A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems
+
+A railway operational technology virtual twin supports secure-by-design, AI-assisted threat modeling of signaling and control environments.
+
+Authors: Narendra Neupane, Ahmad Mohsin, Iqbal H. Sarker, Leslie F. Sikos, Helge Janicke
+Date: 2026
+Status: Conference paper · 2026
+Source: https://doi.org/10.1016/j.procs.2026.09.272
+
+### Software Architecting in the Brazilian Industry: Results of a Prior Survey
+
+An industry survey examines how Brazilian software organizations assign architecture responsibilities and formalize the architect role.
+
+Authors: Valdemar Neto, Mohamad Kassab, Diana Santos, Andrey França, Edson OliveiraJr, Rafael Frantz, Ahmad Mohsin, Marcos Kalinowski
+Date: 2026
+Status: Conference paper · 2026
+Source: https://doi.org/10.5220/0014573100004018
+
+### TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation
+
+A network traffic simulation method learns communication timing patterns to produce realistic security research traces.
+
+Authors: Kristen Moore, Diksha Goel, Cody James Christopher, Zhen Wang, Minjune Kim, Ahmed Ibrahim, Ahmad Mohsin, Seyit Camtepe
+Date: 2025-12-08
+Status: Conference paper · 2025
+Source: https://doi.org/10.1109/acsac67867.2025.00097
+
+### CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders
+
+Large language models and knowledge graphs support cyber defenders with contextual investigation and security operations workflows.
+
+Authors: Minjune Kim, Jeff Wang, Kristen Moore, Diksha Goel, Derui Wang, Ahmad Mohsin, Ahmed Ibrahim, Robin Doss, Seyit Camtepe, Helge Janicke
+Date: 2025-05-08
+Status: Conference paper · 2025
+Source: https://doi.org/10.1145/3701716.3715171
+
+### Generating Test Cases with Large Language Model: Frameworks and Challenges
+
+A review of large language model approaches to software test case generation examines frameworks and practical challenges.
+
+Authors: Mahnaz Reza Hosseini, Naeem Khalid Janjua, Ahmad Mohsin, Saeed Ur Rahman
+Date: 2025-11
+Status: Conference paper · 2025
+Source: https://doi.org/10.1109/icebe68123.2025.00041
+
+### Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations
+
+A digital twin security perspective connects design-stage shift-left testing with operational shift-right monitoring.
+
+Authors: Ahmad Mohsin, Helge Janicke, Surya Nepal, David Holmes
+Date: 2023-11-01
+Status: Conference paper · 2023
+Source: https://doi.org/10.1109/tps-isa58951.2023.00042
+
+### DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain
+
+A directed acyclic graph blockchain design addresses privacy and scalability in intelligent building environments.
+
+Authors: Syed Irfan Raza Naqvi, Zheng Jiang Bin, Ahmad Mohsin, Muhammad Pervez Akhter, Muhammad Mueez Ur Rahman
+Date: 2023-12-20
+Status: Conference paper · 2023
+Source: https://doi.org/10.1109/icosst60641.2023.10414234
+
+### Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures
+
+Model synthesis and stochastic verification examine dynamic architecture changes in systems of systems.
+
+Authors: Ahmad Mohsin, Naeem Khalid Janjua, Martin Masek, Valdemar Vicente Graciano Neto
+Date: 2020-10-17
+Status: Conference paper · 2020
+Source: https://doi.org/10.1109/icacsis51025.2020.9263119
+
+### Constituent System Design: A Software Architecture Approach
+
+A software architecture approach addresses the design of constituent systems within a larger system of systems.
+
+Authors: Paulo Gabriel Teixeira, Bruno Gabriel Araujo Lebtag, Rodrigo Pereira dos Santos, Juliana Fernandes, Ahmad Mohsin, Mohamad Kassab, Valdemar Vicente Graciano Neto
+Date: 2020-03
+Status: Conference paper · 2020
+Source: https://doi.org/10.1109/icsa-c50368.2020.00045
+
+### Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects
+
+A taxonomy organizes modeling approaches for dynamic systems-of-systems architecture and identifies research gaps.
+
+Authors: Ahmad Mohsin, Naeem Khalid Janjua, Syed M.S. Islam, Valdemar Vicente Graciano Neto
+Date: 2019-05
+Status: Conference paper · 2019
+Source: https://doi.org/10.1109/sysose.2019.8753877
+
+### A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications
+
+A measurement framework quantifies fault tolerance in web-centric mobile applications.
+
+Authors: Ahmad Mohsin, Syed Irfan Raza Naqvi, Aman Ullah Khan, Tariq Naeem, Muhammad Ali AsadUllah
+Date: 2017-04
+Status: Conference paper · 2017
+Source: https://doi.org/10.1109/comtech.2017.8065752
+
+### Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages
+
+Rule-based runtime inspection detects malicious code in SOAP messages during service communication.
+
+Authors: Ahmad Mohsin, Sundas Asghar, Tariq Naeem
+Date: 2016-12
+Status: Conference paper · 2016
+Source: https://doi.org/10.1109/inmic.2016.7840097
+
+### Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection
+
+A rule-based multicriteria method supports selection among software-as-a-service application architectures.
+
+Authors: Falak Nawaz, Ahmad Mohsin, Syda Fatima, Naeem Khalid Janjua
+Date: 2015
+Status: Conference paper · 2015
+Source: https://doi.org/10.1007/978-3-319-25261-2_12
+
+### Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model
+
+A comparison of Solaris and Linux thread models examines the transition from M:N to 1:1 threading semantics.
+
+Authors: Ahmad Mohsin, Syed Irfan Raza, Syda Fatima
+Date: 2014
+Status: Conference paper · 2014
+Source: https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html
+
+### Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework
+
+Proposes a lightweight approach to representing nonfunctional requirements in software design artifacts early in development.
+
+Authors: Muhammad Summair Raza, Ahmad Mohsin
+Date: 2014
+Status: Conference paper · 2014
+Source: https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework
+
+### An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components
+
+An integration approach addresses semantic mismatch among commercial off-the-shelf software components.
+
+Authors: Muhammad Summair Raza, Shafqat Hussain Majoka, Ahmad Mohsin
+Date: 2010-12-21
+Status: Conference paper · 2010
+Source: https://doi.org/10.1145/1943628.1943636
+
+### A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems
+
+Develops a stochastic architecture modeling and analysis framework for complex systems-of-systems, integrating formal representations, model checking, and simulation-based validation.
+
+Authors: Ahmad Mohsin
+Date: 2021
+Status: PhD thesis · 2021
+Source: https://ro.ecu.edu.au/theses/2472/
+
+### Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis
+
+Integrates industrial cybersecurity knowledge and machine learning resources to support threat intelligence, knowledge graph research, and AI-driven analysis of smart manufacturing environments.
+
+Authors: Padmeswari Nandiya, Ahmad Mohsin, Iqbal H. Sarker, Ahmed Ibrahim, Helge Janicke
+Date: 2026
+Status: Research dataset · 2026
+Source: https://ro.ecu.edu.au/datasets/167/
+
+Citation exports: https://ahmadspm.github.io/research-info/publications.bib
+https://ahmadspm.github.io/research-info/publications.ris
+https://ahmadspm.github.io/research-info/publications.csl.json
