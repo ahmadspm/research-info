@@ -51,3 +51,9 @@ This public portfolio contains research summaries, publications, funded research
 - [Google Scholar](https://scholar.google.com/citations?user=t8exO3cAAAAJ)
 - [GitHub](https://github.com/ahmadspm)
 - [DBLP](https://dblp.org/pid/43/9280.html)
+
+## Topic-based publication discovery
+
+- [Research literature by topic](https://ahmadspm.github.io/research-info/literature/index.html): thematic bibliography of 42 research outputs.
+- [Publication catalog](https://ahmadspm.github.io/research-info/publication-catalog.json): machine-readable titles, canonical URLs and topic classifications.
+- [Research knowledge graph](https://ahmadspm.github.io/research-info/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
