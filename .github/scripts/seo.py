@@ -104,6 +104,28 @@ def inventory(root):
     return pages, helpers
 
 
+def check_llms(root, canonical):
+    """Validate optional AI discovery guide links within this project only."""
+    guide = root / "llms.txt"
+    if not guide.exists():
+        return []
+    errors = []
+    for url in re.findall(r"\[[^\]\n]+\]\((https?://[^)\s]+)\)", guide.read_text(encoding="utf-8")):
+        if not url.startswith(BASE):
+            continue
+        if url == BASE + "sitemap.xml":
+            # The sitemap is generated and validated by the caller.
+            continue
+        target = urlsplit(url)
+        rel = unquote(target.path[len("/research-info/"):])
+        if not rel or rel.endswith("/") or rel.endswith(".html"):
+            if url not in canonical:
+                errors.append(f"llms.txt: target is not a canonical indexable HTML URL: {url}")
+        elif target.query or target.fragment or ".." in Path(rel).parts or not (root / rel).is_file():
+            errors.append(f"llms.txt: invalid or missing project resource: {url}")
+    return errors
+
+
 def check_pages(root):
     pages, helpers = inventory(root)
     errors = []
@@ -152,6 +174,7 @@ def check_pages(root):
                 errors.append(f"{rel}: missing internal link {href}")
             elif target.fragment and target_rel in pages and unquote(target.fragment) not in pages[target_rel].ids:
                 errors.append(f"{rel}: missing static anchor {href}")
+    errors.extend(check_llms(root, canonical))
     return canonical, errors
 
 
@@ -210,7 +233,7 @@ def main():
             )
     else:
         print(f"Sitemap contains all {len(urls)} canonical pages; no drift.")
-    print("Validated titles, descriptions, viewport, H1, canonical URLs, JSON-LD and static project links.")
+    print("Validated titles, descriptions, viewport, H1, canonical URLs, JSON-LD, static project links and llms.txt project references.")
 
 
 if __name__ == "__main__":
