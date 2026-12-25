@@ -57,3 +57,13 @@ This public portfolio contains research summaries, publications, funded research
 - [Research literature by topic](https://ahmadspm.github.io/research-info/literature/index.html): thematic bibliography of 42 research outputs.
 - [Publication catalog](https://ahmadspm.github.io/research-info/publication-catalog.json): machine-readable titles, canonical URLs and topic classifications.
 - [Research knowledge graph](https://ahmadspm.github.io/research-info/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
+
+## Thematic literature pages
+- [Intrusion detection and adversarial machine learning](https://ahmadspm.github.io/research-info/literature/intrusion-detection-and-adversarial-machine-learning.html)
+- [Neuro-symbolic AI and knowledge graphs](https://ahmadspm.github.io/research-info/literature/neuro-symbolic-ai-and-knowledge-graphs.html)
+- [Digital twins and industrial cybersecurity](https://ahmadspm.github.io/research-info/literature/digital-twins-and-industrial-cybersecurity.html)
+- [Human–AI collaboration and trustworthy AI](https://ahmadspm.github.io/research-info/literature/human-ai-collaboration-and-trustworthy-ai.html)
+- [Network security and simulation](https://ahmadspm.github.io/research-info/literature/network-security-and-simulation.html)
+- [Software architecture and systems of systems](https://ahmadspm.github.io/research-info/literature/software-architecture-and-systems-of-systems.html)
+- [LLM security and software engineering](https://ahmadspm.github.io/research-info/literature/llm-security-and-software-engineering.html)
+- [Privacy and intelligent buildings](https://ahmadspm.github.io/research-info/literature/privacy-and-intelligent-buildings.html)
