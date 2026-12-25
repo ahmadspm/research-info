@@ -67,3 +67,5 @@ This public portfolio contains research summaries, publications, funded research
 - [Software architecture and systems of systems](https://ahmadspm.github.io/research-info/literature/software-architecture-and-systems-of-systems.html)
 - [LLM security and software engineering](https://ahmadspm.github.io/research-info/literature/llm-security-and-software-engineering.html)
 - [Privacy and intelligent buildings](https://ahmadspm.github.io/research-info/literature/privacy-and-intelligent-buildings.html)
+
+- [Complete research output inventory](https://ahmadspm.github.io/research-info/llms-full.txt): all 42 research output titles, links and topic classifications.
