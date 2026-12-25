@@ -1,0 +1,483 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+      "name": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
+      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Intrusion detection and adversarial machine learning"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+      "name": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
+      "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Neuro-symbolic AI and knowledge graphs"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+      "name": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+      "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Human–AI collaboration and trustworthy AI"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+      "name": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Neuro-symbolic AI and knowledge graphs"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+      "name": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
+      "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Intrusion detection and adversarial machine learning"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+      "name": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
+      "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Intrusion detection and adversarial machine learning"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+      "name": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
+      "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Human–AI collaboration and trustworthy AI"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+      "name": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
+      "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Network security and simulation"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+      "name": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+      "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+      "name": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
+      "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Intrusion detection and adversarial machine learning"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+      "name": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+      "name": "Service description languages in cloud computing: state-of-the-art and research issues",
+      "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+      "name": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+      "name": "An Automated Approach for Web Services Architectural Style Selection",
+      "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+      "name": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
+      "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Network security and simulation"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+      "name": "Security Risks and Privacy Challenges in Digital Twins",
+      "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
+      "name": "Efficient Phishing Website Detection with Typed Decision Models",
+      "url": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Intrusion detection and adversarial machine learning"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#output",
+      "name": "Expertise capture in workplace AI",
+      "url": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Human–AI collaboration and trustworthy AI"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
+      "name": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
+      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Human–AI collaboration and trustworthy AI"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "LLM security and software engineering"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
+      "name": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
+      "name": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
+      "url": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "LLM security and software engineering"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
+      "name": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
+      "url": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Neuro-symbolic AI and knowledge graphs"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
+      "name": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
+      "url": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#output",
+      "name": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+      "name": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+      "name": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
+      "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+      "name": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
+      "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Network security and simulation"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+      "name": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
+      "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Neuro-symbolic AI and knowledge graphs"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Human–AI collaboration and trustworthy AI"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+      "name": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
+      "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "LLM security and software engineering"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+      "name": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
+      "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+      "name": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
+      "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Privacy and intelligent buildings"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+      "name": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
+      "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+      "name": "Constituent System Design: A Software Architecture Approach",
+      "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+      "name": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
+      "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+      "name": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
+      "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+      "name": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
+      "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Network security and simulation"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+      "name": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
+      "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+      "name": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
+      "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Network security and simulation"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+      "name": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
+      "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+      "name": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
+      "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+      "name": "A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems",
+      "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Software architecture and systems of systems"
+        }
+      ]
+    },
+    {
+      "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+      "name": "Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis",
+      "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital twins and industrial cybersecurity"
+        }
+      ]
+    }
+  ]
+}
