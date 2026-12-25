@@ -1,0 +1,407 @@
+[
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+    "name": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+    "description": "A taxonomy reviews explainable AI methods for security automation and trustworthy digital twins, with challenges and research directions.",
+    "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Asif Gill"
+      },
+      {
+        "@type": "Person",
+        "name": "Leandros Maglaras"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+    "datePublished": "2024-08",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "4",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "10",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "ICT Express",
+          "issn": "2405-9595"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1016/j.icte.2024.05.007",
+    "sameAs": "https://doi.org/10.1016/j.icte.2024.05.007",
+    "pageStart": "935",
+    "pageEnd": "958",
+    "keywords": [
+      "Explainable AI",
+      "Cybersecurity Automation",
+      "Digital Twin Security",
+      "Trustworthy AI"
+    ],
+    "recordType": "Journal article · 2024"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+    "name": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
+    "description": "Explainable machine learning helps detect malicious sensor node behavior in connected systems.",
+    "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Md Zubair"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Leandros Maglaras"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
+    "datePublished": "2024-06-07",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "12",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "24",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Sensors",
+          "issn": "1424-8220"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.3390/s24123712",
+    "sameAs": "https://doi.org/10.3390/s24123712",
+    "pageStart": "3712",
+    "keywords": [
+      "IoT Sensor Security",
+      "Explainable Anomaly Detection",
+      "Imbalanced Data"
+    ],
+    "recordType": "Journal article · 2024"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+    "name": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
+    "description": "Stochastic software architecture models and verification techniques assess behavior and reliability in complex systems of systems.",
+    "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      },
+      {
+        "@type": "Person",
+        "name": "Syed M. S. Islam"
+      },
+      {
+        "@type": "Person",
+        "name": "Muhammad Ali Babar"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
+    "datePublished": "2020",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "8",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "IEEE Access",
+        "issn": "2169-3536"
+      }
+    },
+    "identifier": "https://doi.org/10.1109/access.2020.3025934",
+    "sameAs": "https://doi.org/10.1109/access.2020.3025934",
+    "pageStart": "177580",
+    "pageEnd": "177603",
+    "keywords": [
+      "Systems-of-Systems Engineering",
+      "Stochastic Modeling",
+      "Architecture Verification"
+    ],
+    "recordType": "Journal article · 2020"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+    "name": "Service description languages in cloud computing: state-of-the-art and research issues",
+    "description": "A state-of-the-art review examines cloud service description languages and open research challenges for service interoperability.",
+    "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Falak Nawaz"
+      },
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Service description languages in cloud computing: state-of-the-art and research issues",
+    "datePublished": "2019-06",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "2",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "13",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Service Oriented Computing and Applications",
+          "issn": "1863-2386"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1007/s11761-019-00263-z",
+    "sameAs": "https://doi.org/10.1007/s11761-019-00263-z",
+    "pageStart": "109",
+    "pageEnd": "125",
+    "keywords": [
+      "Cloud Service Interoperability",
+      "Service Description",
+      "Service Discovery"
+    ],
+    "recordType": "Journal article · 2019"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+    "name": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
+    "description": "A review of service-oriented architecture modeling for systems of systems identifies approaches and future research needs.",
+    "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Naeem Khalid Janjua"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
+    "datePublished": "2018-10-24",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "issueNumber": "3-4",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "12",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Service Oriented Computing and Applications",
+          "issn": "1863-2386"
+        }
+      }
+    },
+    "identifier": "https://doi.org/10.1007/s11761-018-0245-1",
+    "sameAs": "https://doi.org/10.1007/s11761-018-0245-1",
+    "pageStart": "183",
+    "pageEnd": "200",
+    "keywords": [
+      "Service-Oriented Architecture",
+      "Systems of Systems",
+      "Architecture Modeling"
+    ],
+    "recordType": "Journal article · 2018"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "name": "An Automated Approach for Web Services Architectural Style Selection",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Syda Fatima"
+      },
+      {
+        "@type": "Person",
+        "name": "Aman Ullah Khan"
+      },
+      {
+        "@type": "Person",
+        "name": "Falak Nawaz"
+      }
+    ],
+    "datePublished": "2016",
+    "description": "A rule-based decision-support method combines weighted criteria and software quality requirements to help select an appropriate architecture for web services.",
+    "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+    "identifier": "https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf",
+    "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "An Automated Approach for Web Services Architectural Style Selection",
+    "keywords": [
+      "Software Architecture",
+      "Web Services",
+      "Decision Support",
+      "Quality Attributes"
+    ],
+    "recordType": "Journal article · 2016"
+  },
+  {
+    "@type": "ScholarlyArticle",
+    "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+    "name": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
+    "description": "A hybrid round-robin and shortest-job-first scheduling method targets lower average waiting time in multicore systems.",
+    "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Muhammad Imran Rafique"
+      },
+      {
+        "@type": "Person",
+        "name": "Sumbul Aziz Khan"
+      },
+      {
+        "@type": "Person",
+        "name": "Qurratulain Munir"
+      }
+    ],
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#webpage"
+    },
+    "inLanguage": "en",
+    "headline": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
+    "datePublished": "2013",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "International Journal of Information Technology and Electrical Engineering"
+    },
+    "keywords": [
+      "Multicore Scheduling",
+      "Runtime Optimization",
+      "Resource Management"
+    ],
+    "recordType": "Journal article · 2013"
+  },
+  {
+    "@type": "Chapter",
+    "headline": "Security Risks and Privacy Challenges in Digital Twins",
+    "name": "Security Risks and Privacy Challenges in Digital Twins",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ahmad Mohsin",
+        "@id": "https://ahmadspm.github.io/research-info/#person",
+        "url": "https://ahmadspm.github.io/research-info/"
+      },
+      {
+        "@type": "Person",
+        "name": "Helge Janicke"
+      },
+      {
+        "@type": "Person",
+        "name": "David Holmes"
+      },
+      {
+        "@type": "Person",
+        "name": "Iqbal H. Sarker"
+      },
+      {
+        "@type": "Person",
+        "name": "Surya Nepal"
+      }
+    ],
+    "datePublished": "2026",
+    "isPartOf": {
+      "@type": "Book",
+      "name": "Foundations of Digital Twins",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Elsevier"
+      }
+    },
+    "pageStart": "239",
+    "pageEnd": "252",
+    "identifier": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9",
+    "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+    "description": "Examines security and privacy risks across digital twin architectures and lifecycles, using design-stage and operational safeguards and a smart manufacturing case study.",
+    "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+    "mainEntityOfPage": {
+      "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#webpage"
+    },
+    "inLanguage": "en",
+    "sameAs": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9"
+  }
+]
