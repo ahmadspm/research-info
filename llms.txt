@@ -54,7 +54,7 @@ This public portfolio contains research summaries, publications, funded research
 
 ## Topic-based publication discovery
 
-- [Research literature by topic](https://ahmadspm.github.io/research-info/literature/index.html): thematic bibliography of 42 research outputs.
+- [Research literature by topic](https://ahmadspm.github.io/research-info/literature/): thematic bibliography of 42 research outputs.
 - [Publication catalog](https://ahmadspm.github.io/research-info/publication-catalog.json): machine-readable titles, canonical URLs and topic classifications.
 - [Research knowledge graph](https://ahmadspm.github.io/research-info/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
 
