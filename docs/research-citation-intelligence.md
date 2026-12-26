@@ -12,7 +12,7 @@ The objective is to measure whether publication-specific scientific evidence can
 
 No unauthorized manuscript hosting, external-account modifications, false citations, or artificial citation manipulation.
 
-Dashboard: https://ahmadspm.github.io/research-info/dashboard/
+Dashboard: https://ahmadmohsin.org/dashboard/
 
 Audit sources: academic-index snapshot, portfolio evidence profiles, and baseline observations in the data directory. The dashboard is not included in the crawl sitemap.
 

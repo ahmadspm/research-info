@@ -14,8 +14,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -28,11 +28,11 @@
     ],
     "datePublished": "2026",
     "description": "A two-stage phishing website detector combines typed decision models with selective escalation to a stronger model, improving runtime efficiency and supporting adaptation to changing data.",
-    "url": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
+    "url": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
     "identifier": "https://arxiv.org/abs/2612.16558",
-    "@id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
+    "@id": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Efficient Phishing Website Detection with Typed Decision Models",
@@ -46,10 +46,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#output",
+    "@id": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html#output",
     "name": "Expertise capture in workplace AI",
     "description": "A framework traces how workplace AI absorbs professional knowledge and examines attribution, separation, and revocation of worker contributions.",
-    "url": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html",
+    "url": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html",
     "author": [
       {
         "@type": "Person",
@@ -58,8 +58,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -71,7 +71,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Expertise capture in workplace AI",
@@ -87,10 +87,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
+    "@id": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
     "name": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
     "description": "Retrieval-augmented generation grounds SME question answering in contextual knowledge to address misinformation from large language models.",
-    "url": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
+    "url": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
     "author": [
       {
         "@type": "Person",
@@ -107,8 +107,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -120,7 +120,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
@@ -136,10 +136,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
+    "@id": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
     "name": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
     "description": "A semantic cyber-physical digital twin combines deterministic rules and fuzzy reasoning for interpretable security monitoring.",
-    "url": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
+    "url": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
     "author": [
       {
         "@type": "Person",
@@ -167,7 +167,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#webpage"
     },
     "inLanguage": "en",
     "headline": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
@@ -183,16 +183,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
+    "@id": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
     "name": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
     "description": "A secure code generation framework evaluates in-context learning, security patterns, and code quality across large language models.",
-    "url": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
+    "url": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -216,7 +216,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
@@ -232,10 +232,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
+    "@id": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
     "name": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
     "description": "Knowledge graph grounding supports large language model reasoning for blue-team cyber defense and security decision-making.",
-    "url": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
+    "url": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
     "author": [
       {
         "@type": "Person",
@@ -272,8 +272,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -281,7 +281,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#webpage"
     },
     "inLanguage": "en",
     "headline": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
@@ -302,8 +302,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -328,11 +328,11 @@
     ],
     "datePublished": "2023",
     "description": "Investigates simulation-based prediction and validation of smart system architecture properties using Markovian semantics.",
-    "url": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
+    "url": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
     "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4519603",
-    "@id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
+    "@id": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
@@ -407,8 +407,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -429,11 +429,11 @@
     ],
     "datePublished": "2021",
     "description": "Establishes conceptual foundations for systems-of-information systems, examining their defining characteristics, practical implications, and future research directions.",
-    "url": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html",
+    "url": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html",
     "identifier": "https://arxiv.org/abs/2103.14100",
-    "@id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#output",
+    "@id": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",

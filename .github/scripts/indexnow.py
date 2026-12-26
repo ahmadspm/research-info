@@ -19,7 +19,7 @@ def safe_url(url):
     u = urlsplit(url)
     return (
         url.startswith(BASE) and u.scheme == "https"
-        and u.netloc == "ahmadspm.github.io" and not u.fragment and not u.query
+        and u.netloc == urlsplit(BASE).netloc and not u.fragment and not u.query
         and ".." not in u.path.split("/")
     )
 

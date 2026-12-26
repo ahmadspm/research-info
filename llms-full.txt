@@ -4,212 +4,212 @@ This index covers all 42 research outputs currently listed in the portfolio. Top
 
 ## Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach
 
-- Record: https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html
+- Record: https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html
 - Research topics: Intrusion detection and adversarial machine learning
 
 ## NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing
 
-- Record: https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html
+- Record: https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html
 - Research topics: Neuro-symbolic AI and knowledge graphs; Digital twins and industrial cybersecurity
 
 ## A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy
 
-- Record: https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html
+- Record: https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html
 - Research topics: Human–AI collaboration and trustworthy AI
 
 ## Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html
+- Record: https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html
 - Research topics: Neuro-symbolic AI and knowledge graphs; Digital twins and industrial cybersecurity
 
 ## A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis
 
-- Record: https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html
+- Record: https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html
 - Research topics: Intrusion detection and adversarial machine learning
 
 ## Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis
 
-- Record: https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html
+- Record: https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html
 - Research topics: Intrusion detection and adversarial machine learning
 
 ## SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs
 
-- Record: https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html
+- Record: https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html
 - Research topics: Human–AI collaboration and trustworthy AI
 
 ## Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling
 
-- Record: https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html
+- Record: https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html
 - Research topics: Network security and simulation
 
 ## Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects
 
-- Record: https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html
+- Record: https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## Automated Sensor Node Malicious Activity Detection with Explainability Analysis
 
-- Record: https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html
+- Record: https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html
 - Research topics: Intrusion detection and adversarial machine learning
 
 ## SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html
+- Record: https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html
 - Research topics: Software architecture and systems of systems
 
 ## Service description languages in cloud computing: state-of-the-art and research issues
 
-- Record: https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html
+- Record: https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html
 - Research topics: Software architecture and systems of systems
 
 ## A review and future directions of SOA-based software architecture modeling approaches for System of Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html
+- Record: https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html
 - Research topics: Software architecture and systems of systems
 
 ## An Automated Approach for Web Services Architectural Style Selection
 
-- Record: https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html
+- Record: https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html
 - Research topics: Software architecture and systems of systems
 
 ## Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique
 
-- Record: https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html
+- Record: https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html
 - Research topics: Network security and simulation
 
 ## Security Risks and Privacy Challenges in Digital Twins
 
-- Record: https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html
+- Record: https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## Efficient Phishing Website Detection with Typed Decision Models
 
-- Record: https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html
+- Record: https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html
 - Research topics: Intrusion detection and adversarial machine learning
 
 ## Expertise capture in workplace AI
 
-- Record: https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html
+- Record: https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html
 - Research topics: Human–AI collaboration and trustworthy AI
 
 ## Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis
 
-- Record: https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html
+- Record: https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html
 - Research topics: Human–AI collaboration and trustworthy AI; LLM security and software engineering
 
 ## HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html
+- Record: https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs
 
-- Record: https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html
+- Record: https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html
 - Research topics: LLM security and software engineering
 
 ## DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense
 
-- Record: https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html
+- Record: https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html
 - Research topics: Neuro-symbolic AI and knowledge graphs
 
 ## Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics
 
-- Record: https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html
+- Record: https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html
 - Research topics: Software architecture and systems of systems
 
 ## Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html
+- Record: https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html
 - Research topics: Software architecture and systems of systems
 
 ## A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html
+- Record: https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## Software Architecting in the Brazilian Industry: Results of a Prior Survey
 
-- Record: https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html
+- Record: https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html
 - Research topics: Software architecture and systems of systems
 
 ## TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation
 
-- Record: https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html
+- Record: https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html
 - Research topics: Network security and simulation
 
 ## CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders
 
-- Record: https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html
+- Record: https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html
 - Research topics: Neuro-symbolic AI and knowledge graphs; Human–AI collaboration and trustworthy AI
 
 ## Generating Test Cases with Large Language Model: Frameworks and Challenges
 
-- Record: https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html
+- Record: https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html
 - Research topics: LLM security and software engineering
 
 ## Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations
 
-- Record: https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html
+- Record: https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain
 
-- Record: https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html
+- Record: https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html
 - Research topics: Privacy and intelligent buildings
 
 ## Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures
 
-- Record: https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html
+- Record: https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html
 - Research topics: Software architecture and systems of systems
 
 ## Constituent System Design: A Software Architecture Approach
 
-- Record: https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html
+- Record: https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html
 - Research topics: Software architecture and systems of systems
 
 ## Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects
 
-- Record: https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html
+- Record: https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html
 - Research topics: Software architecture and systems of systems
 
 ## A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications
 
-- Record: https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html
+- Record: https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html
 - Research topics: Software architecture and systems of systems
 
 ## Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages
 
-- Record: https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html
+- Record: https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html
 - Research topics: Network security and simulation
 
 ## Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection
 
-- Record: https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html
+- Record: https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html
 - Research topics: Software architecture and systems of systems
 
 ## Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model
 
-- Record: https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html
+- Record: https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html
 - Research topics: Network security and simulation
 
 ## Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework
 
-- Record: https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html
+- Record: https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html
 - Research topics: Software architecture and systems of systems
 
 ## An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components
 
-- Record: https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html
+- Record: https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html
 - Research topics: Software architecture and systems of systems
 
 ## A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems
 
-- Record: https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html
+- Record: https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html
 - Research topics: Software architecture and systems of systems
 
 ## Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis
 
-- Record: https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html
+- Record: https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html
 - Research topics: Digital twins and industrial cybersecurity
 
 ## Existing publication summaries and bibliographic metadata
@@ -349,7 +349,7 @@ A hybrid round-robin and shortest-job-first scheduling method targets lower aver
 Authors: Ahmad Mohsin, Muhammad Imran Rafique, Sumbul Aziz Khan, Qurratulain Munir
 Date: 2013
 Status: Journal article · 2013
-Source: https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html
+Source: https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html
 
 ### Security Risks and Privacy Challenges in Digital Twins
 
@@ -556,7 +556,7 @@ A comparison of Solaris and Linux thread models examines the transition from M:N
 Authors: Ahmad Mohsin, Syed Irfan Raza, Syda Fatima
 Date: 2014
 Status: Conference paper · 2014
-Source: https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html
+Source: https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html
 
 ### Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework
 
@@ -594,6 +594,6 @@ Date: 2026
 Status: Research dataset · 2026
 Source: https://ro.ecu.edu.au/datasets/167/
 
-Citation exports: https://ahmadspm.github.io/research-info/publications.bib
-https://ahmadspm.github.io/research-info/publications.ris
-https://ahmadspm.github.io/research-info/publications.csl.json
+Citation exports: https://ahmadmohsin.org/publications.bib
+https://ahmadmohsin.org/publications.ris
+https://ahmadmohsin.org/publications.csl.json

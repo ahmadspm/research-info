@@ -1,10 +1,10 @@
 [
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+    "@id": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
     "name": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
     "description": "A railway operational technology virtual twin supports secure-by-design, AI-assisted threat modeling of signaling and control environments.",
-    "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+    "url": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
     "author": [
       {
         "@type": "Person",
@@ -13,8 +13,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -30,7 +30,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#webpage"
     },
     "inLanguage": "en",
     "headline": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
@@ -58,10 +58,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+    "@id": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
     "name": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
     "description": "An industry survey examines how Brazilian software organizations assign architecture responsibilities and formalize the architect role.",
-    "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+    "url": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
     "author": [
       {
         "@type": "Person",
@@ -90,8 +90,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -99,7 +99,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
@@ -122,10 +122,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+    "@id": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
     "name": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
     "description": "A network traffic simulation method learns communication timing patterns to produce realistic security research traces.",
-    "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+    "url": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
     "author": [
       {
         "@type": "Person",
@@ -154,8 +154,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -163,7 +163,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#webpage"
     },
     "inLanguage": "en",
     "headline": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
@@ -185,10 +185,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+    "@id": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
     "name": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
     "description": "Large language models and knowledge graphs support cyber defenders with contextual investigation and security operations workflows.",
-    "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+    "url": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
     "author": [
       {
         "@type": "Person",
@@ -213,8 +213,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -234,7 +234,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#webpage"
     },
     "inLanguage": "en",
     "headline": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
@@ -257,10 +257,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+    "@id": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
     "name": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
     "description": "A review of large language model approaches to software test case generation examines frameworks and practical challenges.",
-    "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+    "url": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
     "author": [
       {
         "@type": "Person",
@@ -273,8 +273,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -282,7 +282,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
@@ -304,16 +304,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+    "@id": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
     "name": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
     "description": "A digital twin security perspective connects design-stage shift-left testing with operational shift-right monitoring.",
-    "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+    "url": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -329,7 +329,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
@@ -352,10 +352,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+    "@id": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
     "name": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
     "description": "A directed acyclic graph blockchain design addresses privacy and scalability in intelligent building environments.",
-    "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+    "url": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
     "author": [
       {
         "@type": "Person",
@@ -368,8 +368,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -381,7 +381,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#webpage"
     },
     "inLanguage": "en",
     "headline": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
@@ -404,16 +404,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+    "@id": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
     "name": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
     "description": "Model synthesis and stochastic verification examine dynamic architecture changes in systems of systems.",
-    "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+    "url": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -429,7 +429,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",

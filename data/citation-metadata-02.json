@@ -1,10 +1,10 @@
 [
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+    "@id": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
     "name": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
     "description": "A taxonomy reviews explainable AI methods for security automation and trustworthy digital twins, with challenges and research directions.",
-    "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+    "url": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
     "author": [
       {
         "@type": "Person",
@@ -17,8 +17,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -30,7 +30,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
@@ -62,10 +62,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+    "@id": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
     "name": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
     "description": "Explainable machine learning helps detect malicious sensor node behavior in connected systems.",
-    "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+    "url": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
     "author": [
       {
         "@type": "Person",
@@ -78,8 +78,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -91,7 +91,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
@@ -121,16 +121,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+    "@id": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
     "name": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
     "description": "Stochastic software architecture models and verification techniques assess behavior and reliability in complex systems of systems.",
-    "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+    "url": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -146,7 +146,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#webpage"
     },
     "inLanguage": "en",
     "headline": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
@@ -173,10 +173,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+    "@id": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
     "name": "Service description languages in cloud computing: state-of-the-art and research issues",
     "description": "A state-of-the-art review examines cloud service description languages and open research challenges for service interoperability.",
-    "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+    "url": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
     "author": [
       {
         "@type": "Person",
@@ -185,8 +185,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -194,7 +194,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Service description languages in cloud computing: state-of-the-art and research issues",
@@ -225,16 +225,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+    "@id": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
     "name": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
     "description": "A review of service-oriented architecture modeling for systems of systems identifies approaches and future research needs.",
-    "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+    "url": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -242,7 +242,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#webpage"
     },
     "inLanguage": "en",
     "headline": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
@@ -278,8 +278,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -296,11 +296,11 @@
     ],
     "datePublished": "2016",
     "description": "A rule-based decision-support method combines weighted criteria and software quality requirements to help select an appropriate architecture for web services.",
-    "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+    "url": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html",
     "identifier": "https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf",
-    "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+    "@id": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html#webpage"
     },
     "inLanguage": "en",
     "headline": "An Automated Approach for Web Services Architectural Style Selection",
@@ -314,16 +314,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+    "@id": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
     "name": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
     "description": "A hybrid round-robin and shortest-job-first scheduling method targets lower average waiting time in multicore systems.",
-    "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+    "url": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -339,7 +339,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
@@ -363,8 +363,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -395,11 +395,11 @@
     "pageStart": "239",
     "pageEnd": "252",
     "identifier": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9",
-    "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+    "url": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
     "description": "Examines security and privacy risks across digital twin architectures and lifecycles, using design-stage and operational safeguards and a smart manufacturing case study.",
-    "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+    "@id": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html#webpage"
     },
     "inLanguage": "en",
     "sameAs": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9"

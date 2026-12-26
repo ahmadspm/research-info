@@ -1,10 +1,10 @@
 [
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+    "@id": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html#output",
     "name": "Constituent System Design: A Software Architecture Approach",
     "description": "A software architecture approach addresses the design of constituent systems within a larger system of systems.",
-    "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+    "url": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html",
     "author": [
       {
         "@type": "Person",
@@ -25,8 +25,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -38,7 +38,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Constituent System Design: A Software Architecture Approach",
@@ -60,16 +60,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+    "@id": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
     "name": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
     "description": "A taxonomy organizes modeling approaches for dynamic systems-of-systems architecture and identifies research gaps.",
-    "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+    "url": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -85,7 +85,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
@@ -107,16 +107,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+    "@id": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
     "name": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
     "description": "A measurement framework quantifies fault tolerance in web-centric mobile applications.",
-    "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+    "url": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -136,7 +136,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#webpage"
     },
     "inLanguage": "en",
     "headline": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
@@ -158,16 +158,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+    "@id": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
     "name": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
     "description": "Rule-based runtime inspection detects malicious code in SOAP messages during service communication.",
-    "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+    "url": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -179,7 +179,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
@@ -201,10 +201,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+    "@id": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
     "name": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
     "description": "A rule-based multicriteria method supports selection among software-as-a-service application architectures.",
-    "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+    "url": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
     "author": [
       {
         "@type": "Person",
@@ -213,8 +213,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -226,7 +226,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
@@ -249,16 +249,16 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+    "@id": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
     "name": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
     "description": "A comparison of Solaris and Linux thread models examines the transition from M:N to 1:1 threading semantics.",
-    "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+    "url": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
     "author": [
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -270,7 +270,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
@@ -297,17 +297,17 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       }
     ],
     "datePublished": "2014",
     "description": "Proposes a lightweight approach to representing nonfunctional requirements in software design artifacts early in development.",
-    "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+    "url": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
     "identifier": "https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework",
-    "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+    "@id": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
@@ -320,10 +320,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+    "@id": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
     "name": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
     "description": "An integration approach addresses semantic mismatch among commercial off-the-shelf software components.",
-    "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+    "url": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
     "author": [
       {
         "@type": "Person",
@@ -336,12 +336,12 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#webpage"
     },
     "inLanguage": "en",
     "headline": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
@@ -368,17 +368,17 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       }
     ],
     "datePublished": "2021",
     "description": "Develops a stochastic architecture modeling and analysis framework for complex systems-of-systems, integrating formal representations, model checking, and simulation-based validation.",
-    "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+    "url": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
     "identifier": "https://ro.ecu.edu.au/theses/2472/",
-    "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+    "@id": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#webpage"
     },
     "inLanguage": "en",
     "keywords": [
@@ -400,8 +400,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -418,11 +418,11 @@
     ],
     "datePublished": "2026",
     "description": "Integrates industrial cybersecurity knowledge and machine learning resources to support threat intelligence, knowledge graph research, and AI-driven analysis of smart manufacturing environments.",
-    "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+    "url": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html",
     "identifier": "https://ro.ecu.edu.au/datasets/167/",
-    "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+    "@id": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html#output",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html#webpage"
     },
     "inLanguage": "en",
     "creator": [
@@ -433,8 +433,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",

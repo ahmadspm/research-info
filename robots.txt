@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmadspm.github.io/research-info/sitemap.xml
+Sitemap: https://ahmadmohsin.org/sitemap.xml
