@@ -11,3 +11,5 @@ The objective is to measure whether publication-specific scientific evidence can
 - **Baseline:** 26 December 2026 index snapshot, pilot observations, and portfolio evidence profiles. GitHub Actions saves separate dated artifacts for repeat evaluation. The dashboard is a dated baseline rather than a live counter.
 
 No unauthorized manuscript hosting, external-account modifications, false citations, or artificial citation manipulation.
+
+Domain migration: frozen development/evaluation questions and historical audit records retain their original URL strings and file hashes. The validator maps legacy publication-page addresses to the new canonical domain for comparison; query text, candidate identity, and evaluation methods are unchanged.

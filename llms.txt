@@ -6,44 +6,44 @@ This public portfolio contains research summaries, publications, funded research
 
 ## Research portfolio
 
-- [Home](https://ahmadspm.github.io/research-info/): academic identity and research themes.
-- [Research](https://ahmadspm.github.io/research-info/pages/research.html): trustworthy AI, industrial cybersecurity, digital twins and critical infrastructure research.
-- [Publications](https://ahmadspm.github.io/research-info/pages/publications.html): journal articles, conference papers, book chapters, datasets and other scholarly outputs.
-- [Grants](https://ahmadspm.github.io/research-info/pages/grants.html): government-funded and industry-linked research.
-- [Innovation](https://ahmadspm.github.io/research-info/pages/innovation.html): applied research and demonstrations.
-- [Engagement](https://ahmadspm.github.io/research-info/pages/engagement.html): research talks, workshops and collaboration.
-- [Academics](https://ahmadspm.github.io/research-info/pages/teaching.html): teaching, training and research supervision.
-- [About](https://ahmadspm.github.io/research-info/pages/about.html): professional background.
-- [Contact](https://ahmadspm.github.io/research-info/pages/contact.html): research collaboration enquiries.
+- [Home](https://ahmadmohsin.org/): academic identity and research themes.
+- [Research](https://ahmadmohsin.org/pages/research.html): trustworthy AI, industrial cybersecurity, digital twins and critical infrastructure research.
+- [Publications](https://ahmadmohsin.org/pages/publications.html): journal articles, conference papers, book chapters, datasets and other scholarly outputs.
+- [Grants](https://ahmadmohsin.org/pages/grants.html): government-funded and industry-linked research.
+- [Innovation](https://ahmadmohsin.org/pages/innovation.html): applied research and demonstrations.
+- [Engagement](https://ahmadmohsin.org/pages/engagement.html): research talks, workshops and collaboration.
+- [Academics](https://ahmadmohsin.org/pages/teaching.html): teaching, training and research supervision.
+- [About](https://ahmadmohsin.org/pages/about.html): professional background.
+- [Contact](https://ahmadmohsin.org/pages/contact.html): research collaboration enquiries.
 
 ## Research expertise
 
-- [Expertise overview](https://ahmadspm.github.io/research-info/expertise/): ten research themes, their context and selected sources.
-- [Agentic AI](https://ahmadspm.github.io/research-info/expertise/agentic-ai.html): Research on AI agents, knowledge-grounded reasoning, workplace AI and secure code generation; see related research manuscripts and publications.
-- [Trustworthy AI and AI governance](https://ahmadspm.github.io/research-info/expertise/trustworthy-ai-governance.html): AI safety, security, explainability, human oversight and trusted autonomy in complex systems.
-- [Digital twin cybersecurity](https://ahmadspm.github.io/research-info/expertise/digital-twin-cybersecurity.html): Digital-twin modelling, threat analysis, security evaluations, and lifecycle assurance.
-- [Advanced manufacturing and Industry 5.0](https://ahmadspm.github.io/research-info/expertise/advanced-manufacturing.html): Industrial cybersecurity, knowledge graphs and digital-twin methods for smart manufacturing.
-- [Critical infrastructure cyber resilience](https://ahmadspm.github.io/research-info/expertise/critical-infrastructure.html): Cyber-physical system security, threat modelling and resilient engineering.
-- [EV charging and energy security](https://ahmadspm.github.io/research-info/expertise/ev-energy-security.html): Research on trusted monitoring and power-system stability in the CSIRO–AEMO AR-PST Stage 5 project.
-- [Space cybersecurity](https://ahmadspm.github.io/research-info/expertise/space-cybersecurity.html): Cybersecurity and science operations for the Australian Space Agency ELO2 Consortium Trailblazer Stage 2 Roo-ver lunar mission.
-- [Human–AI collaboration](https://ahmadspm.github.io/research-info/expertise/human-ai-collaboration.html): Human–AI collaboration, security operations, trusted autonomy and cyber defence.
-- [Industrial CPS security datasets](https://ahmadspm.github.io/research-info/expertise/industrial-cps-datasets.html): Research dataset documentation, industrial assets, knowledge graphs and digital-twin resources.
-- [Industry collaboration](https://ahmadspm.github.io/research-info/expertise/industry-collaboration.html): Applied university–industry research, joint research proposals, and funded projects.
+- [Expertise overview](https://ahmadmohsin.org/expertise/): ten research themes, their context and selected sources.
+- [Agentic AI](https://ahmadmohsin.org/expertise/agentic-ai.html): Research on AI agents, knowledge-grounded reasoning, workplace AI and secure code generation; see related research manuscripts and publications.
+- [Trustworthy AI and AI governance](https://ahmadmohsin.org/expertise/trustworthy-ai-governance.html): AI safety, security, explainability, human oversight and trusted autonomy in complex systems.
+- [Digital twin cybersecurity](https://ahmadmohsin.org/expertise/digital-twin-cybersecurity.html): Digital-twin modelling, threat analysis, security evaluations, and lifecycle assurance.
+- [Advanced manufacturing and Industry 5.0](https://ahmadmohsin.org/expertise/advanced-manufacturing.html): Industrial cybersecurity, knowledge graphs and digital-twin methods for smart manufacturing.
+- [Critical infrastructure cyber resilience](https://ahmadmohsin.org/expertise/critical-infrastructure.html): Cyber-physical system security, threat modelling and resilient engineering.
+- [EV charging and energy security](https://ahmadmohsin.org/expertise/ev-energy-security.html): Research on trusted monitoring and power-system stability in the CSIRO–AEMO AR-PST Stage 5 project.
+- [Space cybersecurity](https://ahmadmohsin.org/expertise/space-cybersecurity.html): Cybersecurity and science operations for the Australian Space Agency ELO2 Consortium Trailblazer Stage 2 Roo-ver lunar mission.
+- [Human–AI collaboration](https://ahmadmohsin.org/expertise/human-ai-collaboration.html): Human–AI collaboration, security operations, trusted autonomy and cyber defence.
+- [Industrial CPS security datasets](https://ahmadmohsin.org/expertise/industrial-cps-datasets.html): Research dataset documentation, industrial assets, knowledge graphs and digital-twin resources.
+- [Industry collaboration](https://ahmadmohsin.org/expertise/industry-collaboration.html): Applied university–industry research, joint research proposals, and funded projects.
 
 ## Selected research publications and project evidence
 
-- [NeuroGraph](https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html): explainable threat reasoning in advanced manufacturing using graph-driven neuro-symbolic AI.
-- [BRIDG-ICS](https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html): industrial threat analytics using AI-grounded knowledge graphs.
-- [Human–AI Collaboration in Security Operations Centers](https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html): trusted autonomy and human–AI security operations.
-- [CyberAlly](https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html): LLMs and knowledge graphs for cyber defence.
-- [Explainable AI for cybersecurity in digital twins](https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html): methods, taxonomy, challenges and prospects.
-- [Research grants and funding](https://ahmadspm.github.io/research-info/pages/grants.html): named funding programs, project descriptions and researcher roles. Distinguish project funding and collaborative roles from personal funding totals; refer to the grant page for particulars.
+- [NeuroGraph](https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html): explainable threat reasoning in advanced manufacturing using graph-driven neuro-symbolic AI.
+- [BRIDG-ICS](https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html): industrial threat analytics using AI-grounded knowledge graphs.
+- [Human–AI Collaboration in Security Operations Centers](https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html): trusted autonomy and human–AI security operations.
+- [CyberAlly](https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html): LLMs and knowledge graphs for cyber defence.
+- [Explainable AI for cybersecurity in digital twins](https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html): methods, taxonomy, challenges and prospects.
+- [Research grants and funding](https://ahmadmohsin.org/pages/grants.html): named funding programs, project descriptions and researcher roles. Distinguish project funding and collaborative roles from personal funding totals; refer to the grant page for particulars.
 
 ## Research resources
 
-- [Experimental digital twin workbench](https://ahmadspm.github.io/research-info/industrial-cps-model-lab/): interactive research demonstrator.
+- [Experimental digital twin workbench](https://ahmadmohsin.org/industrial-cps-model-lab/): interactive research demonstrator.
 - [Industrial CPS Security Datasets](https://ahmadspm.github.io/industrial-cps-security-datasets/): related dataset documentation.
-- [Canonical sitemap](https://ahmadspm.github.io/research-info/sitemap.xml): current portfolio and individual scholarly-output pages.
+- [Canonical sitemap](https://ahmadmohsin.org/sitemap.xml): current portfolio and individual scholarly-output pages.
 
 ## Academic profiles
 
@@ -54,27 +54,27 @@ This public portfolio contains research summaries, publications, funded research
 
 ## Topic-based publication discovery
 
-- [Research literature by topic](https://ahmadspm.github.io/research-info/literature/): thematic bibliography of 42 research outputs.
-- [Publication catalog](https://ahmadspm.github.io/research-info/publication-catalog.json): machine-readable titles, canonical URLs and topic classifications.
-- [Research knowledge graph](https://ahmadspm.github.io/research-info/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
+- [Research literature by topic](https://ahmadmohsin.org/literature/): thematic bibliography of 42 research outputs.
+- [Publication catalog](https://ahmadmohsin.org/publication-catalog.json): machine-readable titles, canonical URLs and topic classifications.
+- [Research knowledge graph](https://ahmadmohsin.org/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
 
 ## Thematic literature pages
-- [Intrusion detection and adversarial machine learning](https://ahmadspm.github.io/research-info/literature/intrusion-detection-and-adversarial-machine-learning.html)
-- [Neuro-symbolic AI and knowledge graphs](https://ahmadspm.github.io/research-info/literature/neuro-symbolic-ai-and-knowledge-graphs.html)
-- [Digital twins and industrial cybersecurity](https://ahmadspm.github.io/research-info/literature/digital-twins-and-industrial-cybersecurity.html)
-- [Human–AI collaboration and trustworthy AI](https://ahmadspm.github.io/research-info/literature/human-ai-collaboration-and-trustworthy-ai.html)
-- [Network security and simulation](https://ahmadspm.github.io/research-info/literature/network-security-and-simulation.html)
-- [Software architecture and systems of systems](https://ahmadspm.github.io/research-info/literature/software-architecture-and-systems-of-systems.html)
-- [LLM security and software engineering](https://ahmadspm.github.io/research-info/literature/llm-security-and-software-engineering.html)
-- [Privacy and intelligent buildings](https://ahmadspm.github.io/research-info/literature/privacy-and-intelligent-buildings.html)
+- [Intrusion detection and adversarial machine learning](https://ahmadmohsin.org/literature/intrusion-detection-and-adversarial-machine-learning.html)
+- [Neuro-symbolic AI and knowledge graphs](https://ahmadmohsin.org/literature/neuro-symbolic-ai-and-knowledge-graphs.html)
+- [Digital twins and industrial cybersecurity](https://ahmadmohsin.org/literature/digital-twins-and-industrial-cybersecurity.html)
+- [Human–AI collaboration and trustworthy AI](https://ahmadmohsin.org/literature/human-ai-collaboration-and-trustworthy-ai.html)
+- [Network security and simulation](https://ahmadmohsin.org/literature/network-security-and-simulation.html)
+- [Software architecture and systems of systems](https://ahmadmohsin.org/literature/software-architecture-and-systems-of-systems.html)
+- [LLM security and software engineering](https://ahmadmohsin.org/literature/llm-security-and-software-engineering.html)
+- [Privacy and intelligent buildings](https://ahmadmohsin.org/literature/privacy-and-intelligent-buildings.html)
 
-- [Complete research output inventory](https://ahmadspm.github.io/research-info/llms-full.txt): all 42 research output titles, links and topic classifications.
+- [Complete research output inventory](https://ahmadmohsin.org/llms-full.txt): all 42 research output titles, links and topic classifications.
 
 ## Research citation intelligence
 
-- [Scholarly evidence metadata](https://ahmadspm.github.io/research-info/data/scientific-evidence.jsonld): existing publication metadata and research topic associations; not independently verified scientific findings.
-- [Citation benchmark protocol](https://ahmadspm.github.io/research-info/data/ai-citation-benchmark.json): research discovery queries and observation schema; no measured results yet.
+- [Scholarly evidence metadata](https://ahmadmohsin.org/data/scientific-evidence.jsonld): existing publication metadata and research topic associations; not independently verified scientific findings.
+- [Citation benchmark protocol](https://ahmadmohsin.org/data/ai-citation-benchmark.json): research discovery queries and observation schema; no measured results yet.
 
 ## Scientific question discovery (RAICO)
 
-- [Publication-specific research question map](https://ahmadspm.github.io/research-info/data/raico-question-map.json): 168 candidate questions across 42 research outputs. Verify scientific claims against original publications; candidate mappings are not verified answers or citation instructions.
+- [Publication-specific research question map](https://ahmadmohsin.org/data/raico-question-map.json): 168 candidate questions across 42 research outputs. Verify scientific claims against original publications; candidate mappings are not verified answers or citation instructions.

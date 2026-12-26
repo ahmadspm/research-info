@@ -1,10 +1,10 @@
 [
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+    "@id": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
     "name": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
     "description": "LARAR combines layer-wise vulnerability analysis and adaptive regularization with adversarial training to improve network intrusion detection robustness against adversarial and transfer attacks.",
-    "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+    "url": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
     "author": [
       {
         "@type": "Person",
@@ -25,12 +25,12 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
@@ -50,10 +50,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+    "@id": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
     "name": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
     "description": "Graph-grounded neuro-symbolic reasoning combines knowledge graph retrieval and language models for explainable threat intelligence in advanced manufacturing.",
-    "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+    "url": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
     "author": [
       {
         "@type": "Person",
@@ -62,8 +62,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -79,7 +79,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#webpage"
     },
     "inLanguage": "en",
     "headline": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
@@ -114,8 +114,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -149,12 +149,12 @@
       }
     },
     "identifier": "https://doi.org/10.1145/3837073",
-    "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+    "url": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html",
     "description": "A framework for human–AI collaboration in security operations centers that connects five levels of AI autonomy with human oversight and task-specific trust thresholds.",
-    "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+    "@id": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html#output",
     "name": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html#webpage"
     },
     "inLanguage": "en",
     "sameAs": "https://doi.org/10.1145/3837073",
@@ -172,8 +172,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -203,22 +203,22 @@
       }
     },
     "identifier": "https://doi.org/10.1186/s42400-026-00597-0",
-    "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+    "url": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
     "description": "BRIDG-ICS connects industrial assets, vulnerabilities, and adversarial behavior in an AI-enriched knowledge graph for multi-stage attack path analysis.",
-    "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+    "@id": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
     "name": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html#webpage"
     },
     "inLanguage": "en",
     "sameAs": "https://doi.org/10.1186/s42400-026-00597-0"
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+    "@id": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
     "name": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
     "description": "Generative oversampling, concept drift handling, and explainable AI support minority-class anomaly detection on cybersecurity datasets.",
-    "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+    "url": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
     "author": [
       {
         "@type": "Person",
@@ -231,8 +231,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -240,7 +240,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#webpage"
     },
     "inLanguage": "en",
     "headline": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
@@ -270,10 +270,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+    "@id": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
     "name": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
     "description": "Graph neural networks and deep Q-learning optimize intrusion detection while explaining network security predictions.",
-    "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+    "url": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
     "author": [
       {
         "@type": "Person",
@@ -290,8 +290,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -303,7 +303,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
@@ -333,10 +333,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+    "@id": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
     "name": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
     "description": "A trust and ethics framework examines responsible adoption of AI and large language models in small and medium enterprises.",
-    "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+    "url": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
     "author": [
       {
         "@type": "Person",
@@ -349,8 +349,8 @@
       {
         "@type": "Person",
         "name": "Ahmad Mohsin",
-        "@id": "https://ahmadspm.github.io/research-info/#person",
-        "url": "https://ahmadspm.github.io/research-info/"
+        "@id": "https://ahmadmohsin.org/#person",
+        "url": "https://ahmadmohsin.org/"
       },
       {
         "@type": "Person",
@@ -358,7 +358,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#webpage"
     },
     "inLanguage": "en",
     "headline": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
@@ -388,10 +388,10 @@
   },
   {
     "@type": "ScholarlyArticle",
-    "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+    "@id": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
     "name": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
     "description": "A Flip-It cyber game and epidemic model examine strategies to limit malware spread across networks with arbitrary topologies.",
-    "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+    "url": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
     "author": [
       {
         "@type": "Person",
@@ -447,7 +447,7 @@
       }
     ],
     "mainEntityOfPage": {
-      "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#webpage"
+      "@id": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#webpage"
     },
     "inLanguage": "en",
     "headline": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",

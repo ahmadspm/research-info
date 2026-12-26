@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+      "@id": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
       "name": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
       "description": "LARAR combines layer-wise vulnerability analysis and adaptive regularization with adversarial training to improve network intrusion detection robustness against adversarial and transfer attacks.",
-      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+      "url": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
       "author": [
         {
           "@type": "Person",
@@ -27,12 +27,12 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
@@ -56,15 +56,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
+        "url": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+      "@id": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
       "name": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
       "description": "Graph-grounded neuro-symbolic reasoning combines knowledge graph retrieval and language models for explainable threat intelligence in advanced manufacturing.",
-      "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+      "url": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
       "author": [
         {
           "@type": "Person",
@@ -73,8 +73,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -90,7 +90,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#webpage"
       },
       "inLanguage": "en",
       "headline": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
@@ -128,7 +128,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
+        "url": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
       }
     },
     {
@@ -138,8 +138,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -173,12 +173,12 @@
         }
       },
       "identifier": "https://doi.org/10.1145/3837073",
-      "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+      "url": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html",
       "description": "A framework for human–AI collaboration in security operations centers that connects five levels of AI autonomy with human oversight and task-specific trust thresholds.",
-      "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+      "@id": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html#output",
       "name": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html#webpage"
       },
       "inLanguage": "en",
       "sameAs": "https://doi.org/10.1145/3837073",
@@ -192,7 +192,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html"
+        "url": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html"
       }
     },
     {
@@ -206,8 +206,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -237,12 +237,12 @@
         }
       },
       "identifier": "https://doi.org/10.1186/s42400-026-00597-0",
-      "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+      "url": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
       "description": "BRIDG-ICS connects industrial assets, vulnerabilities, and adversarial behavior in an AI-enriched knowledge graph for multi-stage attack path analysis.",
-      "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+      "@id": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
       "name": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html#webpage"
       },
       "inLanguage": "en",
       "sameAs": "https://doi.org/10.1186/s42400-026-00597-0",
@@ -258,15 +258,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
+        "url": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+      "@id": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
       "name": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
       "description": "Generative oversampling, concept drift handling, and explainable AI support minority-class anomaly detection on cybersecurity datasets.",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+      "url": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
       "author": [
         {
           "@type": "Person",
@@ -279,8 +279,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -288,7 +288,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#webpage"
       },
       "inLanguage": "en",
       "headline": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
@@ -322,15 +322,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
+        "url": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+      "@id": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
       "name": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
       "description": "Graph neural networks and deep Q-learning optimize intrusion detection while explaining network security predictions.",
-      "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+      "url": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
       "author": [
         {
           "@type": "Person",
@@ -347,8 +347,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -360,7 +360,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
@@ -394,15 +394,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
+        "url": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+      "@id": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
       "name": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
       "description": "A trust and ethics framework examines responsible adoption of AI and large language models in small and medium enterprises.",
-      "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+      "url": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
       "author": [
         {
           "@type": "Person",
@@ -415,8 +415,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -424,7 +424,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#webpage"
       },
       "inLanguage": "en",
       "headline": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
@@ -458,15 +458,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
+        "url": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+      "@id": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
       "name": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
       "description": "A Flip-It cyber game and epidemic model examine strategies to limit malware spread across networks with arbitrary topologies.",
-      "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+      "url": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
       "author": [
         {
           "@type": "Person",
@@ -522,7 +522,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
@@ -553,15 +553,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
+        "url": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+      "@id": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
       "name": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
       "description": "A taxonomy reviews explainable AI methods for security automation and trustworthy digital twins, with challenges and research directions.",
-      "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+      "url": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
       "author": [
         {
           "@type": "Person",
@@ -574,8 +574,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -587,7 +587,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
@@ -623,15 +623,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
+        "url": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+      "@id": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
       "name": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
       "description": "Explainable machine learning helps detect malicious sensor node behavior in connected systems.",
-      "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+      "url": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
       "author": [
         {
           "@type": "Person",
@@ -644,8 +644,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -657,7 +657,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
@@ -691,21 +691,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
+        "url": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+      "@id": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
       "name": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
       "description": "Stochastic software architecture models and verification techniques assess behavior and reliability in complex systems of systems.",
-      "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+      "url": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -721,7 +721,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#webpage"
       },
       "inLanguage": "en",
       "headline": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
@@ -752,15 +752,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
+        "url": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+      "@id": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
       "name": "Service description languages in cloud computing: state-of-the-art and research issues",
       "description": "A state-of-the-art review examines cloud service description languages and open research challenges for service interoperability.",
-      "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+      "url": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
       "author": [
         {
           "@type": "Person",
@@ -769,8 +769,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -778,7 +778,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Service description languages in cloud computing: state-of-the-art and research issues",
@@ -813,21 +813,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
+        "url": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+      "@id": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
       "name": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
       "description": "A review of service-oriented architecture modeling for systems of systems identifies approaches and future research needs.",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+      "url": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -835,7 +835,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#webpage"
       },
       "inLanguage": "en",
       "headline": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
@@ -870,7 +870,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
+        "url": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
       }
     },
     {
@@ -880,8 +880,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -898,11 +898,11 @@
       ],
       "datePublished": "2016",
       "description": "A rule-based decision-support method combines weighted criteria and software quality requirements to help select an appropriate architecture for web services.",
-      "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+      "url": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html",
       "identifier": "https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf",
-      "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+      "@id": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html#webpage"
       },
       "inLanguage": "en",
       "headline": "An Automated Approach for Web Services Architectural Style Selection",
@@ -920,21 +920,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html"
+        "url": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+      "@id": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
       "name": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
       "description": "A hybrid round-robin and shortest-job-first scheduling method targets lower average waiting time in multicore systems.",
-      "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+      "url": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -950,7 +950,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
@@ -972,7 +972,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
+        "url": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
       }
     },
     {
@@ -983,8 +983,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1015,11 +1015,11 @@
       "pageStart": "239",
       "pageEnd": "252",
       "identifier": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9",
-      "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+      "url": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
       "description": "Examines security and privacy risks across digital twin architectures and lifecycles, using design-stage and operational safeguards and a smart manufacturing case study.",
-      "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+      "@id": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html#webpage"
       },
       "inLanguage": "en",
       "sameAs": "https://doi.org/10.1016/B978-0-443-43896-7.00016-9",
@@ -1031,7 +1031,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
+        "url": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
       }
     },
     {
@@ -1049,8 +1049,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1063,11 +1063,11 @@
       ],
       "datePublished": "2026",
       "description": "A two-stage phishing website detector combines typed decision models with selective escalation to a stronger model, improving runtime efficiency and supporting adaptation to changing data.",
-      "url": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
+      "url": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
       "identifier": "https://arxiv.org/abs/2612.16558",
-      "@id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
+      "@id": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Efficient Phishing Website Detection with Typed Decision Models",
@@ -1085,15 +1085,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
+        "url": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#output",
+      "@id": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html#output",
       "name": "Expertise capture in workplace AI",
       "description": "A framework traces how workplace AI absorbs professional knowledge and examines attribution, separation, and revocation of worker contributions.",
-      "url": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html",
+      "url": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html",
       "author": [
         {
           "@type": "Person",
@@ -1102,8 +1102,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1115,7 +1115,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Expertise capture in workplace AI",
@@ -1135,15 +1135,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html"
+        "url": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
+      "@id": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
       "name": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
       "description": "Retrieval-augmented generation grounds SME question answering in contextual knowledge to address misinformation from large language models.",
-      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
+      "url": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
       "author": [
         {
           "@type": "Person",
@@ -1160,8 +1160,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1173,7 +1173,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
@@ -1197,15 +1197,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
+        "url": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
+      "@id": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
       "name": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
       "description": "A semantic cyber-physical digital twin combines deterministic rules and fuzzy reasoning for interpretable security monitoring.",
-      "url": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
+      "url": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
       "author": [
         {
           "@type": "Person",
@@ -1233,7 +1233,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#webpage"
       },
       "inLanguage": "en",
       "headline": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
@@ -1253,21 +1253,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
+        "url": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
+      "@id": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
       "name": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
       "description": "A secure code generation framework evaluates in-context learning, security patterns, and code quality across large language models.",
-      "url": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
+      "url": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1291,7 +1291,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
@@ -1311,15 +1311,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
+        "url": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
+      "@id": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
       "name": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
       "description": "Knowledge graph grounding supports large language model reasoning for blue-team cyber defense and security decision-making.",
-      "url": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
+      "url": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
       "author": [
         {
           "@type": "Person",
@@ -1356,8 +1356,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1365,7 +1365,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#webpage"
       },
       "inLanguage": "en",
       "headline": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
@@ -1385,7 +1385,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
+        "url": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
       }
     },
     {
@@ -1395,8 +1395,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1421,11 +1421,11 @@
       ],
       "datePublished": "2023",
       "description": "Investigates simulation-based prediction and validation of smart system architecture properties using Markovian semantics.",
-      "url": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
+      "url": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
       "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4519603",
-      "@id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
+      "@id": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
@@ -1443,7 +1443,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
+        "url": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
       }
     },
     {
@@ -1509,8 +1509,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1531,11 +1531,11 @@
       ],
       "datePublished": "2021",
       "description": "Establishes conceptual foundations for systems-of-information systems, examining their defining characteristics, practical implications, and future research directions.",
-      "url": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html",
+      "url": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html",
       "identifier": "https://arxiv.org/abs/2103.14100",
-      "@id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#output",
+      "@id": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",
@@ -1552,15 +1552,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html"
+        "url": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+      "@id": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
       "name": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
       "description": "A railway operational technology virtual twin supports secure-by-design, AI-assisted threat modeling of signaling and control environments.",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+      "url": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
       "author": [
         {
           "@type": "Person",
@@ -1569,8 +1569,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1586,7 +1586,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#webpage"
       },
       "inLanguage": "en",
       "headline": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
@@ -1618,15 +1618,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
+        "url": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+      "@id": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
       "name": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
       "description": "An industry survey examines how Brazilian software organizations assign architecture responsibilities and formalize the architect role.",
-      "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+      "url": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
       "author": [
         {
           "@type": "Person",
@@ -1655,8 +1655,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1664,7 +1664,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
@@ -1691,15 +1691,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
+        "url": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+      "@id": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
       "name": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
       "description": "A network traffic simulation method learns communication timing patterns to produce realistic security research traces.",
-      "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+      "url": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
       "author": [
         {
           "@type": "Person",
@@ -1728,8 +1728,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1737,7 +1737,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#webpage"
       },
       "inLanguage": "en",
       "headline": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
@@ -1763,15 +1763,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
+        "url": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+      "@id": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
       "name": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
       "description": "Large language models and knowledge graphs support cyber defenders with contextual investigation and security operations workflows.",
-      "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+      "url": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
       "author": [
         {
           "@type": "Person",
@@ -1796,8 +1796,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1817,7 +1817,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#webpage"
       },
       "inLanguage": "en",
       "headline": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
@@ -1848,15 +1848,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
+        "url": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+      "@id": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
       "name": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
       "description": "A review of large language model approaches to software test case generation examines frameworks and practical challenges.",
-      "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+      "url": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
       "author": [
         {
           "@type": "Person",
@@ -1869,8 +1869,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1878,7 +1878,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
@@ -1904,21 +1904,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
+        "url": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+      "@id": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
       "name": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
       "description": "A digital twin security perspective connects design-stage shift-left testing with operational shift-right monitoring.",
-      "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+      "url": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1934,7 +1934,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
@@ -1961,15 +1961,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
+        "url": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+      "@id": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
       "name": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
       "description": "A directed acyclic graph blockchain design addresses privacy and scalability in intelligent building environments.",
-      "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+      "url": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
       "author": [
         {
           "@type": "Person",
@@ -1982,8 +1982,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -1995,7 +1995,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#webpage"
       },
       "inLanguage": "en",
       "headline": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
@@ -2022,21 +2022,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
+        "url": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+      "@id": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
       "name": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
       "description": "Model synthesis and stochastic verification examine dynamic architecture changes in systems of systems.",
-      "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+      "url": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2052,7 +2052,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
@@ -2078,15 +2078,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
+        "url": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+      "@id": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html#output",
       "name": "Constituent System Design: A Software Architecture Approach",
       "description": "A software architecture approach addresses the design of constituent systems within a larger system of systems.",
-      "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+      "url": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html",
       "author": [
         {
           "@type": "Person",
@@ -2107,8 +2107,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2120,7 +2120,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Constituent System Design: A Software Architecture Approach",
@@ -2146,21 +2146,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html"
+        "url": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+      "@id": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
       "name": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
       "description": "A taxonomy organizes modeling approaches for dynamic systems-of-systems architecture and identifies research gaps.",
-      "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+      "url": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2176,7 +2176,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
@@ -2202,21 +2202,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
+        "url": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+      "@id": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
       "name": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
       "description": "A measurement framework quantifies fault tolerance in web-centric mobile applications.",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+      "url": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2236,7 +2236,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#webpage"
       },
       "inLanguage": "en",
       "headline": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
@@ -2262,21 +2262,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
+        "url": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+      "@id": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
       "name": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
       "description": "Rule-based runtime inspection detects malicious code in SOAP messages during service communication.",
-      "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+      "url": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2288,7 +2288,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
@@ -2314,15 +2314,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
+        "url": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+      "@id": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
       "name": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
       "description": "A rule-based multicriteria method supports selection among software-as-a-service application architectures.",
-      "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+      "url": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
       "author": [
         {
           "@type": "Person",
@@ -2331,8 +2331,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2344,7 +2344,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
@@ -2371,21 +2371,21 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
+        "url": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+      "@id": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
       "name": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
       "description": "A comparison of Solaris and Linux thread models examines the transition from M:N to 1:1 threading semantics.",
-      "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+      "url": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
       "author": [
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2397,7 +2397,7 @@
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
@@ -2419,7 +2419,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
+        "url": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
       }
     },
     {
@@ -2433,17 +2433,17 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         }
       ],
       "datePublished": "2014",
       "description": "Proposes a lightweight approach to representing nonfunctional requirements in software design artifacts early in development.",
-      "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+      "url": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
       "identifier": "https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework",
-      "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+      "@id": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#webpage"
       },
       "inLanguage": "en",
       "headline": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
@@ -2460,15 +2460,15 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
+        "url": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
       }
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+      "@id": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
       "name": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
       "description": "An integration approach addresses semantic mismatch among commercial off-the-shelf software components.",
-      "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+      "url": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
       "author": [
         {
           "@type": "Person",
@@ -2481,12 +2481,12 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         }
       ],
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#webpage"
       },
       "inLanguage": "en",
       "headline": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
@@ -2512,7 +2512,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
+        "url": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
       }
     },
     {
@@ -2522,17 +2522,17 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         }
       ],
       "datePublished": "2021",
       "description": "Develops a stochastic architecture modeling and analysis framework for complex systems-of-systems, integrating formal representations, model checking, and simulation-based validation.",
-      "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+      "url": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
       "identifier": "https://ro.ecu.edu.au/theses/2472/",
-      "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+      "@id": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#webpage"
       },
       "inLanguage": "en",
       "keywords": [
@@ -2549,7 +2549,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
+        "url": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
       }
     },
     {
@@ -2563,8 +2563,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2581,11 +2581,11 @@
       ],
       "datePublished": "2026",
       "description": "Integrates industrial cybersecurity knowledge and machine learning resources to support threat intelligence, knowledge graph research, and AI-driven analysis of smart manufacturing environments.",
-      "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+      "url": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html",
       "identifier": "https://ro.ecu.edu.au/datasets/167/",
-      "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+      "@id": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html#output",
       "mainEntityOfPage": {
-        "@id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#webpage"
+        "@id": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html#webpage"
       },
       "inLanguage": "en",
       "creator": [
@@ -2596,8 +2596,8 @@
         {
           "@type": "Person",
           "name": "Ahmad Mohsin",
-          "@id": "https://ahmadspm.github.io/research-info/#person",
-          "url": "https://ahmadspm.github.io/research-info/"
+          "@id": "https://ahmadmohsin.org/#person",
+          "url": "https://ahmadmohsin.org/"
         },
         {
           "@type": "Person",
@@ -2626,7 +2626,7 @@
       ],
       "subjectOf": {
         "@type": "WebPage",
-        "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html"
+        "url": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html"
       }
     }
   ]

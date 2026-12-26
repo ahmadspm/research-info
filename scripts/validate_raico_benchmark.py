@@ -14,6 +14,11 @@ def normalize(text):
 def read(root, name):
     return json.loads((root / name).read_text(encoding="utf-8"))
 
+def canonical_candidate(url):
+    """Compare legacy frozen evaluation links with current catalog URLs without changing source records."""
+    old = "https://ahmadspm.github.io/research-info/"
+    return "https://ahmadmohsin.org/" + url[len(old):] if isinstance(url, str) and url.startswith(old) else url
+
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -30,15 +35,15 @@ def validate(root):
     require(len({x["id"] for x in csl}) == 42, "Duplicate CSL IDs")
     require(len(dev) == len({x["id"] for x in dev}) == 500, "Development count/ID failure")
     require(len({normalize(x["query"]) for x in dev}) == 500, "Development exact duplicates")
-    require(all(x["candidate"] in urls for x in dev), "Development candidate not in catalog")
+    require(all(canonical_candidate(x["candidate"]) in urls for x in dev), "Development candidate not in catalog")
     require(len(items) == len({x["id"] for x in items}) == len({normalize(x["query"]) for x in items}) == 134, "Evaluation count/ID/query failure")
     positive = [x for x in items if x.get("candidate") is not None]
     negative = [x for x in items if x["intent"] == "negative_control"]
     require(len(positive) == 126 and len(negative) == 8, "Unexpected positive/control split")
     require(held["counts"] == {"positive": 126, "negativeControls": 8, "total": 134, "outputs": 42}, "Counts inconsistent")
-    require(collections.Counter(x["candidate"] for x in positive) == collections.Counter({x: 3 for x in urls}), "Every catalog output must have three candidate questions")
+    require(collections.Counter(canonical_candidate(x["candidate"]) for x in positive) == collections.Counter({x: 3 for x in urls}), "Every catalog output must have three candidate questions")
     for url in urls:
-        require({x["intent"] for x in positive if x["candidate"] == url} == {"problem", "method_application", "evaluation_evidence"}, "Missing question intent: " + url)
+        require({x["intent"] for x in positive if canonical_candidate(x["candidate"]) == url} == {"problem", "method_application", "evaluation_evidence"}, "Missing question intent: " + url)
     require(all(x.get("candidate") is None and x.get("sourceEvidenceUrl") is None for x in negative), "Controls must not contain positive mappings")
     require(all(x["split"] == "evaluation" for x in items), "Incorrect evaluation split")
     require(all(x["candidateJudgment"] == "pending_independent_review" for x in positive), "Candidate mappings must remain provisional")
@@ -54,7 +59,7 @@ def validate(root):
         require(not any(t and (" " + t + " ") in (" " + q + " ") for t in titles), "Full catalog title in prompt: " + item["id"])
     require(set(x["id"] for x in audit["reviews"]) == set(x["id"] for x in dev), "Missing development-review IDs")
     require(len(audit["reviews"]) == len(dev), "Duplicate development-review IDs")
-    require({x["candidate"] for x in audit["profiles"]} == urls, "Incomplete source-review profiles")
+    require({canonical_candidate(x["candidate"]) for x in audit["profiles"]} == urls, "Incomplete source-review profiles")
     require(all(x["scientificRelevanceStatus"] == "pending_independent_claim_level_review" for x in audit["reviews"]), "Scientific validation must not be inferred from structural checks")
     require(audit["summary"]["fullyScientificallyValidatedQueries"] == 0, "Unsupported validation count")
     # Similar wording is useful as a warning, but short terminology overlap is legitimate.

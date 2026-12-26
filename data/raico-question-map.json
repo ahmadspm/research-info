@@ -1,9 +1,9 @@
 {
   "profiles": [
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+      "id": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
       "title": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
-      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+      "url": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
       "topics": [
         "Intrusion detection and adversarial machine learning"
       ],
@@ -14,32 +14,32 @@
           "id": "RQ-1-1",
           "query": "What peer-reviewed studies address adaptive layer-wise regularization for adversarially robust network intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
         },
         {
           "id": "RQ-1-2",
           "query": "What research methods have been proposed for adaptive layer-wise regularization for adversarially robust network intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
         },
         {
           "id": "RQ-1-3",
           "query": "What empirical evidence is available on adaptive layer-wise regularization for adversarially robust network intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
         },
         {
           "id": "RQ-1-4",
           "query": "What limitations have researchers identified in adaptive layer-wise regularization for adversarially robust network intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+      "id": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
       "title": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
-      "url": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+      "url": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
       "topics": [
         "Neuro-symbolic AI and knowledge graphs",
         "Digital twins and industrial cybersecurity"
@@ -51,32 +51,32 @@
           "id": "RQ-2-1",
           "query": "What peer-reviewed studies address neuro-symbolic knowledge graph reasoning for explainable industrial cyber threats?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
+          "candidate": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
         },
         {
           "id": "RQ-2-2",
           "query": "What research methods have been proposed for neuro-symbolic knowledge graph reasoning for explainable industrial cyber threats?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
+          "candidate": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
         },
         {
           "id": "RQ-2-3",
           "query": "What empirical evidence is available on neuro-symbolic knowledge graph reasoning for explainable industrial cyber threats?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
+          "candidate": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
         },
         {
           "id": "RQ-2-4",
           "query": "What limitations have researchers identified in neuro-symbolic knowledge graph reasoning for explainable industrial cyber threats?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
+          "candidate": "https://ahmadmohsin.org/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+      "id": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html#output",
       "title": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
-      "url": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+      "url": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html",
       "topics": [
         "Human–AI collaboration and trustworthy AI"
       ],
@@ -87,32 +87,32 @@
           "id": "RQ-3-1",
           "query": "What peer-reviewed studies address human–AI collaboration and trusted autonomy in security operations centers?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html"
+          "candidate": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html"
         },
         {
           "id": "RQ-3-2",
           "query": "What research methods have been proposed for human–AI collaboration and trusted autonomy in security operations centers?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html"
+          "candidate": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html"
         },
         {
           "id": "RQ-3-3",
           "query": "What empirical evidence is available on human–AI collaboration and trusted autonomy in security operations centers?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html"
+          "candidate": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html"
         },
         {
           "id": "RQ-3-4",
           "query": "What limitations have researchers identified in human–AI collaboration and trusted autonomy in security operations centers?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html"
+          "candidate": "https://ahmadmohsin.org/papers/human-ai-collaboration-security-operations-centers.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+      "id": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
       "title": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+      "url": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
       "topics": [
         "Neuro-symbolic AI and knowledge graphs",
         "Digital twins and industrial cybersecurity"
@@ -124,32 +124,32 @@
           "id": "RQ-4-1",
           "query": "What peer-reviewed studies address knowledge graphs for threat analytics in Industry 5.0 cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
+          "candidate": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
         },
         {
           "id": "RQ-4-2",
           "query": "What research methods have been proposed for knowledge graphs for threat analytics in Industry 5.0 cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
+          "candidate": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
         },
         {
           "id": "RQ-4-3",
           "query": "What empirical evidence is available on knowledge graphs for threat analytics in Industry 5.0 cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
+          "candidate": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
         },
         {
           "id": "RQ-4-4",
           "query": "What limitations have researchers identified in knowledge graphs for threat analytics in Industry 5.0 cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
+          "candidate": "https://ahmadmohsin.org/papers/bridg-ics-knowledge-graphs-threat-analytics.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+      "id": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
       "title": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+      "url": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
       "topics": [
         "Intrusion detection and adversarial machine learning"
       ],
@@ -160,32 +160,32 @@
           "id": "RQ-5-1",
           "query": "What peer-reviewed studies address generative AI minority-class handling and drift in anomaly detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
         },
         {
           "id": "RQ-5-2",
           "query": "What research methods have been proposed for generative AI minority-class handling and drift in anomaly detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
         },
         {
           "id": "RQ-5-3",
           "query": "What empirical evidence is available on generative AI minority-class handling and drift in anomaly detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
         },
         {
           "id": "RQ-5-4",
           "query": "What limitations have researchers identified in generative AI minority-class handling and drift in anomaly detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+      "id": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
       "title": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
-      "url": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+      "url": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
       "topics": [
         "Intrusion detection and adversarial machine learning"
       ],
@@ -196,32 +196,32 @@
           "id": "RQ-6-1",
           "query": "What peer-reviewed studies address graph convolution and deep Q-learning for explainable intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
+          "candidate": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
         },
         {
           "id": "RQ-6-2",
           "query": "What research methods have been proposed for graph convolution and deep Q-learning for explainable intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
+          "candidate": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
         },
         {
           "id": "RQ-6-3",
           "query": "What empirical evidence is available on graph convolution and deep Q-learning for explainable intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
+          "candidate": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
         },
         {
           "id": "RQ-6-4",
           "query": "What limitations have researchers identified in graph convolution and deep Q-learning for explainable intrusion detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
+          "candidate": "https://ahmadmohsin.org/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+      "id": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
       "title": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
-      "url": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+      "url": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
       "topics": [
         "Human–AI collaboration and trustworthy AI"
       ],
@@ -232,32 +232,32 @@
           "id": "RQ-7-1",
           "query": "What peer-reviewed studies address trust and ethics for responsible LLM use in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
+          "candidate": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
         },
         {
           "id": "RQ-7-2",
           "query": "What research methods have been proposed for trust and ethics for responsible LLM use in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
+          "candidate": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
         },
         {
           "id": "RQ-7-3",
           "query": "What empirical evidence is available on trust and ethics for responsible LLM use in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
+          "candidate": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
         },
         {
           "id": "RQ-7-4",
           "query": "What limitations have researchers identified in trust and ethics for responsible LLM use in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
+          "candidate": "https://ahmadmohsin.org/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+      "id": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
       "title": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
-      "url": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+      "url": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
       "topics": [
         "Network security and simulation"
       ],
@@ -268,32 +268,32 @@
           "id": "RQ-8-1",
           "query": "What peer-reviewed studies address epidemic modeling and Flip-It games for network malware mitigation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
+          "candidate": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
         },
         {
           "id": "RQ-8-2",
           "query": "What research methods have been proposed for epidemic modeling and Flip-It games for network malware mitigation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
+          "candidate": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
         },
         {
           "id": "RQ-8-3",
           "query": "What empirical evidence is available on epidemic modeling and Flip-It games for network malware mitigation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
+          "candidate": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
         },
         {
           "id": "RQ-8-4",
           "query": "What limitations have researchers identified in epidemic modeling and Flip-It games for network malware mitigation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
+          "candidate": "https://ahmadmohsin.org/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+      "id": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
       "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
-      "url": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+      "url": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -304,32 +304,32 @@
           "id": "RQ-9-1",
           "query": "What peer-reviewed studies address explainable AI taxonomies for digital twin cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
+          "candidate": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
         },
         {
           "id": "RQ-9-2",
           "query": "What research methods have been proposed for explainable AI taxonomies for digital twin cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
+          "candidate": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
         },
         {
           "id": "RQ-9-3",
           "query": "What empirical evidence is available on explainable AI taxonomies for digital twin cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
+          "candidate": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
         },
         {
           "id": "RQ-9-4",
           "query": "What limitations have researchers identified in explainable AI taxonomies for digital twin cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
+          "candidate": "https://ahmadmohsin.org/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+      "id": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
       "title": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
-      "url": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+      "url": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
       "topics": [
         "Intrusion detection and adversarial machine learning"
       ],
@@ -340,32 +340,32 @@
           "id": "RQ-10-1",
           "query": "What peer-reviewed studies address explainable malicious sensor node detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
         },
         {
           "id": "RQ-10-2",
           "query": "What research methods have been proposed for explainable malicious sensor node detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
         },
         {
           "id": "RQ-10-3",
           "query": "What empirical evidence is available on explainable malicious sensor node detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
         },
         {
           "id": "RQ-10-4",
           "query": "What limitations have researchers identified in explainable malicious sensor node detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+      "id": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
       "title": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+      "url": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -376,32 +376,32 @@
           "id": "RQ-11-1",
           "query": "What peer-reviewed studies address stochastic architecture verification for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
+          "candidate": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
         },
         {
           "id": "RQ-11-2",
           "query": "What research methods have been proposed for stochastic architecture verification for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
+          "candidate": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
         },
         {
           "id": "RQ-11-3",
           "query": "What empirical evidence is available on stochastic architecture verification for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
+          "candidate": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
         },
         {
           "id": "RQ-11-4",
           "query": "What limitations have researchers identified in stochastic architecture verification for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
+          "candidate": "https://ahmadmohsin.org/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+      "id": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
       "title": "Service description languages in cloud computing: state-of-the-art and research issues",
-      "url": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+      "url": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -412,32 +412,32 @@
           "id": "RQ-12-1",
           "query": "What peer-reviewed studies address cloud service description languages?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
+          "candidate": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
         },
         {
           "id": "RQ-12-2",
           "query": "What research methods have been proposed for cloud service description languages?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
+          "candidate": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
         },
         {
           "id": "RQ-12-3",
           "query": "What empirical evidence is available on cloud service description languages?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
+          "candidate": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
         },
         {
           "id": "RQ-12-4",
           "query": "What limitations have researchers identified in cloud service description languages?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
+          "candidate": "https://ahmadmohsin.org/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+      "id": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
       "title": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+      "url": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -448,32 +448,32 @@
           "id": "RQ-13-1",
           "query": "What peer-reviewed studies address service-oriented architecture modeling for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
         },
         {
           "id": "RQ-13-2",
           "query": "What research methods have been proposed for service-oriented architecture modeling for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
         },
         {
           "id": "RQ-13-3",
           "query": "What empirical evidence is available on service-oriented architecture modeling for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
         },
         {
           "id": "RQ-13-4",
           "query": "What limitations have researchers identified in service-oriented architecture modeling for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+      "id": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
       "title": "An Automated Approach for Web Services Architectural Style Selection",
-      "url": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+      "url": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -484,32 +484,32 @@
           "id": "RQ-14-1",
           "query": "What peer-reviewed studies address automated web service architectural style selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html"
         },
         {
           "id": "RQ-14-2",
           "query": "What research methods have been proposed for automated web service architectural style selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html"
         },
         {
           "id": "RQ-14-3",
           "query": "What empirical evidence is available on automated web service architectural style selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html"
         },
         {
           "id": "RQ-14-4",
           "query": "What limitations have researchers identified in automated web service architectural style selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/automated-approach-for-web-services-architectural-style-selection.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+      "id": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
       "title": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
-      "url": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+      "url": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
       "topics": [
         "Network security and simulation"
       ],
@@ -520,32 +520,32 @@
           "id": "RQ-15-1",
           "query": "What peer-reviewed studies address hybrid round-robin and shortest-job-first multicore scheduling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
+          "candidate": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
         },
         {
           "id": "RQ-15-2",
           "query": "What research methods have been proposed for hybrid round-robin and shortest-job-first multicore scheduling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
+          "candidate": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
         },
         {
           "id": "RQ-15-3",
           "query": "What empirical evidence is available on hybrid round-robin and shortest-job-first multicore scheduling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
+          "candidate": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
         },
         {
           "id": "RQ-15-4",
           "query": "What limitations have researchers identified in hybrid round-robin and shortest-job-first multicore scheduling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
+          "candidate": "https://ahmadmohsin.org/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+      "id": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
       "title": "Security Risks and Privacy Challenges in Digital Twins",
-      "url": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+      "url": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -556,32 +556,32 @@
           "id": "RQ-16-1",
           "query": "What peer-reviewed studies address security and privacy risks in digital twins?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
+          "candidate": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
         },
         {
           "id": "RQ-16-2",
           "query": "What research methods have been proposed for security and privacy risks in digital twins?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
+          "candidate": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
         },
         {
           "id": "RQ-16-3",
           "query": "What empirical evidence is available on security and privacy risks in digital twins?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
+          "candidate": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
         },
         {
           "id": "RQ-16-4",
           "query": "What limitations have researchers identified in security and privacy risks in digital twins?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
+          "candidate": "https://ahmadmohsin.org/papers/security-risks-and-privacy-challenges-in-digital-twins.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
+      "id": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
       "title": "Efficient Phishing Website Detection with Typed Decision Models",
-      "url": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
+      "url": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
       "topics": [
         "Intrusion detection and adversarial machine learning"
       ],
@@ -592,32 +592,32 @@
           "id": "RQ-17-1",
           "query": "What peer-reviewed studies address typed decision models for phishing website detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
         },
         {
           "id": "RQ-17-2",
           "query": "What research methods have been proposed for typed decision models for phishing website detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
         },
         {
           "id": "RQ-17-3",
           "query": "What empirical evidence is available on typed decision models for phishing website detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
         },
         {
           "id": "RQ-17-4",
           "query": "What limitations have researchers identified in typed decision models for phishing website detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/efficient-phishing-website-detection-with-typed-decision-models.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#output",
+      "id": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html#output",
       "title": "Expertise capture in workplace AI",
-      "url": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html",
+      "url": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html",
       "topics": [
         "Human–AI collaboration and trustworthy AI"
       ],
@@ -628,32 +628,32 @@
           "id": "RQ-18-1",
           "query": "What peer-reviewed studies address workplace expertise capture using AI?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html"
+          "candidate": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html"
         },
         {
           "id": "RQ-18-2",
           "query": "What research methods have been proposed for workplace expertise capture using AI?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html"
+          "candidate": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html"
         },
         {
           "id": "RQ-18-3",
           "query": "What empirical evidence is available on workplace expertise capture using AI?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html"
+          "candidate": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html"
         },
         {
           "id": "RQ-18-4",
           "query": "What limitations have researchers identified in workplace expertise capture using AI?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html"
+          "candidate": "https://ahmadmohsin.org/papers/expertise-capture-in-workplace-ai.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
+      "id": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
       "title": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
-      "url": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
+      "url": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
       "topics": [
         "Human–AI collaboration and trustworthy AI",
         "LLM security and software engineering"
@@ -665,32 +665,32 @@
           "id": "RQ-19-1",
           "query": "What peer-reviewed studies address retrieval augmented generation for misinformation mitigation in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
         },
         {
           "id": "RQ-19-2",
           "query": "What research methods have been proposed for retrieval augmented generation for misinformation mitigation in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
         },
         {
           "id": "RQ-19-3",
           "query": "What empirical evidence is available on retrieval augmented generation for misinformation mitigation in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
         },
         {
           "id": "RQ-19-4",
           "query": "What limitations have researchers identified in retrieval augmented generation for misinformation mitigation in small businesses?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
+          "candidate": "https://ahmadmohsin.org/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
+      "id": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
       "title": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
+      "url": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -701,32 +701,32 @@
           "id": "RQ-20-1",
           "query": "What peer-reviewed studies address knowledge-driven digital twins with hybrid reasoning for cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
         },
         {
           "id": "RQ-20-2",
           "query": "What research methods have been proposed for knowledge-driven digital twins with hybrid reasoning for cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
         },
         {
           "id": "RQ-20-3",
           "query": "What empirical evidence is available on knowledge-driven digital twins with hybrid reasoning for cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
         },
         {
           "id": "RQ-20-4",
           "query": "What limitations have researchers identified in knowledge-driven digital twins with hybrid reasoning for cyber-physical systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
+      "id": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
       "title": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
-      "url": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
+      "url": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
       "topics": [
         "LLM security and software engineering"
       ],
@@ -737,32 +737,32 @@
           "id": "RQ-21-1",
           "query": "What peer-reviewed studies address security patterns and in-context learning for LLM-generated code?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
+          "candidate": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
         },
         {
           "id": "RQ-21-2",
           "query": "What research methods have been proposed for security patterns and in-context learning for LLM-generated code?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
+          "candidate": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
         },
         {
           "id": "RQ-21-3",
           "query": "What empirical evidence is available on security patterns and in-context learning for LLM-generated code?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
+          "candidate": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
         },
         {
           "id": "RQ-21-4",
           "query": "What limitations have researchers identified in security patterns and in-context learning for LLM-generated code?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
+          "candidate": "https://ahmadmohsin.org/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
+      "id": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
       "title": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
-      "url": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
+      "url": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
       "topics": [
         "Neuro-symbolic AI and knowledge graphs"
       ],
@@ -773,32 +773,32 @@
           "id": "RQ-22-1",
           "query": "What peer-reviewed studies address knowledge graph enhanced language models for defensive cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
+          "candidate": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
         },
         {
           "id": "RQ-22-2",
           "query": "What research methods have been proposed for knowledge graph enhanced language models for defensive cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
+          "candidate": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
         },
         {
           "id": "RQ-22-3",
           "query": "What empirical evidence is available on knowledge graph enhanced language models for defensive cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
+          "candidate": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
         },
         {
           "id": "RQ-22-4",
           "query": "What limitations have researchers identified in knowledge graph enhanced language models for defensive cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
+          "candidate": "https://ahmadmohsin.org/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
+      "id": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
       "title": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
-      "url": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
+      "url": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -809,32 +809,32 @@
           "id": "RQ-23-1",
           "query": "What peer-reviewed studies address Markovian simulation of smart system architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
         },
         {
           "id": "RQ-23-2",
           "query": "What research methods have been proposed for Markovian simulation of smart system architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
         },
         {
           "id": "RQ-23-3",
           "query": "What empirical evidence is available on Markovian simulation of smart system architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
         },
         {
           "id": "RQ-23-4",
           "query": "What limitations have researchers identified in Markovian simulation of smart system architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
+          "candidate": "https://ahmadmohsin.org/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#output",
+      "id": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html#output",
       "title": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html",
+      "url": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -845,32 +845,32 @@
           "id": "RQ-24-1",
           "query": "What peer-reviewed studies address systems of information systems conceptual foundations?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html"
+          "candidate": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html"
         },
         {
           "id": "RQ-24-2",
           "query": "What research methods have been proposed for systems of information systems conceptual foundations?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html"
+          "candidate": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html"
         },
         {
           "id": "RQ-24-3",
           "query": "What empirical evidence is available on systems of information systems conceptual foundations?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html"
+          "candidate": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html"
         },
         {
           "id": "RQ-24-4",
           "query": "What limitations have researchers identified in systems of information systems conceptual foundations?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html"
+          "candidate": "https://ahmadmohsin.org/papers/expanding-frontiers-systems-of-information-systems.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+      "id": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
       "title": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+      "url": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -881,32 +881,32 @@
           "id": "RQ-25-1",
           "query": "What peer-reviewed studies address virtual twins for railway operational technology threat modeling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
         },
         {
           "id": "RQ-25-2",
           "query": "What research methods have been proposed for virtual twins for railway operational technology threat modeling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
         },
         {
           "id": "RQ-25-3",
           "query": "What empirical evidence is available on virtual twins for railway operational technology threat modeling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
         },
         {
           "id": "RQ-25-4",
           "query": "What limitations have researchers identified in virtual twins for railway operational technology threat modeling?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+      "id": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
       "title": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
-      "url": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+      "url": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -917,32 +917,32 @@
           "id": "RQ-26-1",
           "query": "What peer-reviewed studies address software architecture practices in Brazilian industry?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
+          "candidate": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
         },
         {
           "id": "RQ-26-2",
           "query": "What research methods have been proposed for software architecture practices in Brazilian industry?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
+          "candidate": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
         },
         {
           "id": "RQ-26-3",
           "query": "What empirical evidence is available on software architecture practices in Brazilian industry?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
+          "candidate": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
         },
         {
           "id": "RQ-26-4",
           "query": "What limitations have researchers identified in software architecture practices in Brazilian industry?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
+          "candidate": "https://ahmadmohsin.org/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+      "id": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
       "title": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
-      "url": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+      "url": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
       "topics": [
         "Network security and simulation"
       ],
@@ -953,32 +953,32 @@
           "id": "RQ-27-1",
           "query": "What peer-reviewed studies address realistic communication timing for network traffic simulation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
+          "candidate": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
         },
         {
           "id": "RQ-27-2",
           "query": "What research methods have been proposed for realistic communication timing for network traffic simulation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
+          "candidate": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
         },
         {
           "id": "RQ-27-3",
           "query": "What empirical evidence is available on realistic communication timing for network traffic simulation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
+          "candidate": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
         },
         {
           "id": "RQ-27-4",
           "query": "What limitations have researchers identified in realistic communication timing for network traffic simulation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
+          "candidate": "https://ahmadmohsin.org/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+      "id": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
       "title": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
-      "url": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+      "url": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
       "topics": [
         "Neuro-symbolic AI and knowledge graphs",
         "Human–AI collaboration and trustworthy AI"
@@ -990,32 +990,32 @@
           "id": "RQ-28-1",
           "query": "What peer-reviewed studies address language models and knowledge graphs for cyber defense?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
+          "candidate": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
         },
         {
           "id": "RQ-28-2",
           "query": "What research methods have been proposed for language models and knowledge graphs for cyber defense?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
+          "candidate": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
         },
         {
           "id": "RQ-28-3",
           "query": "What empirical evidence is available on language models and knowledge graphs for cyber defense?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
+          "candidate": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
         },
         {
           "id": "RQ-28-4",
           "query": "What limitations have researchers identified in language models and knowledge graphs for cyber defense?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
+          "candidate": "https://ahmadmohsin.org/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+      "id": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
       "title": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
-      "url": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+      "url": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
       "topics": [
         "LLM security and software engineering"
       ],
@@ -1026,32 +1026,32 @@
           "id": "RQ-29-1",
           "query": "What peer-reviewed studies address LLM-based software test case generation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
+          "candidate": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
         },
         {
           "id": "RQ-29-2",
           "query": "What research methods have been proposed for LLM-based software test case generation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
+          "candidate": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
         },
         {
           "id": "RQ-29-3",
           "query": "What empirical evidence is available on LLM-based software test case generation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
+          "candidate": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
         },
         {
           "id": "RQ-29-4",
           "query": "What limitations have researchers identified in LLM-based software test case generation?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
+          "candidate": "https://ahmadmohsin.org/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+      "id": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
       "title": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
-      "url": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+      "url": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -1062,32 +1062,32 @@
           "id": "RQ-30-1",
           "query": "What peer-reviewed studies address digital twins for shift-left and shift-right cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
+          "candidate": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
         },
         {
           "id": "RQ-30-2",
           "query": "What research methods have been proposed for digital twins for shift-left and shift-right cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
+          "candidate": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
         },
         {
           "id": "RQ-30-3",
           "query": "What empirical evidence is available on digital twins for shift-left and shift-right cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
+          "candidate": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
         },
         {
           "id": "RQ-30-4",
           "query": "What limitations have researchers identified in digital twins for shift-left and shift-right cybersecurity?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
+          "candidate": "https://ahmadmohsin.org/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+      "id": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
       "title": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
-      "url": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+      "url": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
       "topics": [
         "Privacy and intelligent buildings"
       ],
@@ -1098,32 +1098,32 @@
           "id": "RQ-31-1",
           "query": "What peer-reviewed studies address DAG blockchain privacy and scalability in intelligent buildings?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
+          "candidate": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
         },
         {
           "id": "RQ-31-2",
           "query": "What research methods have been proposed for DAG blockchain privacy and scalability in intelligent buildings?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
+          "candidate": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
         },
         {
           "id": "RQ-31-3",
           "query": "What empirical evidence is available on DAG blockchain privacy and scalability in intelligent buildings?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
+          "candidate": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
         },
         {
           "id": "RQ-31-4",
           "query": "What limitations have researchers identified in DAG blockchain privacy and scalability in intelligent buildings?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
+          "candidate": "https://ahmadmohsin.org/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+      "id": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
       "title": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
-      "url": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+      "url": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1134,32 +1134,32 @@
           "id": "RQ-32-1",
           "query": "What peer-reviewed studies address stochastic verification of dynamic systems-of-systems architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
+          "candidate": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
         },
         {
           "id": "RQ-32-2",
           "query": "What research methods have been proposed for stochastic verification of dynamic systems-of-systems architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
+          "candidate": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
         },
         {
           "id": "RQ-32-3",
           "query": "What empirical evidence is available on stochastic verification of dynamic systems-of-systems architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
+          "candidate": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
         },
         {
           "id": "RQ-32-4",
           "query": "What limitations have researchers identified in stochastic verification of dynamic systems-of-systems architectures?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
+          "candidate": "https://ahmadmohsin.org/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+      "id": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html#output",
       "title": "Constituent System Design: A Software Architecture Approach",
-      "url": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+      "url": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1170,32 +1170,32 @@
           "id": "RQ-33-1",
           "query": "What peer-reviewed studies address constituent system architecture design?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html"
+          "candidate": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html"
         },
         {
           "id": "RQ-33-2",
           "query": "What research methods have been proposed for constituent system architecture design?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html"
+          "candidate": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html"
         },
         {
           "id": "RQ-33-3",
           "query": "What empirical evidence is available on constituent system architecture design?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html"
+          "candidate": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html"
         },
         {
           "id": "RQ-33-4",
           "query": "What limitations have researchers identified in constituent system architecture design?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html"
+          "candidate": "https://ahmadmohsin.org/papers/constituent-system-design-a-software-architecture-approach.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+      "id": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
       "title": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
-      "url": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+      "url": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1206,32 +1206,32 @@
           "id": "RQ-34-1",
           "query": "What peer-reviewed studies address dynamic systems-of-systems architecture modeling taxonomies?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
+          "candidate": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
         },
         {
           "id": "RQ-34-2",
           "query": "What research methods have been proposed for dynamic systems-of-systems architecture modeling taxonomies?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
+          "candidate": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
         },
         {
           "id": "RQ-34-3",
           "query": "What empirical evidence is available on dynamic systems-of-systems architecture modeling taxonomies?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
+          "candidate": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
         },
         {
           "id": "RQ-34-4",
           "query": "What limitations have researchers identified in dynamic systems-of-systems architecture modeling taxonomies?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
+          "candidate": "https://ahmadmohsin.org/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+      "id": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
       "title": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
-      "url": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+      "url": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1242,32 +1242,32 @@
           "id": "RQ-35-1",
           "query": "What peer-reviewed studies address fault tolerance metrics for web-centric mobile applications?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
         },
         {
           "id": "RQ-35-2",
           "query": "What research methods have been proposed for fault tolerance metrics for web-centric mobile applications?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
         },
         {
           "id": "RQ-35-3",
           "query": "What empirical evidence is available on fault tolerance metrics for web-centric mobile applications?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
         },
         {
           "id": "RQ-35-4",
           "query": "What limitations have researchers identified in fault tolerance metrics for web-centric mobile applications?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
+          "candidate": "https://ahmadmohsin.org/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+      "id": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
       "title": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
-      "url": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+      "url": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
       "topics": [
         "Network security and simulation"
       ],
@@ -1278,32 +1278,32 @@
           "id": "RQ-36-1",
           "query": "What peer-reviewed studies address rule-based runtime malicious SOAP message detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
         },
         {
           "id": "RQ-36-2",
           "query": "What research methods have been proposed for rule-based runtime malicious SOAP message detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
         },
         {
           "id": "RQ-36-3",
           "query": "What empirical evidence is available on rule-based runtime malicious SOAP message detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
         },
         {
           "id": "RQ-36-4",
           "query": "What limitations have researchers identified in rule-based runtime malicious SOAP message detection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
+          "candidate": "https://ahmadmohsin.org/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+      "id": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
       "title": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
-      "url": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+      "url": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1314,32 +1314,32 @@
           "id": "RQ-37-1",
           "query": "What peer-reviewed studies address multi-criteria SaaS architecture selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
         },
         {
           "id": "RQ-37-2",
           "query": "What research methods have been proposed for multi-criteria SaaS architecture selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
         },
         {
           "id": "RQ-37-3",
           "query": "What empirical evidence is available on multi-criteria SaaS architecture selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
         },
         {
           "id": "RQ-37-4",
           "query": "What limitations have researchers identified in multi-criteria SaaS architecture selection?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
+          "candidate": "https://ahmadmohsin.org/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+      "id": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
       "title": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
-      "url": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+      "url": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
       "topics": [
         "Network security and simulation"
       ],
@@ -1350,32 +1350,32 @@
           "id": "RQ-38-1",
           "query": "What peer-reviewed studies address Solaris and Linux thread model semantics?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
+          "candidate": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
         },
         {
           "id": "RQ-38-2",
           "query": "What research methods have been proposed for Solaris and Linux thread model semantics?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
+          "candidate": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
         },
         {
           "id": "RQ-38-3",
           "query": "What empirical evidence is available on Solaris and Linux thread model semantics?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
+          "candidate": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
         },
         {
           "id": "RQ-38-4",
           "query": "What limitations have researchers identified in Solaris and Linux thread model semantics?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
+          "candidate": "https://ahmadmohsin.org/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+      "id": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
       "title": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
-      "url": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+      "url": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1386,32 +1386,32 @@
           "id": "RQ-39-1",
           "query": "What peer-reviewed studies address nonfunctional requirements in software design artifacts?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
+          "candidate": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
         },
         {
           "id": "RQ-39-2",
           "query": "What research methods have been proposed for nonfunctional requirements in software design artifacts?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
+          "candidate": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
         },
         {
           "id": "RQ-39-3",
           "query": "What empirical evidence is available on nonfunctional requirements in software design artifacts?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
+          "candidate": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
         },
         {
           "id": "RQ-39-4",
           "query": "What limitations have researchers identified in nonfunctional requirements in software design artifacts?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
+          "candidate": "https://ahmadmohsin.org/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+      "id": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
       "title": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
-      "url": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+      "url": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1422,32 +1422,32 @@
           "id": "RQ-40-1",
           "query": "What peer-reviewed studies address semantic interoperability of commercial off-the-shelf components?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
+          "candidate": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
         },
         {
           "id": "RQ-40-2",
           "query": "What research methods have been proposed for semantic interoperability of commercial off-the-shelf components?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
+          "candidate": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
         },
         {
           "id": "RQ-40-3",
           "query": "What empirical evidence is available on semantic interoperability of commercial off-the-shelf components?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
+          "candidate": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
         },
         {
           "id": "RQ-40-4",
           "query": "What limitations have researchers identified in semantic interoperability of commercial off-the-shelf components?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
+          "candidate": "https://ahmadmohsin.org/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+      "id": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
       "title": "A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems",
-      "url": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+      "url": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
       "topics": [
         "Software architecture and systems of systems"
       ],
@@ -1458,32 +1458,32 @@
           "id": "RQ-41-1",
           "query": "What peer-reviewed studies address stochastic software architecture analysis for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
+          "candidate": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
         },
         {
           "id": "RQ-41-2",
           "query": "What research methods have been proposed for stochastic software architecture analysis for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
+          "candidate": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
         },
         {
           "id": "RQ-41-3",
           "query": "What empirical evidence is available on stochastic software architecture analysis for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
+          "candidate": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
         },
         {
           "id": "RQ-41-4",
           "query": "What limitations have researchers identified in stochastic software architecture analysis for systems of systems?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
+          "candidate": "https://ahmadmohsin.org/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html"
         }
       ]
     },
     {
-      "id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+      "id": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html#output",
       "title": "Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis",
-      "url": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+      "url": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html",
       "topics": [
         "Digital twins and industrial cybersecurity"
       ],
@@ -1494,25 +1494,25 @@
           "id": "RQ-42-1",
           "query": "What peer-reviewed studies address advanced manufacturing cybersecurity modeling datasets?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html"
+          "candidate": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html"
         },
         {
           "id": "RQ-42-2",
           "query": "What research methods have been proposed for advanced manufacturing cybersecurity modeling datasets?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html"
+          "candidate": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html"
         },
         {
           "id": "RQ-42-3",
           "query": "What empirical evidence is available on advanced manufacturing cybersecurity modeling datasets?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html"
+          "candidate": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html"
         },
         {
           "id": "RQ-42-4",
           "query": "What limitations have researchers identified in advanced manufacturing cybersecurity modeling datasets?",
           "status": "untested",
-          "candidate": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html"
+          "candidate": "https://ahmadmohsin.org/papers/advanced-manufacturing-industry-5-dataset.html"
         }
       ]
     }

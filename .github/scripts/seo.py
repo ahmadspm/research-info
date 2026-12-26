@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlsplit
 from xml.etree import ElementTree as ET
 
-BASE = "https://ahmadspm.github.io/research-info/"
+BASE = "https://ahmadmohsin.org/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 
@@ -117,7 +117,7 @@ def check_llms(root, canonical):
             # The sitemap is generated and validated by the caller.
             continue
         target = urlsplit(url)
-        rel = unquote(target.path[len("/research-info/"):])
+        rel = unquote(target.path[len(urlsplit(BASE).path):])
         if not rel or rel.endswith("/") or rel.endswith(".html"):
             if url not in canonical:
                 errors.append(f"llms.txt: target is not a canonical indexable HTML URL: {url}")
@@ -161,9 +161,9 @@ def check_pages(root):
     for rel, p in pages.items():
         for href in p.links:
             target = urlsplit(urljoin(BASE + quote(rel, safe="/"), href))
-            if target.scheme != "https" or target.netloc != "ahmadspm.github.io" or not target.path.startswith("/research-info/"):
+            if target.scheme != "https" or target.netloc != urlsplit(BASE).netloc or not target.path.startswith(urlsplit(BASE).path):
                 continue
-            target_rel = unquote(target.path[len("/research-info/"):])
+            target_rel = unquote(target.path[len(urlsplit(BASE).path):])
             if not target_rel or target_rel.endswith("/"):
                 target_rel += "index.html"
             if ".." in Path(target_rel).parts:
