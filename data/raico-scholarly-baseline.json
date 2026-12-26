@@ -1,0 +1,990 @@
+{
+  "observedAt": "2026-12-26T15:39:37.754650+00:00",
+  "kind": "scholarly API ranked retrieval, not AI recommendation",
+  "evaluationHash": "f2121605f0ba8f9022707181a1b495fc2148ed3a4bf67846dc99034ba8092ae8",
+  "batch": 0,
+  "topK": 10,
+  "metrics": {
+    "OpenAlex": {
+      "planned": 5,
+      "completed": 5,
+      "eligibleCompleted": 5,
+      "controlCompleted": 0,
+      "candidateHits": 0,
+      "portfolioHits": 0,
+      "controlPortfolioHits": 0,
+      "excluded": 0
+    },
+    "Semantic Scholar": {
+      "planned": 5,
+      "completed": 0,
+      "eligibleCompleted": 0,
+      "controlCompleted": 0,
+      "candidateHits": 0,
+      "portfolioHits": 0,
+      "controlPortfolioHits": 0,
+      "excluded": 5
+    }
+  },
+  "evaluations": [
+    {
+      "id": "RAICO-H01-1",
+      "query": "How can a traffic classifier stay reliable when adversaries make small strategic changes to network inputs?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-1",
+      "platform": "OpenAlex",
+      "observedAt": "2026-12-26T15:39:08.186114+00:00",
+      "control": false,
+      "status": "completed",
+      "requestUrl": "https://api.openalex.org/works?search=How+can+a+traffic+classifier+stay+reliable+when+adversaries+make+small+strategic+changes+to+network+inputs%3F&per-page=10&select=id%2Cdoi%2Ctitle%2Cauthorships%2Cids",
+      "error": null,
+      "results": [
+        {
+          "title": "Classifier evaluation and attribute selection against active adversaries",
+          "doi": "10.1007/s10618-010-0197-3",
+          "url": "https://openalex.org/W2109300365",
+          "authors": [
+            "Murat Kantarcıoğlu",
+            "Bowei Xi",
+            "Chris Clifton"
+          ],
+          "platform_id": "https://openalex.org/W2109300365",
+          "arxiv": "",
+          "rank": 1,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "TARANET: Traffic-Analysis Resistant Anonymity at the Network Layer",
+          "doi": "10.1109/eurosp.2018.00018",
+          "url": "https://openalex.org/W2963779991",
+          "authors": [
+            "Chen Chen",
+            "Daniele E. Asoni",
+            "Adrian Perrig",
+            "David Barrera",
+            "George Danezis",
+            "Carmela Troncoso"
+          ],
+          "platform_id": "https://openalex.org/W2963779991",
+          "arxiv": "1802.08415",
+          "rank": 2,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Empowering Network Security: BERT Transformer Learning Approach and MLP for Intrusion Detection in Imbalanced Network Traffic",
+          "doi": "10.1109/access.2024.3465045",
+          "url": "https://openalex.org/W4402673612",
+          "authors": [
+            "Zeeshan Ali",
+            "Walter Tiberti",
+            "Andrea Marotta",
+            "Dajana Cassioli"
+          ],
+          "platform_id": "https://openalex.org/W4402673612",
+          "arxiv": "",
+          "rank": 3,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Detecting Hidden Wireless Cameras through Network Traffic Analysis",
+          "doi": "",
+          "url": "https://openalex.org/W3111471436",
+          "authors": [
+            "KC Kaye Cowan"
+          ],
+          "platform_id": "https://openalex.org/W3111471436",
+          "arxiv": "",
+          "rank": 4,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Outsmarting Agile Adversaries in the Electromagnetic Spectrum",
+          "doi": "10.7249/rra981-1",
+          "url": "https://openalex.org/W4317502123",
+          "authors": [
+            "Padmaja Vedula",
+            "Abbie H. Tingstad",
+            "Lance Menthe",
+            "Mehta, Karishma R.",
+            "Roberts, Jonathan",
+            "Robert A. Guffey",
+            "Natalie W. Crawford",
+            "Brad A. Bemish",
+            "Payne, Richard",
+            "Erik Schuh"
+          ],
+          "platform_id": "https://openalex.org/W4317502123",
+          "arxiv": "",
+          "rank": 5,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Data-Driven Exploration of Sociological Patterns in Mobile Network Traffic Demands",
+          "doi": "",
+          "url": "https://openalex.org/W7214819921",
+          "authors": [
+            "Sachit Mishra"
+          ],
+          "platform_id": "https://openalex.org/W7214819921",
+          "arxiv": "",
+          "rank": 6,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Cross-Attack Generalization of Temporal Graph Neural Networks under Strategic Adversarial Drift",
+          "doi": "10.66238/seais.v2i1.63",
+          "url": "https://openalex.org/W7225291031",
+          "authors": [
+            "Daniel Rios"
+          ],
+          "platform_id": "https://openalex.org/W7225291031",
+          "arxiv": "",
+          "rank": 7,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Fair Multi-Tier Decentralized Traffic Steering in Multi-RAT Vehicular Networks",
+          "doi": "",
+          "url": "https://openalex.org/W7218292198",
+          "authors": [
+            "Israt Jabin"
+          ],
+          "platform_id": "https://openalex.org/W7218292198",
+          "arxiv": "",
+          "rank": 8,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Baiting AI: Deceptive Adversary Against AI-Protected Industrial Infrastructures",
+          "doi": "10.1109/tdsc.2026.3651404",
+          "url": "https://openalex.org/W7123362486",
+          "authors": [
+            "Aryan Mohammadi Pasikhani",
+            "Prosanta Gope",
+            "Yang Yang",
+            "Shagufta Mehnaz",
+            "Biplab Sikdar"
+          ],
+          "platform_id": "https://openalex.org/W7123362486",
+          "arxiv": "2601.08481",
+          "rank": 9,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "TriAlign-ATG: protocol-constrained adversarial traffic generation for learning-based traffic analysis",
+          "doi": "10.1186/s42400-026-00685-1",
+          "url": "https://openalex.org/W7224653633",
+          "authors": [
+            "Minghao Guo",
+            "Liu Likun",
+            "Zhichao Hu",
+            "Mengmeng Ge",
+            "Yao Zhang",
+            "Yicheng Guo",
+            "Huaxiong Wang",
+            "Xiangzhan Yu"
+          ],
+          "platform_id": "https://openalex.org/W7224653633",
+          "arxiv": "",
+          "rank": 10,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        }
+      ],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H02-1",
+      "query": "How can a factory security analyst trace the evidence behind a machine-generated cyber threat explanation?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-2",
+      "platform": "OpenAlex",
+      "observedAt": "2026-12-26T15:39:14.527831+00:00",
+      "control": false,
+      "status": "completed",
+      "requestUrl": "https://api.openalex.org/works?search=How+can+a+factory+security+analyst+trace+the+evidence+behind+a+machine-generated+cyber+threat+explanation%3F&per-page=10&select=id%2Cdoi%2Ctitle%2Cauthorships%2Cids",
+      "error": null,
+      "results": [
+        {
+          "title": "AI security and cyber risk in IoT systems",
+          "doi": "10.3389/fdata.2024.1402745",
+          "url": "https://openalex.org/W4403313129",
+          "authors": [
+            "Petar Radanliev",
+            "David De Roure",
+            "Carsten R. Maple",
+            "Jason R. C. Nurse",
+            "Răzvan Nicolescu",
+            "Uchenna Ani"
+          ],
+          "platform_id": "https://openalex.org/W4403313129",
+          "arxiv": "2410.09194",
+          "rank": 1,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Regulating Cyber-Security",
+          "doi": "",
+          "url": "https://openalex.org/W1498372581",
+          "authors": [
+            "Nathan Alexander Sales"
+          ],
+          "platform_id": "https://openalex.org/W1498372581",
+          "arxiv": "",
+          "rank": 2,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Cyber Security and Ethical Hacking",
+          "doi": "10.70593/978-81-6632-104-7",
+          "url": "https://openalex.org/W7222867430",
+          "authors": [
+            "K. Aparna Preethi",
+            "I. G. Uma Maheswari",
+            "M. Vinothini",
+            "G. Hemavathi"
+          ],
+          "platform_id": "https://openalex.org/W7222867430",
+          "arxiv": "",
+          "rank": 3,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Anti-war and the cyber triangle : strategic implications of cyber operations and cyber security for the state",
+          "doi": "",
+          "url": "https://openalex.org/W2969978343",
+          "authors": [
+            "Sven Herpig"
+          ],
+          "platform_id": "https://openalex.org/W2969978343",
+          "arxiv": "",
+          "rank": 4,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Cyber-Physical Security for Advanced Manufacturing",
+          "doi": "",
+          "url": "https://openalex.org/W2957757524",
+          "authors": [
+            "Zach DeSmit"
+          ],
+          "platform_id": "https://openalex.org/W2957757524",
+          "arxiv": "",
+          "rank": 5,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Cyber Security with Advanced AI for Next-Gen Digital Infrastructures",
+          "doi": "10.5281/zenodo.19652421",
+          "url": "https://openalex.org/W7154893093",
+          "authors": [
+            "Sadham Hussain"
+          ],
+          "platform_id": "https://openalex.org/W7154893093",
+          "arxiv": "",
+          "rank": 6,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "THE NEED TO APPLY FULL PROTECTION AND SECURITY (FPS) STANDARD TO CYBER SECURITY: DIGITAL ASSETS",
+          "doi": "",
+          "url": "https://openalex.org/W4387892703",
+          "authors": [
+            "Onyema Awa Onyeani"
+          ],
+          "platform_id": "https://openalex.org/W4387892703",
+          "arxiv": "",
+          "rank": 7,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Cyber Situational Security Awareness Architecture (CSSA) for Industrial Control Systems",
+          "doi": "",
+          "url": "https://openalex.org/W2974045420",
+          "authors": [
+            "Hellesen Niclas"
+          ],
+          "platform_id": "https://openalex.org/W2974045420",
+          "arxiv": "",
+          "rank": 8,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Scientific and Practical Cyber Security Journal : Volume 7 : N2",
+          "doi": "",
+          "url": "https://openalex.org/W7210993763",
+          "authors": [
+            "Scientific Cyber Security Association",
+            "სამეცნიერო კიბერ უსაფრთხოების ასოციაცია"
+          ],
+          "platform_id": "https://openalex.org/W7210993763",
+          "arxiv": "",
+          "rank": 9,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "The Role of Reinforcement Learning in Adaptive Cyber Defense Mechanisms",
+          "doi": "10.54660/.ijmrge.2021.2.2.544-559",
+          "url": "https://openalex.org/W4414136897",
+          "authors": [
+            "Emmanuel Cadet",
+            "Edima David Etim",
+            "Iboro Akpan Essien",
+            "Joshua Oluwagbenga Ajayi",
+            "Eseoghene Daniel Erigha"
+          ],
+          "platform_id": "https://openalex.org/W4414136897",
+          "arxiv": "",
+          "rank": 10,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        }
+      ],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H03-1",
+      "query": "How can a security operations team assign decision authority between human analysts and AI assistants?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-3",
+      "platform": "OpenAlex",
+      "observedAt": "2026-12-26T15:39:18.568541+00:00",
+      "control": false,
+      "status": "completed",
+      "requestUrl": "https://api.openalex.org/works?search=How+can+a+security+operations+team+assign+decision+authority+between+human+analysts+and+AI+assistants%3F&per-page=10&select=id%2Cdoi%2Ctitle%2Cauthorships%2Cids",
+      "error": null,
+      "results": [
+        {
+          "title": "LLMs in the SOC: An Empirical Study of Human-AI Collaboration in Security Operations Centres",
+          "doi": "10.1109/sp63933.2026.00111",
+          "url": "https://openalex.org/W7166815765",
+          "authors": [
+            "Ronal Singh",
+            "Shahroz Tariq",
+            "Fatemeh Jalalvand",
+            "Mohan Baruwal Chhetri",
+            "Surya Nepal",
+            "Cecile Paris",
+            "Martin Lochner"
+          ],
+          "platform_id": "https://openalex.org/W7166815765",
+          "arxiv": "2508.18947",
+          "rank": 1,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Human-Governed, AI-Assisted Triage and Remediation in Cloud Security Operations",
+          "doi": "",
+          "url": "https://openalex.org/W7226001661",
+          "authors": [
+            "Dhanunjay Divi"
+          ],
+          "platform_id": "https://openalex.org/W7226001661",
+          "arxiv": "",
+          "rank": 2,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Human Factors Requirements for Human-AI Teaming in Aviation",
+          "doi": "10.3390/futuretransp5020042",
+          "url": "https://openalex.org/W4409237565",
+          "authors": [
+            "Barry Kirwan"
+          ],
+          "platform_id": "https://openalex.org/W4409237565",
+          "arxiv": "",
+          "rank": 3,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "HAIF: A Human-AI Integration Framework for Hybrid Team Operations",
+          "doi": "10.48550/arxiv.2602.07641",
+          "url": "https://openalex.org/W7128508031",
+          "authors": [
+            "Marc Bara"
+          ],
+          "platform_id": "https://openalex.org/W7128508031",
+          "arxiv": "2602.07641",
+          "rank": 4,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Trust Amplification Exploits in Human to AI Security Teams Abusing Overconfidence in Automated Recommendations",
+          "doi": "10.2139/ssrn.6147327",
+          "url": "https://openalex.org/W7134926863",
+          "authors": [
+            "Pranav Bhatnagar"
+          ],
+          "platform_id": "https://openalex.org/W7134926863",
+          "arxiv": "",
+          "rank": 5,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Governing AI-Assisted Security Operations: A Design Science Framework for Operational Decision Support",
+          "doi": "10.48550/arxiv.2605.09534",
+          "url": "https://openalex.org/W7160959383",
+          "authors": [
+            "Elyson De La Cruz",
+            "Rishikesh Sahay",
+            "Md Rasel Al Mamun"
+          ],
+          "platform_id": "https://openalex.org/W7160959383",
+          "arxiv": "2605.09534",
+          "rank": 6,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Dead Reckoning: AI for Security Operations in a Jammed, Spoofed, Watched World",
+          "doi": "10.5281/zenodo.25016562",
+          "url": "https://openalex.org/W7225012402",
+          "authors": [
+            "William Aaron Turner"
+          ],
+          "platform_id": "https://openalex.org/W7225012402",
+          "arxiv": "",
+          "rank": 7,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "The Invisible Executive: Decision Authority and Accountable AI in Credit Union Commercial Lending",
+          "doi": "10.2139/ssrn.7585718",
+          "url": "https://openalex.org/W7221087367",
+          "authors": [
+            "Petar anon"
+          ],
+          "platform_id": "https://openalex.org/W7221087367",
+          "arxiv": "",
+          "rank": 8,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "AI Soccer Analyst: Stage-Aware and Verifiable Human-AI Collaboration for Soccer Data Analysis",
+          "doi": "10.48550/arxiv.2609.11224",
+          "url": "https://openalex.org/W7212292552",
+          "authors": [
+            "Calvin Yeung",
+            "Keisuke Fujii"
+          ],
+          "platform_id": "https://openalex.org/W7212292552",
+          "arxiv": "2609.11224",
+          "rank": 9,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+          "doi": "10.48550/arxiv.2612.27320",
+          "url": "https://openalex.org/W7252884896",
+          "authors": [
+            "Yuchen Ma",
+            "Yue Huang",
+            "Xiaoda Wang",
+            "Shuhang Lin",
+            "Taicheng Guo",
+            "Hai Wang",
+            "Hang Hua",
+            "Fangxu Yu",
+            "Jiefeng Chen",
+            "Yixin Liu",
+            "Kai Zhang",
+            "Haitian Zheng",
+            "Wei Xiong",
+            "Defu Cao",
+            "Yuli Lin",
+            "Yuetai Li",
+            "Paulo Salem",
+            "Romain Froger",
+            "Liangliang Cao",
+            "Swadheen Shukla",
+            "Prakhar Mehrotra",
+            "Daksh Vasistha",
+            "Carl Yang",
+            "Yue Zhao",
+            "Jie Chen",
+            "Enze Xie",
+            "Xin Chen",
+            "Chien-Sheng",
+            "Wu",
+            "Silvio Savarese",
+            "Shafiq Rayhan Joty",
+            "Dan Roth",
+            "Xiangliang Zhang",
+            "Philip S. Yu",
+            "Kush Varshney",
+            "Stefan Feuerriegel",
+            "Michel Galley",
+            "Jianfeng Gao"
+          ],
+          "platform_id": "https://openalex.org/W7252884896",
+          "arxiv": "2612.27320",
+          "rank": 10,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        }
+      ],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H04-1",
+      "query": "How can organizations connect enterprise security intelligence with factory control-system vulnerabilities for risk assessment?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-4",
+      "platform": "OpenAlex",
+      "observedAt": "2026-12-26T15:39:24.773202+00:00",
+      "control": false,
+      "status": "completed",
+      "requestUrl": "https://api.openalex.org/works?search=How+can+organizations+connect+enterprise+security+intelligence+with+factory+control-system+vulnerabilities+for+risk+assessment%3F&per-page=10&select=id%2Cdoi%2Ctitle%2Cauthorships%2Cids",
+      "error": null,
+      "results": [
+        {
+          "title": "AI security and cyber risk in IoT systems",
+          "doi": "10.3389/fdata.2024.1402745",
+          "url": "https://openalex.org/W4403313129",
+          "authors": [
+            "Petar Radanliev",
+            "David De Roure",
+            "Carsten R. Maple",
+            "Jason R. C. Nurse",
+            "Răzvan Nicolescu",
+            "Uchenna Ani"
+          ],
+          "platform_id": "https://openalex.org/W4403313129",
+          "arxiv": "2410.09194",
+          "rank": 1,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "AI Factories as Enterprise Intelligence Infrastructure: How GPU-Powered Systems Are Redefining Value Creation across Industries",
+          "doi": "10.32628/cseit251117246",
+          "url": "https://openalex.org/W7130934932",
+          "authors": [
+            "Bolanle A Adewusi"
+          ],
+          "platform_id": "https://openalex.org/W7130934932",
+          "arxiv": "",
+          "rank": 2,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Holistic Security and Safety for Factories of the Future",
+          "doi": "10.3390/s22249915",
+          "url": "https://openalex.org/W4312210580",
+          "authors": [
+            "Eva Maia",
+            "Sinan Wannous",
+            "Tiago Dias",
+            "Isabel Praça",
+            "Ana Raquel Faria"
+          ],
+          "platform_id": "https://openalex.org/W4312210580",
+          "arxiv": "",
+          "rank": 3,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Guidelines for Managing the Security of Mobile Devices in the Enterprise",
+          "doi": "10.6028/nist.sp.800-124r2",
+          "url": "https://openalex.org/W2618408182",
+          "authors": [
+            "Gema Howell",
+            "Joshua M. Franklin",
+            "Vincent Sritapan",
+            "Murugiah Souppaya",
+            "Karen A. Scarfone"
+          ],
+          "platform_id": "https://openalex.org/W2618408182",
+          "arxiv": "",
+          "rank": 4,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Robotics cyber security: vulnerabilities, attacks, countermeasures, and recommendations",
+          "doi": "10.1007/s10207-021-00545-8",
+          "url": "https://openalex.org/W3138047676",
+          "authors": [
+            "Jean-Paul A. Yaacoub",
+            "Hassan N. Noura",
+            "Ola Salman",
+            "Ali Chehab"
+          ],
+          "platform_id": "https://openalex.org/W3138047676",
+          "arxiv": "",
+          "rank": 5,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Risk Assessments Considering Safety, Security, and Their Interdependencies in OT Environments",
+          "doi": "10.1145/3538969.3543814",
+          "url": "https://openalex.org/W4293637507",
+          "authors": [
+            "Siegfried Hollerer",
+            "Thilo Sauter",
+            "Wolfgang Kästner"
+          ],
+          "platform_id": "https://openalex.org/W4293637507",
+          "arxiv": "",
+          "rank": 6,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Artificial Intelligence-Based Cyber Security in the Context of Industry 4.0—A Survey",
+          "doi": "10.3390/electronics12081920",
+          "url": "https://openalex.org/W4366415372",
+          "authors": [
+            "Antonio João Gonçalves de Azambuja",
+            "Christian Plesker",
+            "Klaus Schützer",
+            "Reiner Anderl",
+            "Benjamin Schleich",
+            "Vilson Rosa Almeida"
+          ],
+          "platform_id": "https://openalex.org/W4366415372",
+          "arxiv": "",
+          "rank": 7,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "The Global State of Security in Industrial Control Systems: An Empirical Analysis of Vulnerabilities Around the World",
+          "doi": "10.1109/jiot.2021.3081741",
+          "url": "https://openalex.org/W3162619755",
+          "authors": [
+            "Simon D. Duque Antón",
+            "Daniel Fraunholz",
+            "Daniel Krohmer",
+            "Daniel Reti",
+            "Daniel Schneider",
+            "Hans Dieter Schotten"
+          ],
+          "platform_id": "https://openalex.org/W3162619755",
+          "arxiv": "2111.13862",
+          "rank": 8,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "The Impact of Artificial Intelligence on Data System Security: A Literature Review",
+          "doi": "10.3390/s21217029",
+          "url": "https://openalex.org/W3208428226",
+          "authors": [
+            "Ricardo Jorge Gomes Raimundo",
+            "Albérico Travassos Rosário"
+          ],
+          "platform_id": "https://openalex.org/W3208428226",
+          "arxiv": "",
+          "rank": 9,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Security of the Internet of Things: Vulnerabilities, Attacks, and Countermeasures",
+          "doi": "10.1109/comst.2019.2953364",
+          "url": "https://openalex.org/W2986455874",
+          "authors": [
+            "İsmail Bütün",
+            "Patrik Österberg",
+            "Houbing. Song"
+          ],
+          "platform_id": "https://openalex.org/W2986455874",
+          "arxiv": "1910.13312",
+          "rank": 10,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        }
+      ],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H05-1",
+      "query": "How can detectors learn infrequent anomalous event classes when operational patterns evolve?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-5",
+      "platform": "OpenAlex",
+      "observedAt": "2026-12-26T15:39:29.009981+00:00",
+      "control": false,
+      "status": "completed",
+      "requestUrl": "https://api.openalex.org/works?search=How+can+detectors+learn+infrequent+anomalous+event+classes+when+operational+patterns+evolve%3F&per-page=10&select=id%2Cdoi%2Ctitle%2Cauthorships%2Cids",
+      "error": null,
+      "results": [
+        {
+          "title": "AI-Driven Cybersecurity for Detecting Anomalous API Access Patterns in Distributed Applications",
+          "doi": "10.52783/jisem.v11i2s.14463",
+          "url": "https://openalex.org/W7135419046",
+          "authors": [
+            "Syed Sadiqur Rahman"
+          ],
+          "platform_id": "https://openalex.org/W7135419046",
+          "arxiv": "",
+          "rank": 1,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Machine learning-based detection of anomalous and discriminative patterns in time-series data",
+          "doi": "",
+          "url": "https://openalex.org/W3121423390",
+          "authors": [
+            "Roberto Medico"
+          ],
+          "platform_id": "https://openalex.org/W3121423390",
+          "arxiv": "",
+          "rank": 2,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Multi-Modal External Feature Fusion in Spatio-Temporal Graph Transformers for Anomalous Traffic Forecasting",
+          "doi": "",
+          "url": "https://openalex.org/W7247343025",
+          "authors": [
+            "Daniel Brooks",
+            "Qiang Liu",
+            "Somchai Wongchai"
+          ],
+          "platform_id": "https://openalex.org/W7247343025",
+          "arxiv": "",
+          "rank": 3,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Detecting the performance impact of upgrades in large operational networks",
+          "doi": "10.1145/1851182.1851219",
+          "url": "https://openalex.org/W2136457015",
+          "authors": [
+            "Ajay Anil Mahimkar",
+            "Han Hee Song",
+            "Zihui Ge",
+            "Aman Shaikh",
+            "Jia Wang",
+            "Jennifer M. Yates",
+            "Yin Zhang⋆",
+            "Joanne Emmons"
+          ],
+          "platform_id": "https://openalex.org/W2136457015",
+          "arxiv": "",
+          "rank": 4,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "A robust anomaly detector for imbalanced industrial internet of things data",
+          "doi": "10.1093/jcde/qwaf085",
+          "url": "https://openalex.org/W4413184267",
+          "authors": [
+            "Rubina Riaz",
+            "Guangjie Han",
+            "Kamran Shaukat",
+            "Naimat Ullah Khan",
+            "Hongbo Zhu"
+          ],
+          "platform_id": "https://openalex.org/W4413184267",
+          "arxiv": "",
+          "rank": 5,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "BiTAD: An Interpretable Temporal Anomaly Detector for 5G Networks with TwinLens Explainability",
+          "doi": "10.3390/fi17110482",
+          "url": "https://openalex.org/W4415457303",
+          "authors": [
+            "Jasmine H. Lau",
+            "Ying Han Pang",
+            "Charilaos C. Zarakovitis",
+            "Heng Siong Lim",
+            "Dionysis Skordoulis",
+            "Ooi Shih Yin",
+            "Kah‐Yoong Chan",
+            "Wai Leong Pang"
+          ],
+          "platform_id": "https://openalex.org/W4415457303",
+          "arxiv": "",
+          "rank": 6,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Generalized Video Anomaly Event Detection: Systematic Taxonomy and Comparison of Deep Models",
+          "doi": "10.1145/3645101",
+          "url": "https://openalex.org/W4391614403",
+          "authors": [
+            "Yang Liu",
+            "Dingkang Yang",
+            "Yan Wang",
+            "Jing Liu",
+            "Jun Liu",
+            "Azzedine Boukerche",
+            "Peng Sun",
+            "Liang Song"
+          ],
+          "platform_id": "https://openalex.org/W4391614403",
+          "arxiv": "2302.05087",
+          "rank": 7,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Performance diagnosis in large operational networks",
+          "doi": "",
+          "url": "https://openalex.org/W2114235930",
+          "authors": [
+            "Ajay Anil Mahimkar"
+          ],
+          "platform_id": "https://openalex.org/W2114235930",
+          "arxiv": "",
+          "rank": 8,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "Operationalizing AI Governance Through Integrated Security Operations, Risk Management, and Compliance Controls in Enterprise Environments",
+          "doi": "10.7753/ijcatr1502.1004",
+          "url": "https://openalex.org/W7128677521",
+          "authors": [
+            "Toluwalope Opalana"
+          ],
+          "platform_id": "https://openalex.org/W7128677521",
+          "arxiv": "",
+          "rank": 9,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        },
+        {
+          "title": "MalGen: Malware Generation with Specific Behaviors to Improve Machine Learning-based Detectors",
+          "doi": "10.2172/1893244",
+          "url": "https://openalex.org/W4310282575",
+          "authors": [
+            "Michael Smith",
+            "Armida J. Carbajal",
+            "Eva Domschot",
+            "Nicholas Johnson",
+            "Akul Goyal",
+            "Christopher C. Lamb",
+            "Joseph P. Lubars",
+            "W. Philip Kegelmeyer",
+            "Raga Krishnakumar",
+            "Sophie Quynn",
+            "Ramyaa Ramyaa",
+            "Stephen Joseph Verzi",
+            "Xin Zhou"
+          ],
+          "platform_id": "https://openalex.org/W4310282575",
+          "arxiv": "",
+          "rank": 10,
+          "portfolioOutputId": null,
+          "matchMethod": null
+        }
+      ],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H01-1",
+      "query": "How can a traffic classifier stay reliable when adversaries make small strategic changes to network inputs?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-1",
+      "platform": "Semantic Scholar",
+      "observedAt": "2026-12-26T15:39:33.655967+00:00",
+      "control": false,
+      "status": "access_limited",
+      "requestUrl": "https://api.semanticscholar.org/graph/v1/paper/search?query=How+can+a+traffic+classifier+stay+reliable+when+adversaries+make+small+strategic+changes+to+network+inputs%3F&limit=10&fields=paperId%2Ctitle%2Cauthors%2CexternalIds%2Curl",
+      "error": "HTTP 429",
+      "results": [],
+      "portfolioRanks": [],
+      "candidateRanks": []
+    },
+    {
+      "id": "RAICO-H02-1",
+      "query": "How can a factory security analyst trace the evidence behind a machine-generated cyber threat explanation?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-2",
+      "platform": "Semantic Scholar",
+      "observedAt": "2026-12-26T15:39:37.754582+00:00",
+      "control": false,
+      "status": "not_attempted_access_limit",
+      "results": []
+    },
+    {
+      "id": "RAICO-H03-1",
+      "query": "How can a security operations team assign decision authority between human analysts and AI assistants?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-3",
+      "platform": "Semantic Scholar",
+      "observedAt": "2026-12-26T15:39:37.754620+00:00",
+      "control": false,
+      "status": "not_attempted_access_limit",
+      "results": []
+    },
+    {
+      "id": "RAICO-H04-1",
+      "query": "How can organizations connect enterprise security intelligence with factory control-system vulnerabilities for risk assessment?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-4",
+      "platform": "Semantic Scholar",
+      "observedAt": "2026-12-26T15:39:37.754624+00:00",
+      "control": false,
+      "status": "not_attempted_access_limit",
+      "results": []
+    },
+    {
+      "id": "RAICO-H05-1",
+      "query": "How can detectors learn infrequent anomalous event classes when operational patterns evolve?",
+      "intent": "problem",
+      "specificity": "broader_problem",
+      "candidateOutputId": "mohsin-output-5",
+      "platform": "Semantic Scholar",
+      "observedAt": "2026-12-26T15:39:37.754627+00:00",
+      "control": false,
+      "status": "not_attempted_access_limit",
+      "results": []
+    }
+  ],
+  "note": "Candidate hits are provisional identity-based proxies, not independently judged scientific recall. Access failures excluded. No inference about AI citations or daily academic citations."
+}

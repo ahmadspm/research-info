@@ -7,9 +7,11 @@
   },
   "baseline": {
     "researchOutputs": 42,
-    "independentAIObservations": 0,
+    "independentAIObservations": 2,
     "dailyAcademicCitations": null,
-    "dailyAIRecommendations": null
+    "dailyAIRecommendations": null,
+    "independentAIOutputs": 1,
+    "observationSource": "data/raico-baseline-observations.json"
   },
   "queries": [
     {

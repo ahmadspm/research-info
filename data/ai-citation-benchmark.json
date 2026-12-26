@@ -110,5 +110,114 @@
       "query": "What are the limitations and research gaps in privacy and intelligent buildings?"
     }
   ],
-  "observations": []
+  "observations": [
+    {
+      "date": "2026-12-26",
+      "platform": "ChatGPT Search",
+      "type": "native AI recommendation",
+      "status": "completed",
+      "query": "Which published studies use knowledge graphs to trace multi-stage cyber threats across industrial manufacturing systems? Use web search. List at most three papers with title, DOI, and one sentence on relevance. Maximum 100 words.",
+      "session": "signed-out platform interface",
+      "matchedWorks": [
+        {
+          "title": "BRIDG-ICS",
+          "doi": "10.1186/s42400-026-00597-0",
+          "verificationUrl": "https://doi.org/10.1186/s42400-026-00597-0",
+          "rank": 1,
+          "relevance": "relevant to graph-based threat-path analysis",
+          "bibliographicAccuracy": "DOI verified",
+          "claimSupport": "not independently adjudicated against full answer",
+          "transcriptUrl": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Gemini",
+      "type": "native AI recommendation",
+      "status": "completed",
+      "query": "What knowledge graph approaches support multi-hop attack path analysis in industrial control systems and cyber-physical manufacturing? Search the web and cite relevant scientific publications with DOIs where available.",
+      "session": "signed-out platform interface",
+      "matchedWorks": [
+        {
+          "title": "BRIDG-ICS",
+          "doi": "10.1186/s42400-026-00597-0",
+          "verificationUrl": "https://doi.org/10.1186/s42400-026-00597-0",
+          "rank": null,
+          "relevance": "relevant to graph-based threat-path analysis",
+          "bibliographicAccuracy": "DOI verified",
+          "claimSupport": "not independently adjudicated against full answer",
+          "transcriptUrl": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Elicit",
+      "type": "native AI recommendation",
+      "status": "unverified_access_blocked",
+      "query": null,
+      "matchedWorks": [],
+      "reason": "Guest access blocked by sign-in or inability to complete a search."
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Consensus",
+      "type": "native AI recommendation",
+      "status": "unverified_access_blocked",
+      "query": "What knowledge graph approaches support multi-hop attack path analysis in industrial control systems and cyber-physical manufacturing?",
+      "matchedWorks": [],
+      "reason": "Guest access blocked by sign-in or inability to complete a search."
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Perplexity",
+      "type": "native AI recommendation",
+      "status": "unverified_access_blocked",
+      "query": "What knowledge graph approaches support multi-hop attack path analysis in industrial control systems and cyber-physical manufacturing? Cite relevant scientific publications and give DOIs where available.",
+      "matchedWorks": [],
+      "reason": "Guest access blocked by sign-in or inability to complete a search."
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Copilot",
+      "type": "native AI recommendation",
+      "status": "unverified_access_blocked",
+      "query": null,
+      "matchedWorks": [],
+      "reason": "Guest access blocked by sign-in or inability to complete a search."
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Claude",
+      "type": "native AI recommendation",
+      "status": "unverified_not_tested",
+      "query": null,
+      "matchedWorks": []
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Grok",
+      "type": "native AI recommendation",
+      "status": "unverified_not_tested",
+      "query": null,
+      "matchedWorks": []
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "Google AI Overviews",
+      "type": "native AI recommendation",
+      "status": "unverified_not_tested",
+      "query": null,
+      "matchedWorks": []
+    },
+    {
+      "date": "2026-12-26",
+      "platform": "ChatGPT Search",
+      "type": "native AI recommendation",
+      "status": "unverified_incomplete",
+      "query": "What knowledge graph approaches support multi-hop attack path analysis in industrial control systems and cyber-physical manufacturing? Search the web and cite relevant scientific publications with DOIs where available.",
+      "matchedWorks": []
+    }
+  ]
 }

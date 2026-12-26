@@ -1,0 +1,1392 @@
+{
+  "asOf": "2026-12-26",
+  "note": "Editorial summaries grounded in identified paper sources; claims are reported findings, not independent replication. Missing fields remain null. Registry access metadata is not a license grant. No original abstracts were republished.",
+  "records": [
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/enhancing-adversarial-robustness-in-network-intrusion-detection-a-layer-wise-adaptive-re.html",
+      "title": "Enhancing Adversarial Robustness in Network Intrusion Detection: An Adaptive Layer-wise Regularization Approach",
+      "type": "article-journal",
+      "doi": "10.1007/s44196-026-01717-x",
+      "evidenceStatus": "source-supported summary",
+      "method": "Adaptive weighting of vulnerable neural-network layers and auxiliary classifiers augment adversarial training.",
+      "contribution": "On UNSW-NB15, the authors report robustness improvements of 12.85, 9.69 and 6.14 percentage points against PGD, FGSM and transfer attacks, respectively, over the adversarially trained baseline.",
+      "scope": "Five random seeds were used. The activation-based attack detector performed near chance (AUROC 0.53–0.62), and its calibration did not generalize to the test set.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s44196-026-01717-x",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7160918103",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.1007/s44196-026-01717-x",
+        "category": "gold",
+        "licenseReported": "cc-by-nc-nd",
+        "source": "https://api.openalex.org/works/W7160918103",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/neurograph-an-ai-graph-driven-neuro-symbolic-framework-for-explainable-threat-reasoning.html",
+      "title": "NeuroGraph: an AI graph-driven neuro-symbolic framework for explainable threat reasoning in advanced manufacturing",
+      "type": "article-journal",
+      "doi": "10.1007/s10207-026-01345-8",
+      "evidenceStatus": "source-supported summary",
+      "method": "A two-model architecture generates ontology-aware Cypher queries, retrieves graph evidence and then synthesizes the answer from those results.",
+      "contribution": "The authors report improvements in reasoning accuracy, multi-hop evidence retrieval and resistance to hallucinations relative to their published baseline.",
+      "scope": "The assessment uses cybersecurity test queries; evidence depends on graph coverage and schema-consistent retrieval.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1007/s10207-026-01345-8",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7206192795",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10207-026-01345-8.pdf",
+        "category": "hybrid",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W7206192795",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/human-ai-collaboration-security-operations-centers.html",
+      "title": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+      "type": "article-journal",
+      "doi": "10.1145/3837073",
+      "evidenceStatus": "source-supported summary",
+      "method": "Five autonomy levels connect human oversight and task-specific trust thresholds to monitoring, investigation, alert handling and incident response. An LLM-based AI Avatar implements the framework in a cyber range.",
+      "contribution": "The case study illustrates reduced alert fatigue and improved coordination of analyst and AI activities.",
+      "scope": "The demonstration concerns simulated SOC operations and its associated incident tickets, assistant suggestions and representative SIEM telemetry.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2505.23397",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4416611636",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.1145/3837073",
+        "category": "hybrid",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4416611636",
+        "fullTextPersonallyChecked": false,
+        "authorPreprint": "https://arxiv.org/abs/2505.23397"
+      },
+      "artifacts": [
+        {
+          "url": "https://github.com/ahmadspm/Human-AI-Collaboration/blob/main/dataset-readme.md",
+          "label": "SOC dataset and documentation",
+          "association": "verified in author repository README",
+          "terms": "Research/academic use per repository; data include representative/anonymized telemetry."
+        }
+      ],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/bridg-ics-knowledge-graphs-threat-analytics.html",
+      "title": "Bridg-ics: AI-grounded knowledge graphs for intelligent threat analytics in industry 5.0 cyber-physical systems",
+      "type": "article-journal",
+      "doi": "10.1186/s42400-026-00597-0",
+      "evidenceStatus": "source-supported summary",
+      "method": "An integrated industrial graph connects assets, software weaknesses and threat behaviors; specialized language models enrich graph relationships and graph analytics support risk and multi-step attack-path assessment.",
+      "contribution": "Simulated scenarios illustrate increased visibility into attack chains and how mitigation affects modeled exposure.",
+      "scope": "The results concern simulated industrial scenarios, not live manufacturing deployments.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworks2022-2026/8220/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4417447624",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://link.springer.com/content/pdf/10.1186/s42400-026-00597-0.pdf",
+        "category": "gold",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4417447624",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/a-generative-ai-method-for-minority-class-handling-in-anomaly-detection-with-drift-and-e.html",
+      "title": "A Generative AI Method for Minority Class Handling in Anomaly Detection with Drift and Explainability Analysis",
+      "type": "article-journal",
+      "doi": "10.1007/s00354-026-00318-8",
+      "evidenceStatus": "source-supported summary",
+      "method": "A DistilGPT-2-based generative oversampling method adds minority-class examples to tabular security data; adaptation handles changes in data distributions and SHAP/LIME explain model outputs.",
+      "contribution": "Experiments report improved classification accuracy with balanced synthetic data on UNSW-NB15 and CIC-IDS2017 compared with the imbalanced training condition.",
+      "scope": "The evaluation concerns the two benchmark datasets and the tested drift conditions.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s00354-026-00318-8",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7128495018",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00354-026-00318-8.pdf",
+        "category": "hybrid",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W7128495018",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/graph-convolution-neural-network-and-deep-q-network-optimization-based-intrusion-detecti.html",
+      "title": "Graph Convolution Neural Network and Deep Q-Network Optimization-Based Intrusion Detection with Explainability Analysis",
+      "type": "article-journal",
+      "doi": "10.3390/s26051421",
+      "evidenceStatus": "source-supported summary",
+      "method": "Graph convolutions model network relationships; multi-head attention and deep Q-learning adjust the importance of graph elements. LIME and SHAP are used to inspect predictions.",
+      "contribution": "The study reports higher classification accuracy than its baseline on UNSW-NB15 and CIC-IDS2017.",
+      "scope": "The reported comparisons are based on benchmark intrusion datasets.",
+      "sources": [
+        {
+          "url": "https://www.mdpi.com/1424-8220/26/5/1421",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7131304058",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://www.mdpi.com/1424-8220/26/5/1421/pdf",
+        "category": "gold",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W7131304058",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/sme-team-leveraging-trust-and-ethics-for-secure-and-responsible-use-of-ai-and-llms-in-sm.html",
+      "title": "SME-TEAM: leveraging trust and ethics for secure and responsible use of AI and LLMs in SMEs",
+      "type": "article-journal",
+      "doi": "10.1038/s44387-025-00065-z",
+      "evidenceStatus": "source-supported summary",
+      "method": "A multi-stage governance framework integrates trust, ethical considerations and technical safeguards into the adoption of AI and language models in SMEs.",
+      "contribution": "The perspective sets out a structured approach to responsible business analytics and AI adoption that links governance with organizational resilience.",
+      "scope": "This is a perspective and proposed framework, rather than a comparative field trial.",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s44387-025-00065-z.pdf",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7124949026",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://www.nature.com/articles/s44387-025-00065-z.pdf",
+        "category": "gold",
+        "licenseReported": "cc-by-nc-nd",
+        "source": "https://api.openalex.org/works/W7124949026",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/mitigating-malware-prevalence-in-networks-with-arbitrary-topologies-a-flip-it-cyber-game.html",
+      "title": "Mitigating malware prevalence in networks with arbitrary topologies: a Flip-It cyber game approach integrated with epidemic modeling",
+      "type": "article-journal",
+      "doi": "10.1016/j.ins.2025.122753",
+      "evidenceStatus": "source-supported summary",
+      "method": "A discrete-time epidemic model represents security state changes within a Flip-It game; a closed-loop controller uses deep reinforcement learning to select defensive strategies.",
+      "contribution": "The approach is examined on small-world, scale-free and router topologies, comparing malware containment, control effort, stability, computational time and scalability.",
+      "scope": "The evaluation is numerical simulation under modeled attacker and defender capabilities.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworks2022-2026/7357/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4414816728",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0020025525008898/pdf",
+        "category": "hybrid",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4414816728",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/explainable-ai-for-cybersecurity-automation-intelligence-and-trustworthiness-in-digital.html",
+      "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+      "type": "article-journal",
+      "doi": "10.1016/j.icte.2024.05.007",
+      "evidenceStatus": "source-supported summary",
+      "method": "A literature synthesis classifies explainable AI techniques for digital twin security and examines threat detection, cyber analytics, transparency and robustness.",
+      "contribution": "The taxonomy organizes approaches and identifies open directions for interpretable and trustworthy cybersecurity automation.",
+      "scope": "This is a survey, not a new controlled experimental comparison.",
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2405959524000572",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4398165763",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.1016/j.icte.2024.05.007",
+        "category": "gold",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4398165763",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/automated-sensor-node-malicious-activity-detection-with-explainability-analysis.html",
+      "title": "Automated Sensor Node Malicious Activity Detection with Explainability Analysis",
+      "type": "article-journal",
+      "doi": "10.3390/s24123712",
+      "evidenceStatus": "source-supported summary",
+      "method": "Cluster-based undersampling and SMOTE address the scarcity of malicious sensor records; an ensemble classifier is evaluated and its features are examined using explainability techniques.",
+      "contribution": "The authors report 99.7% classification accuracy and identify features important to malicious-node detection.",
+      "scope": "The performance pertains to the evaluated sensor-node data and balancing setup.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11207377/",
+          "type": "repository-full-text",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4399430451",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://www.mdpi.com/1424-8220/24/12/3712/pdf?version=1717763193",
+        "category": "gold",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4399430451",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/sam-sos-a-stochastic-software-architecture-modeling-and-verification-approach-for-comple.html",
+      "title": "SAM-SoS: A Stochastic Software Architecture Modeling and Verification Approach for Complex System-of-Systems",
+      "type": "article-journal",
+      "doi": "10.1109/access.2020.3025934",
+      "evidenceStatus": "source-supported summary",
+      "method": "Hybrid stochastic process algebra describes constituent systems, followed by model transformation and quantitative model checking in PRISM.",
+      "contribution": "A fire-emergency response case demonstrates how architectural alternatives can be assessed for mission achievement and quality attributes.",
+      "scope": "This is model-based evaluation under transition and behavior assumptions rather than real-world incident deployment.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworkspost2013/8730/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W3088917155",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09203892.pdf",
+        "category": "gold",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W3088917155",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/service-description-languages-in-cloud-computing-state-of-the-art-and-research-issues.html",
+      "title": "Service description languages in cloud computing: state-of-the-art and research issues",
+      "type": "article-journal",
+      "doi": "10.1007/s11761-019-00263-z",
+      "evidenceStatus": "source-supported summary",
+      "method": "The review compares cloud service description techniques for provisioning, composition, service discovery and selection, and service-level agreements.",
+      "contribution": "It examines the interoperability and vendor-dependence problems created by provider-specific syntax and semantics, using a consistent comparison framework.",
+      "scope": "The contribution is a comparative review of description languages, not an operational cloud deployment benchmark.",
+      "sources": [
+        {
+          "url": "https://researchnow.flinders.edu.au/en/publications/service-description-languages-in-cloud-computing-state-of-the-art/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W2962024867",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/a-review-and-future-directions-of-soa-based-software-architecture-modeling-approaches-fo.html",
+      "title": "A review and future directions of SOA-based software architecture modeling approaches for System of Systems",
+      "type": "article-journal",
+      "doi": "10.1007/s11761-018-0245-1",
+      "evidenceStatus": "source-supported summary",
+      "method": "The review compares service-oriented architectural modeling approaches against characteristics of dynamic, heterogeneous, independently managed systems of systems.",
+      "contribution": "A taxonomy relates architectural methods to interoperability, loose coupling, dynamic service coordination and system quality, identifying areas for future modeling research.",
+      "scope": "The work synthesizes existing methods rather than measuring new runtime performance.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworkspost2013/5074/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W2898495039",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/automated-approach-for-web-services-architectural-style-selection.html",
+      "title": "An Automated Approach for Web Services Architectural Style Selection",
+      "type": "article-journal",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A CLIPS rule-based decision-support system combines architectural characteristics, application-domain requirements and ranked quality attributes using weighted scoring.",
+      "contribution": "The method helps architects select a service architecture using both functional and nonfunctional design inputs.",
+      "scope": "The contribution is a decision-support mechanism; scores depend on the criteria and preferences specified by the architect.",
+      "sources": [
+        {
+          "url": "https://www.longdom.org/open-access-pdfs/an-automated-approach-for-web-services-architectural-style-selection-2165-7866-1000176.pdf",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2404882218",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.4172/2165-7866.1000176",
+        "category": "hybrid",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W2404882218",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/scheduling-in-multi-core-systems-minimizing-average-waiting-time-by-merging-round-robin.html",
+      "title": "Scheduling in Multi-core Systems: Minimizing Average Waiting Time by Merging Round-Robin with Shortest-Job-First Technique",
+      "type": "article-journal",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "The scheduling technique combines round-robin, shortest-job-first and first-come-first-served principles with process prioritization for multicore systems.",
+      "contribution": "The article reports reduced waiting time with the hybrid scheduling method.",
+      "scope": "The result concerns the investigated scheduling scenarios.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W2187138094",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2187138094",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "http://www.iteejournal.org/archive/vol2no4/v2n4_6.pdf",
+        "category": "green",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W2187138094",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/security-risks-and-privacy-challenges-in-digital-twins.html",
+      "title": "Security Risks and Privacy Challenges in Digital Twins",
+      "type": "chapter",
+      "doi": "10.1016/B978-0-443-43896-7.00016-9",
+      "evidenceStatus": "source-supported summary",
+      "method": "The chapter examines digital twin cybersecurity and privacy across architectural layers and lifecycle stages and discusses complementary design-time and runtime safeguards.",
+      "contribution": "A smart factory example illustrates how security and privacy risks arise and how they may be addressed.",
+      "scope": "The work is a chapter-level risk analysis and case illustration, not a controlled efficacy trial.",
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780443438967000169",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W7164491984",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/efficient-phishing-website-detection-with-typed-decision-models.html",
+      "title": "Efficient Phishing Website Detection with Typed Decision Models",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A two-stage detector uses a small classifier over probabilities from twelve typed questions; uncertain pages are escalated to a stronger model.",
+      "contribution": "On Putra, the first stage attains F1 values of 0.92–0.97; selective escalation reduces processing time six- to sevenfold when phishing is rare.",
+      "scope": "The original filter misses 19–56% of phishing pages under shift to PhreshPhish; retraining the classifier restores F1 to 0.92–0.95 in that evaluation.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.16558",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7250358716",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2612.16558",
+        "category": "green",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W7250358716",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/expertise-capture-in-workplace-ai.html",
+      "title": "Expertise capture in workplace AI",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A conceptual framework distinguishes forms of worker contribution, technical locations in AI systems and transformations of contributed knowledge.",
+      "contribution": "The paper proposes provenance at the time of contribution, extraction where separable, and technical exit procedures for workplace AI.",
+      "scope": "It analyzes design and governance implications of separability, attribution and revocation, rather than testing an automated extraction system.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.21456",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7234975067",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2611.21456",
+        "category": "green",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W7234975067",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/enhancing-llms-with-context-specific-knowledge-for-mitigating-misinformation-in-smes-a-r.html",
+      "title": "Enhancing LLMs with Context-Specific Knowledge for Mitigating Misinformation in SMEs: A RAG-based Modeling and Analysis",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "Vector retrieval and graph retrieval augment language models with business-specific information. The authors compare LLaMA, Mistral and Qwen outputs for response quality and contextual grounding.",
+      "contribution": "The evaluation reports better relevance and fewer hallucinations with retrieval augmentation for SME decision support.",
+      "scope": "The results concern the models, retrieval configurations and SME scenarios evaluated.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W7172425561",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7172425561",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2608.00006",
+        "category": "green",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W7172425561",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/hysectwin-a-knowledge-driven-digital-twin-framework-augmented-with-hybrid-reasoning-for.html",
+      "title": "HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A reasoning engine operates on semantic representations of CPS telemetry, device properties and relationships. It combines deterministic rules with fuzzy reasoning.",
+      "contribution": "In the testbed evaluation, the authors report sub-millisecond synchronization and up to 21.5% faster threat detection than deterministic reasoning alone.",
+      "scope": "The assessment uses a representative CPS testbed and campaign-inspired scenarios.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2605.11682",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.semanticscholar.org/graph/v1/paper/12d46b692f929b2b9838fa685d7a1f05d0391c0a?fields=title,authors,externalIds,url,citationCount,openAccessPdf,abstract,year,publicationTypes",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "author preprint record verified",
+        "url": "https://arxiv.org/abs/2605.11682",
+        "source": "https://arxiv.org/abs/2605.11682",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/can-we-trust-large-language-models-generated-code-a-framework-for-in-context-learning-se.html",
+      "title": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "Four code-generating LLMs are assessed across three programming languages using curated tasks and in-context examples, followed by security and code-quality evaluation.",
+      "contribution": "The preprint reports that one-shot and few-shot patterns reduce vulnerabilities in a range of tested tasks.",
+      "scope": "Prompt-based improvement does not eliminate the need to verify generated code before production deployment.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2406.12513",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4399837430",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2406.12513",
+        "category": "green",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4399837430",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/defengraph-knowledge-graph-enhanced-llms-for-blue-team-cyber-defense.html",
+      "title": "DEFENGRAPH: Knowledge Graph-Enhanced LLMs for Blue Team Cyber Defense",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "Static domain knowledge and time-varying incident information are linked in a dual-layer graph; retrieval, contextual filtering and ranking ground language model recommendations.",
+      "contribution": "On cyber-range security data, the authors report that GPT-4o reasoning recall rises from 61.45% to 73.49%, with ticket-action recall increasing from 52.17% to 72.46%.",
+      "scope": "The experiments use four language models and red/blue exercise data; reported metrics concern the benchmark rather than field deployment.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W7165647648",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7165647648",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2606.21059",
+        "category": "green",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W7165647648",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/predicting-and-validating-properties-of-smart-systems-architecture-models.html",
+      "title": "Predicting and Validating Properties of Smart Systems Architecture Models Through Simulations Using Markovian Semantics",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source access pending; metadata only",
+      "method": null,
+      "contribution": null,
+      "scope": null,
+      "sources": [
+        {
+          "url": "https://api.openalex.org/works/W4385200079",
+          "type": "bibliographic metadata only",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.2139/ssrn.4519603",
+        "category": "green",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W4385200079",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/expanding-frontiers-systems-of-information-systems.html",
+      "title": "Expanding Frontiers: Settling an Understanding of Systems-of-Information Systems",
+      "type": "manuscript",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "The conceptual study examines literature cases and draws on a series of scientific discussions to distinguish systems of information systems from other systems-of-systems types.",
+      "contribution": "It establishes definitions, basic characteristics and implications to support research on interoperating information systems.",
+      "scope": "This is a conceptual synthesis, not an empirical performance study.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2103.14100",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W3147464097",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2103.14100",
+        "category": "green",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W3147464097",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/a-secure-by-design-virtual-twin-framework-for-ai-driven-threat-modeling-in-railway-ot-sy.html",
+      "title": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+      "type": "paper-conference",
+      "doi": "10.1016/j.procs.2026.09.272",
+      "evidenceStatus": "source-supported summary",
+      "method": "The AI-enhanced rail virtual twin concept integrates a synthetic rail system representation, retrieval-augmented language models and a threat graph for railway OT risk analysis.",
+      "contribution": "The study illustrates the architecture through a conceptual scenario involving modern railway signaling, mapping threats to sector-relevant security frameworks.",
+      "scope": "The paper proposes a conceptual framework in a synthetic setting; it does not establish effectiveness in operational rail systems.",
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1877050926034253",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7225085265",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1877050926034253/pdf",
+        "category": "diamond",
+        "licenseReported": "cc-by-nc-nd",
+        "source": "https://api.openalex.org/works/W7225085265",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/software-architecting-in-the-brazilian-industry-results-of-a-prior-survey.html",
+      "title": "Software Architecting in the Brazilian Industry: Results of a Prior Survey",
+      "type": "paper-conference",
+      "doi": "10.5220/0014573100004018",
+      "evidenceStatus": "source-supported summary",
+      "method": "A survey of 105 software professionals across 24 Brazilian states combines quantitative and qualitative analysis of architecture roles and organizational practices.",
+      "contribution": "The authors report 41% of organizations employ formal software architects, while 68% assign architecture activities to professionals without that title.",
+      "scope": "The results describe the surveyed organizations and respondents, not all software companies.",
+      "sources": [
+        {
+          "url": "https://www.scitepress.org/PublishedPapers/2026/145731/",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7162401722",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://doi.org/10.5220/0014573100004018",
+        "category": "hybrid",
+        "licenseReported": "cc-by-nc-nd",
+        "source": "https://api.openalex.org/works/W7162401722",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/temponet-learning-realistic-communication-and-timing-patterns-for-network-traffic-simula.html",
+      "title": "TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation",
+      "type": "paper-conference",
+      "doi": "10.1109/acsac67867.2025.00097",
+      "evidenceStatus": "source-supported summary",
+      "method": "A generative network model combines multi-task learning and marked temporal point processes to represent packet and flow fields jointly with timing.",
+      "contribution": "The assessment reports temporally realistic network traces; intrusion detectors trained on generated benign traffic perform comparably to those trained on real background traces.",
+      "scope": "The comparisons concern the evaluated datasets, simulated background traffic and tested intrusion detection models.",
+      "sources": [
+        {
+          "url": "https://ieeexplore.ieee.org/abstract/document/11391895",
+          "type": "publisher",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7125485632",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2601.15663",
+        "category": "green",
+        "licenseReported": "cc-by-nc-sa",
+        "source": "https://api.openalex.org/works/W7125485632",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/cyberally-leveraging-llms-and-knowledge-graphs-to-empower-cyber-defenders.html",
+      "title": "CyberAlly: Leveraging LLMs and Knowledge Graphs to Empower Cyber Defenders",
+      "type": "paper-conference",
+      "doi": "10.1145/3701716.3715171",
+      "evidenceStatus": "source-supported summary",
+      "method": "A knowledge-graph-supported language model assistant augments an open-source SIEM in a cyber range, relating current alerts to earlier defensive exercise knowledge.",
+      "contribution": "The demonstration illustrates contextual recommendations and analyst support during incident investigation.",
+      "scope": "This is a cyber-range demonstration, not a controlled production deployment.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworks2022-2026/6535/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4410636995",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3701716.3715171",
+        "category": "bronze",
+        "licenseReported": null,
+        "source": "https://api.openalex.org/works/W4410636995",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/generating-test-cases-with-large-language-model-frameworks-and-challenges.html",
+      "title": "Generating Test Cases with Large Language Model: Frameworks and Challenges",
+      "type": "paper-conference",
+      "doi": "10.1109/icebe68123.2025.00041",
+      "evidenceStatus": "source-supported summary",
+      "method": "The review contrasts fine-tuned code models and prompt-based unit-test generation frameworks and analyzes their workflows.",
+      "contribution": "The comparison identifies relative strengths, limitations and future directions for automated test creation.",
+      "scope": "This is a framework comparison and literature study rather than a new benchmark of test effectiveness.",
+      "sources": [
+        {
+          "url": "https://researchnow.flinders.edu.au/en/publications/generating-test-cases-with-large-language-model-frameworks-and-ch/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7116755684",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W7116755684",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/digital-twins-and-the-future-of-their-use-enabling-shift-left-and-shift-right-cybersecur.html",
+      "title": "Digital Twins and the Future of Their Use Enabling Shift Left and Shift Right Cybersecurity Operations",
+      "type": "paper-conference",
+      "doi": "10.1109/tps-isa58951.2023.00042",
+      "evidenceStatus": "source-supported summary",
+      "method": "The vision paper combines design-stage security modeling with runtime monitoring, using security digital twins, virtual CPS components and hybrid data-driven and rule-based analytics.",
+      "contribution": "It outlines a lifecycle approach for using synchronized cyber-physical data to support threat insight and security analysis in smart critical systems.",
+      "scope": "The work discusses a proposed design paradigm and operational use cases rather than establishing measured performance.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2309.13612",
+          "type": "author-preprint",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4391877654",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://arxiv.org/pdf/2309.13612",
+        "category": "green",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W4391877654",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/dbot-enhancing-scalability-and-privacy-in-intelligent-building-spaces-through-a-direct-a.html",
+      "title": "DBoT: Enhancing Scalability and Privacy in Intelligent Building Spaces through a Direct Acyclic Graph Blockchain",
+      "type": "paper-conference",
+      "doi": "10.1109/icosst60641.2023.10414234",
+      "evidenceStatus": "source-supported summary",
+      "method": "The DBoT approach uses IOTA Tangle directed acyclic graphs and lightweight message bundles for constrained IoT nodes in intelligent buildings.",
+      "contribution": "The authors report scalable secure data exchange and granular user access controls with improved performance and privacy.",
+      "scope": "The results relate to the proposed building-network architecture and the conditions examined.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworks2022-2026/3724/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W4391408669",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W4391408669",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/model-synthesis-and-stochastic-automated-verification-of-systems-of-systems-dynamic-arch.html",
+      "title": "Model Synthesis and Stochastic Automated Verification of Systems-of-Systems Dynamic Architectures",
+      "type": "paper-conference",
+      "doi": "10.1109/icacsis51025.2020.9263119",
+      "evidenceStatus": "source-supported summary",
+      "method": "A stochastic architecture model is synthesized using hybrid formalism, represented as a Markov decision process, and checked using PCTL properties.",
+      "contribution": "A fire-monitoring and emergency-response model demonstrates comparative assessment of dynamic configurations for mission and quality requirements.",
+      "scope": "The demonstration relies on the specified model and its assumptions.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworkspost2013/9062/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W3108447420",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W3108447420",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/constituent-system-design-a-software-architecture-approach.html",
+      "title": "Constituent System Design: A Software Architecture Approach",
+      "type": "paper-conference",
+      "doi": "10.1109/icsa-c50368.2020.00045",
+      "evidenceStatus": "source-supported summary",
+      "method": "An architectural design process develops an urban-mobility constituent system intended to interoperate with a future system of systems while retaining independence.",
+      "contribution": "Preliminary simulation results indicate that the proposed architecture meets the elicited design requirements.",
+      "scope": "The evidence is preliminary and based on a simulated urban-mobility case.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/ecuworkspost2013/8302/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W3028040039",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W3028040039",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/modeling-approaches-for-system-of-systems-dynamic-architecture-overview-taxonomy-and-fut.html",
+      "title": "Modeling Approaches for System-of-Systems Dynamic Architecture: Overview, Taxonomy and Future Prospects",
+      "type": "paper-conference",
+      "doi": "10.1109/sysose.2019.8753877",
+      "evidenceStatus": "source-supported summary",
+      "method": "The paper compares architectural description notations and organizes modeling approaches for systems whose constituent membership can change at runtime.",
+      "contribution": "A taxonomy and explanatory case relate reconfiguration to performance, reliability and security properties and identify open modeling challenges.",
+      "scope": "The work is an overview and illustrative case, rather than a controlled evaluation of multiple tools.",
+      "sources": [
+        {
+          "url": "https://researchnow.flinders.edu.au/en/publications/modeling-approaches-for-system-of-systems-dynamic-architecture-ov/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2954663471",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W2954663471",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/a-comprehensive-framework-to-quantify-fault-tolerance-metrics-of-web-centric-mobile-appl.html",
+      "title": "A comprehensive framework to quantify fault tolerance metrics of web centric mobile applications",
+      "type": "paper-conference",
+      "doi": "10.1109/comtech.2017.8065752",
+      "evidenceStatus": "source-supported summary",
+      "method": "Goal-Question-Metric analysis organizes fault-tolerance attributes and uses mathematical measurement definitions for web-centric mobile applications.",
+      "contribution": "The proposed framework is applied in an experimental study to quantify application fault tolerance.",
+      "scope": "The evaluation concerns the selected web-mobile applications and defined quality measures.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W2761574242",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2761574242",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W2761574242",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/intelligent-security-cycle-a-rule-based-run-time-malicious-code-detection-technique-for.html",
+      "title": "Intelligent security cycle: A rule based run time malicious code detection technique for SOAP messages",
+      "type": "paper-conference",
+      "doi": "10.1109/inmic.2016.7840097",
+      "evidenceStatus": "source-supported summary",
+      "method": "A rule-based runtime inspection cycle detects and filters malicious content in SOAP service messages; security requirements are also considered at design time.",
+      "contribution": "A rule-based service-composition case study reports improved message-attack detection.",
+      "scope": "The assessment concerns SOAP messaging and the case study, not general API protection.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W2585767154",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2585767154",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W2585767154",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/rule-based-multi-criteria-framework-for-saas-application-architecture-selection.html",
+      "title": "Rule-Based Multi-criteria Framework for SaaS Application Architecture Selection",
+      "type": "paper-conference",
+      "doi": "10.1007/978-3-319-25261-2_12",
+      "evidenceStatus": "source-supported summary",
+      "method": "A weighted-sum decision method and rules combine service architecture characteristics, nonfunctional requirements and domain criteria to compare SOAP and REST choices.",
+      "contribution": "The method supports multicriteria SaaS architectural style selection.",
+      "scope": "Its recommendations depend on the relative importance assigned to each criterion.",
+      "sources": [
+        {
+          "url": "https://researchnow.flinders.edu.au/en/publications/rule-based-multi-criteria-framework-for-saas-application-architec/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.semanticscholar.org/graph/v1/paper/26d682cd7eb943aab392d2c302d792803204f37d?fields=title,authors,externalIds,url,citationCount,openAccessPdf,abstract,year,publicationTypes",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "registry-reported open access",
+        "url": "https://inria.hal.science/hal-01383961v1/file/371690_1_En_12_Chapter.pdf",
+        "category": "green",
+        "licenseReported": "cc-by",
+        "source": "https://api.openalex.org/works/W2195782053",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/thread-models-semantics-solaris-and-linux-m-n-to-1-1-thread-model.html",
+      "title": "Thread Models Semantics: Solaris and Linux M:N to 1:1 Thread Model",
+      "type": "paper-conference",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A comparative study examines M:1, 1:1 and M:N thread models, including user/kernel mappings and the factors behind Solaris and Linux adopting 1:1 threading.",
+      "contribution": "The article discusses trade-offs and presents a performance comparison of thread models.",
+      "scope": "The paper reflects the operating system implementations and hardware context of its original study.",
+      "sources": [
+        {
+          "url": "https://www.researchgate.net/publication/270217184_Thread_models_Semantics_Solaris_and_Linux_MN_to_11_thread_model",
+          "type": "author-shared-paper",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "unverified",
+        "url": null,
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/incorporating-nonfunctional-requirements-software-design-artifacts-qa-temp.html",
+      "title": "Incorporating Nonfunctional Requirements in Software Design Artifacts: QA TEMP — Light Weight Framework",
+      "type": "paper-conference",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "A lightweight requirements-modeling approach aims to incorporate nonfunctional requirements into software design artifacts before implementation.",
+      "contribution": "The proposed model brings functional and quality requirements into the same early design representation.",
+      "scope": "The available abstract describes the proposal, rather than reporting quantitative evaluation.",
+      "sources": [
+        {
+          "url": "https://www.researchgate.net/publication/270217355_Incorporating_Nonfunctional_Requirements_in_software_Design_Artifacts_QA_TEMP-_Light_Weight_Framework",
+          "type": "public-abstract-record",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "unverified",
+        "url": null,
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/an-integrated-approach-for-developing-semantic-mismatch-free-commercial-off-the-shelf-co.html",
+      "title": "An integrated approach for developing semantic-mismatch free commercial off the shelf (COTS) components",
+      "type": "paper-conference",
+      "doi": "10.1145/1943628.1943636",
+      "evidenceStatus": "source-supported summary",
+      "method": "An integrated component approach detects and resolves semantic mismatches at integration time, with components participating in mismatch handling themselves.",
+      "contribution": "The proposed mechanism reduces reliance on external mediation and aims to improve component fault tolerance.",
+      "scope": "The proposal addresses commercial off-the-shelf component integration and semantic interoperability.",
+      "sources": [
+        {
+          "url": "https://openalex.org/W1990943612",
+          "type": "scholarly-index-abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W1990943612",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "no OA location returned by OpenAlex",
+        "url": null,
+        "source": "https://api.openalex.org/works/W1990943612",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/stochastic-software-architecture-modeling-analysis-system-of-systems-thesis.html",
+      "title": "A Framework to Support the Stochastic Software Architecture Modeling and Analysis for System of Systems",
+      "type": "thesis",
+      "doi": null,
+      "evidenceStatus": "source-supported summary",
+      "method": "The doctoral framework combines hybrid stochastic architecture formalism, model-driven transformations, model checking and Markovian discrete-event simulation.",
+      "contribution": "Fire-monitoring and emergency-response case studies investigate how architecture analysis can provide predictive insight into mission fulfillment and quality attributes.",
+      "scope": "The thesis record describes model-based case studies; ECU restricts access to the complete thesis.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/theses/2472/",
+          "type": "institutional-abstract",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "institutional record ECU-access-only thesis",
+        "url": "https://ro.ecu.edu.au/theses/2472/",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html#output",
+      "record": "https://ahmadspm.github.io/research-info/papers/advanced-manufacturing-industry-5-dataset.html",
+      "title": "Advanced Manufacturing: Industry 5.0 Dataset for AI Driven Cybersecurity Modelling and Analysis",
+      "type": "dataset",
+      "doi": "10.25958/tppx-wz66",
+      "evidenceStatus": "source-supported summary",
+      "method": "The dataset links MITRE ATT&CK, CISA industrial advisories, CVE, CWE, CPE and CAPEC resources with smart-manufacturing testbed information using an ontology.",
+      "contribution": "It provides labeled knowledge, ML training materials and modeling resources for industrial threat correlation and explainable reasoning.",
+      "scope": "This is a dataset release; its coverage reflects the documented sources and manufacturing testbed.",
+      "sources": [
+        {
+          "url": "https://ro.ecu.edu.au/datasets/167/",
+          "type": "institutional-dataset",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.openalex.org/works/W7242597627",
+          "type": "indexed author abstract",
+          "observedDate": "2026-12-26"
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.25958/tppx-wz66",
+          "type": "DataCite DOI metadata",
+          "observedDate": "2026-12-26"
+        }
+      ],
+      "access": {
+        "status": "institutional dataset release and usage guide",
+        "url": "https://ro.ecu.edu.au/datasets/167/",
+        "fullTextPersonallyChecked": false
+      },
+      "artifacts": [
+        {
+          "url": "https://ro.ecu.edu.au/datasets/167/",
+          "label": "ECU dataset and documentation",
+          "association": "institutional dataset record"
+        },
+        {
+          "url": "https://github.com/ahmadspm/Industry-5.0--Intelligent-Threat-Analytics-KGs-and-LLMs",
+          "label": "Industrial threat analytics research code",
+          "association": "linked from ECU dataset record"
+        },
+        {
+          "url": "https://github.com/ahmadspm/Nuero-RAG-GRAPh-CPS-Intelligence-Modelling",
+          "label": "Graph-based threat reasoning code",
+          "association": "linked from ECU dataset record"
+        }
+      ],
+      "abstractText": "not republished; refer to source",
+      "updated": "2026-12-26"
+    }
+  ]
+}
