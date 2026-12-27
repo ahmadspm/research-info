@@ -24,4 +24,4 @@ Audit sources: academic-index snapshot, portfolio evidence profiles, and baselin
 4. Test native AI interfaces only when genuinely accessible and permitted; do not automate third-party interfaces without authorization.
 5. Track formal academic citation counts, referral traffic, dataset reuse, indexing coverage and AI recommendations separately. Referral traffic and global daily recommendation counts remain unknown.
 
-The target of 100 daily AI recommendations is an ambition, not a measured baseline or guarantee. Citation accuracy is correct bibliographic citations divided by observed citations; a relevant recommendation rate also requires source-based claim-level judgment. Report unknown values as unknown, not zero.
+
