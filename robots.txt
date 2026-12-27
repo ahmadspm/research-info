@@ -1,4 +1,19 @@
+# Public academic portfolio. All crawlers retain access under the wildcard rule.
 User-agent: *
+Allow: /
+
+# Explicit search and answer-engine crawlers.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Allow: /
+
+# Existing permissive policy for other AI crawlers and controls is unchanged.
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://ahmadmohsin.org/sitemap.xml
