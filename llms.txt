@@ -1,6 +1,6 @@
 # Dr Ahmad Mohsin — academic research portfolio
 
-> Senior Research Fellow, Academic Scientist and Industry Fellow. Research in trustworthy AI, cybersecurity, digital twins, resilient critical infrastructure and human–AI collaboration.
+> Senior Research Fellow, Academic Scientist and Industry Fellow at the School of Science, Edith Cowan University (ECU), Perth, Western Australia. Research in trustworthy AI, agentic AI, cybersecurity, digital twins, industrial control systems, resilient cyber-physical systems and critical infrastructure, and human–AI collaboration.
 
 This public portfolio contains research summaries, publications, funded research, teaching, engagement and applied research capabilities. Individual publications link to their official publisher or DOI where available. Peer-reviewed publications, research manuscripts, and funded projects have different evidence and status; consult individual records to confirm their current publication and funding details. For bibliographic and article details, use the linked manuscript or publisher record.
 
@@ -47,6 +47,9 @@ This public portfolio contains research summaries, publications, funded research
 
 ## Academic profiles
 
+- [Edith Cowan University staff profile](https://www.ecu.edu.au/schools/science/staff/profiles/research-staff/post-doctoral-research-fellows/dr-ahmad-mohsin)
+- [ResearchGate](https://www.researchgate.net/profile/Ahmad-Mohsin-2)
+- [LinkedIn](https://au.linkedin.com/in/ahmadmohsin)
 - [ORCID](https://orcid.org/0000-0001-9023-0851)
 - [Google Scholar](https://scholar.google.com/citations?user=t8exO3cAAAAJ)
 - [GitHub](https://github.com/ahmadspm)
