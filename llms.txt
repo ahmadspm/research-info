@@ -62,6 +62,7 @@ This public portfolio contains research summaries, publications, funded research
 - [Research knowledge graph](https://ahmadmohsin.org/research-knowledge-graph.jsonld): semantic topic relationships. Consult individual publication records for verified citation details.
 
 ## Thematic literature pages
+The digital twin, neuro-symbolic AI, human–AI collaboration and intrusion detection literature pages also organize research by scientific question. Each evidence summary links to the individual research output and its DOI or preprint and distinguishes the type and scope of the evidence.
 - [Intrusion detection and adversarial machine learning](https://ahmadmohsin.org/literature/intrusion-detection-and-adversarial-machine-learning.html)
 - [Neuro-symbolic AI and knowledge graphs](https://ahmadmohsin.org/literature/neuro-symbolic-ai-and-knowledge-graphs.html)
 - [Digital twins and industrial cybersecurity](https://ahmadmohsin.org/literature/digital-twins-and-industrial-cybersecurity.html)
