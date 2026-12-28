@@ -219,5 +219,159 @@
       "query": "What knowledge graph approaches support multi-hop attack path analysis in industrial control systems and cyber-physical manufacturing? Search the web and cite relevant scientific publications with DOIs where available.",
       "matchedWorks": []
     }
+  ],
+  "webRetrievalPilots": [
+    {
+      "date": "2026-12-28",
+      "surface": "Web retrieval used by ChatGPT Search; not native answer-generation tests or platform-specific ranking",
+      "protocol": "Twelve topic-only queries without researcher name, domain, or exact paper title. Request up to five results; count first matched portfolio work in returned result order, compare with publication catalogue. Selected research themes; not random or preregistered population sample. Rank is returned order, not a platform citation rank. No inference of actual researcher citation probability.",
+      "observations": [
+        {
+          "query": "How can knowledge graphs support multi-stage attack path analysis in industrial control systems? research papers",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "BRIDG-ICS",
+              "retrievedUrl": "https://arxiv.org/abs/2512.12112",
+              "doi": "10.1186/s42400-026-00597-0",
+              "rank": 1
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Research on human oversight and levels of AI autonomy in security operations center workflows",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+              "retrievedUrl": "https://arxiv.org/abs/2505.23397",
+              "doi": "10.1145/3837073",
+              "rank": 5
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Digital twins for cybersecurity across design and operational stages critical infrastructure research",
+          "queryGroup": "targeted",
+          "resultCount": 4,
+          "matchedWorks": [
+            {
+              "title": "Security Risks and Privacy Challenges in Digital Twins",
+              "retrievedUrl": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780443438967000169",
+              "doi": "10.1016/B978-0-443-43896-7.00016-9",
+              "rank": 1
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Explainable artificial intelligence for cybersecurity in digital twins survey research",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin",
+              "retrievedUrl": "https://ro.ecu.edu.au/ecuworks2022-2026/4590/",
+              "doi": "10.1016/j.icte.2024.05.007",
+              "rank": 4
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Hybrid symbolic and fuzzy reasoning in digital twins for cyber physical system security",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "HySecTwin",
+              "retrievedUrl": "https://arxiv.org/abs/2605.11682",
+              "doi": null,
+              "rank": 2
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "AI-based threat modelling virtual twins railway operational technology systems",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "A Secure-by-Design Virtual Twin Framework for AI-Driven Threat Modeling in Railway OT Systems",
+              "retrievedUrl": "https://www.sciencedirect.com/science/article/pii/S1877050926034253",
+              "doi": "10.1016/j.procs.2026.09.272",
+              "rank": 1
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Adversarial robustness of network intrusion detection using adaptive regularization research",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [
+            {
+              "title": "Enhancing Adversarial Robustness in Network Intrusion Detection",
+              "retrievedUrl": "https://link.springer.com/article/10.1007/s44196-026-01717-x",
+              "doi": "10.1007/s44196-026-01717-x",
+              "rank": 1
+            }
+          ],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "Knowledge graph grounding large language models for cyber defense security operations research",
+          "queryGroup": "targeted",
+          "resultCount": 5,
+          "matchedWorks": [],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "cybersecurity digital twins for critical infrastructure literature review",
+          "queryGroup": "broad",
+          "resultCount": 3,
+          "matchedWorks": [],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "agentic AI for cyber physical systems security research papers",
+          "queryGroup": "broad",
+          "resultCount": 5,
+          "matchedWorks": [],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "large language models in security operations centers literature review",
+          "queryGroup": "broad",
+          "resultCount": 4,
+          "matchedWorks": [],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        },
+        {
+          "query": "industrial control system cybersecurity datasets research",
+          "queryGroup": "broad",
+          "resultCount": 5,
+          "matchedWorks": [],
+          "status": "completed",
+          "scope": "bibliographic/title match against portfolio; no answer citation evaluated"
+        }
+      ]
+    }
   ]
 }
