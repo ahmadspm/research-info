@@ -597,6 +597,22 @@
   ]
 }
 </script>
+<style>
+.funding-summary h3 { color: #173f68; margin: 1.6rem 0 .45rem; font-size: 1.15rem; }
+.funding-summary .funding-note { margin: .2rem 0 .75rem; color: #43576f; font-size: .92rem; }
+.funding-table-wrap { overflow-x: auto; max-width: 100%; border: 1px solid #dce6ef; border-radius: 9px; margin: .65rem 0 1.3rem; }
+.funding-table-wrap:focus-visible { outline: 2px solid #173f68; outline-offset: 3px; }
+.funding-table { width: 100%; border-collapse: collapse; font-size: .92rem; line-height: 1.45; }
+.funding-table th, .funding-table td { padding: .65rem .8rem; vertical-align: top; text-align: left; border-bottom: 1px solid #dce6ef; }
+.funding-table thead th { background: #eaf1f7; color: #173f68; font-weight: 650; }
+.funding-table tbody th { font-weight: 500; }
+.funding-table tbody tr:nth-child(even) { background: #f8fafc; }
+.funding-table tfoot { background: #eef4f9; font-weight: 700; color: #173f68; }
+.funding-table .funding-amount { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.funding-table tr:last-child > * { border-bottom: 0; }
+.funding-total { padding: .85rem 1rem; border: 1px solid #dce6ef; border-radius: 9px; background: #eef4f9; color: #173f68; }
+@media (max-width: 650px) { .funding-table { min-width: 570px; font-size: .86rem; } .funding-table th, .funding-table td { padding: .55rem .65rem; } }
+</style>
 </head>
 
 
@@ -629,12 +645,61 @@ Grants & Research Funding
 
 
 <p>
-I have led and contributed to funded research projects across Edith Cowan University, CSIRO, and national and international partnerships. This work focuses on trustworthy AI, cybersecurity, digital twins, critical infrastructure resilience, advanced manufacturing, and cyber-physical systems. For related methods and research evidence, explore the <a href="../expertise/">research expertise directory</a>.
+I have led and contributed to funded research projects and received research awards and doctoral scholarships with a cumulative project and award value of approximately AUD $1 million (AUD $934,699). My portfolio includes research grants and PhD funding supported by the ARC, CSIRO, AEMO, DFAT, the Australian Space Agency, ECU and industry partners. These initiatives advance <a href="../expertise/">cybersecurity, trustworthy AI, digital twins, critical infrastructure resilience, cyber-physical systems and advanced manufacturing</a>.
 </p>
 
 <section class="collaboration-cta" aria-labelledby="grants-collaborate">
   <div><h2 id="grants-collaborate">Joint research proposals</h2><p>I welcome collaborative competitive grant and industry-funded R&D proposals spanning secure energy systems, operational technology, trustworthy AI, and industrial digital twins.</p></div>
   <a class="button" href="contact.html">Discuss a joint proposal</a>
+</section>
+
+
+<section class="grant-section funding-summary" aria-labelledby="funding-summary-heading">
+  <h2 id="funding-summary-heading">Funding Summary</h2>
+    <h3>Research Grants and Funded Projects</h3>
+  <p class="funding-note">Includes the National Industry PhD project listed below.</p>
+  <div class="funding-table-wrap" role="region" aria-label="Research Grants and Funded Projects" tabindex="0">
+    <table class="funding-table" aria-label="Research Grants and Funded Projects">
+      <thead><tr><th scope="col">Project or award</th><th scope="col">Funding body</th><th scope="col">Period</th><th scope="col" class="funding-amount">Amount (AUD)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Roo-ver Lunar Mission — Cybersecurity</th><td>Australian Space Agency / ELO2</td><td>2024–2030</td><td class="funding-amount">$50,000</td></tr>
+        <tr><th scope="row">Data on the Move — Digital Twins and Trustworthy AI</th><td>ARC LIEF (LE27)</td><td>2027</td><td class="funding-amount">$60,000</td></tr>
+        <tr><th scope="row">Trusted Sovereign Monitor for EV Charging Systems</th><td>CSIRO–AEMO (AR-PST Stage 5)</td><td>2025–2026</td><td class="funding-amount">$163,367</td></tr>
+        <tr><th scope="row">Towards Resilient Factories — Digital Twins</th><td>ECU EMCR Stream 2</td><td>2026–2027</td><td class="funding-amount">$35,489</td></tr>
+        <tr><th scope="row">Maldives–Australia Cyber Resilience Fellowship</th><td>DFAT Australia Awards Fellowships</td><td>2025–2026</td><td class="funding-amount">$344,845</td></tr>
+        <tr><th scope="row">Next Generation Authentication Technologies</th><td>CSIRO</td><td>2026–2028</td><td class="funding-amount">$24,797</td></tr>
+        <tr><th scope="row">Industry 5.0 Context-Aware Security Threat Modelling</th><td>ECU School of Science</td><td>2025</td><td class="funding-amount">$9,693</td></tr>
+        <tr><th scope="row">ECU–ERAU Industry 5.0 Cybersecurity Collaboration</th><td>ECU School of Engineering</td><td>2026</td><td class="funding-amount">$5,000</td></tr>
+        <tr><th scope="row">Connecting Mining Data for Better Decisions (Industry PhD)</th><td>Australian Government / IMDEX</td><td>2026–2030</td><td class="funding-amount">$116,108</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row" colspan="3">Subtotal</th><td class="funding-amount">$809,299</td></tr></tfoot>
+    </table>
+  </div>
+    <h3>Earlier Research Grants and Scholarships</h3>
+  <p class="funding-note">Includes doctoral research funding, personal scholarship and research equipment awards.</p>
+  <div class="funding-table-wrap" role="region" aria-label="Earlier Research Grants and Scholarships" tabindex="0">
+    <table class="funding-table" aria-label="Earlier Research Grants and Scholarships">
+      <thead><tr><th scope="col">Project or award</th><th scope="col">Funding body</th><th scope="col">Period</th><th scope="col" class="funding-amount">Amount (AUD)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Higher Degree by Research Scholarship</th><td>ECU</td><td>2017–2021</td><td class="funding-amount">$98,000</td></tr>
+        <tr><th scope="row">APR–AMSI doctoral industry research project (total project cost)</th><td>APR–AMSI / Australian Government</td><td>2019</td><td class="funding-amount">$20,500</td></tr>
+        <tr><th scope="row">Strategic Research Fund grant</th><td>ECU</td><td>—</td><td class="funding-amount">$2,400</td></tr>
+        <tr><th scope="row">HDR research equipment grant</th><td>ECU</td><td>—</td><td class="funding-amount">$4,500</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row" colspan="3">Subtotal</th><td class="funding-amount">$125,400</td></tr></tfoot>
+    </table>
+  </div>
+  <p class="funding-total"><strong>Total cumulative project and award value: AUD $934,699</strong></p>
+  <h3>Funded Industry PhD Projects</h3>
+  <div class="funding-table-wrap" role="region" aria-label="Funded Industry PhD projects" tabindex="0">
+    <table class="funding-table" aria-label="Funded Industry PhD Projects">
+      <thead><tr><th scope="col">Project</th><th scope="col">Funding program and partner</th><th scope="col" class="funding-amount">Project value (AUD)</th><th scope="col">Funding summary</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="https://www.education.gov.au/download/21046/national-industry-phd-program-round-8-successful-projects/46673/document/pdf">Connecting Mining Data for Better Decisions</a></th><td>Australian Government National Industry PhD Program / IMDEX</td><td class="funding-amount">$116,108</td><td>Included in the $809,299 subtotal</td></tr>
+        <tr><th scope="row"><a href="https://www.ecu.edu.au/scholarships/details/csiro-industry-phd-iphd-scholarship2">Autonomous Vulnerability Assessment and Red Teaming for Operational Technology (OT)</a></th><td>CSIRO Industry PhD (iPhD) Program / Detack</td><td class="funding-amount"><a href="https://www.ecu.edu.au/schools/science/staff/profiles/senior-lecturers/dr-ahmed-ibrahim">$255,497</a></td><td>Project value listed separately; not included in the cumulative total</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <section class="grant-section" aria-labelledby="competitive-grants">
@@ -753,7 +818,7 @@ I have led and contributed to funded research projects across Edith Cowan Univer
 
 <section class="grant-section" aria-labelledby="collaborative-projects">
   <h2 id="collaborative-projects">Industry Collaboration and Government-Funded Grants</h2>
-  <p>Funded collaborative research projects include industry PhD grants delivered through university and industry partnerships. Funding amounts are listed separately from competitive research grants and included in the homepage total where specified.</p>
+  <p>Funded collaborative research projects include industry PhD grants delivered through university and industry partnerships. The funding summary above identifies which project values contribute to the cumulative total.</p>
   <article class="item grant-card">
     <h3>Connecting Mining Data for Better Decisions</h3>
     <p class="grant-details">
