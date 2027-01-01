@@ -43,21 +43,18 @@
 .home-page .home-impact-item:first-child { padding-left:0; }
 .home-page .home-impact-item strong { font-size:clamp(1.35rem,2.4vw,1.75rem); font-weight:700; }
 .home-page .home-impact-item span { font-size:.88rem; line-height:1.4; }
-.home-page .home-impact-funding { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,2fr); align-items:start; gap:.7rem; min-width:0; }
+.home-page .home-impact-funding { display:block; min-width:0; }
 .home-page .home-impact-funding > div { min-width:0; }
-.home-page .home-impact-breakdown { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:.65rem; padding-left:.7rem; border-left:1px solid #dfe7ef; }
-.home-page .home-impact-breakdown strong { font-size:clamp(1.15rem,2.1vw,1.5rem); line-height:1.25; min-height:clamp(1.6875rem,3vw,2.1875rem); white-space:nowrap; }
-.home-page .home-impact-breakdown span { font-size:.79rem; line-height:1.35; overflow-wrap:anywhere; }
+.home-page .home-impact-breakdown { display:grid; grid-template-columns:1fr; gap:.22rem; margin-top:.45rem; padding:0; border:0; }
+.home-page .home-impact-breakdown > div { display:grid; grid-template-columns: max-content minmax(0,1fr); align-items:baseline; gap:.38rem; }
+.home-page .home-impact-breakdown strong { display:inline; font-size:.84rem; line-height:1.35; font-weight:650; white-space:nowrap; }
+.home-page .home-impact-breakdown span { display:inline; font-size:.78rem; line-height:1.35; overflow-wrap:anywhere; }
 @media (min-width:761px) {
- .home-page .home-impact { grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,3fr); }
+ .home-page .home-impact { grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.6fr); }
 }
 @media (max-width:760px) {
  .home-page .home-impact { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 0; }
- .home-page .home-impact-funding { grid-template-columns:1fr; }
- .home-page .home-impact-breakdown { padding-left:0; padding-top:.5rem; border-left:0; border-top:1px solid #dfe7ef; }
- .home-page .home-impact-breakdown strong { min-height:0; }
 }
-@media (max-width:540px) { .home-page .home-impact-breakdown { grid-template-columns:1fr; gap:.55rem; } }
 .editorial-section { padding-block:2.25rem 1.8rem; border-bottom:1px solid #dfe7ef; }
 .editorial-heading { display:flex; justify-content:space-between; gap:.75rem 1.5rem; flex-wrap:wrap; align-items:baseline; margin-bottom:1.15rem; }
 .editorial-heading h2 { margin:0; font-size:clamp(1.5rem,2.6vw,1.95rem); letter-spacing:-.025em; line-height:1.22; color:#102542; }
