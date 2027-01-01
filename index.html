@@ -43,6 +43,11 @@
 .home-page .home-impact-item:first-child { padding-left:0; }
 .home-page .home-impact-item strong { font-size:clamp(1.35rem,2.4vw,1.75rem); font-weight:700; }
 .home-page .home-impact-item span { font-size:.88rem; line-height:1.4; }
+.home-page .home-impact-funding { min-width:0; }
+.home-page .home-impact-breakdown { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; margin-top:.65rem; padding-top:.6rem; border-top:1px solid #dfe7ef; }
+.home-page .home-impact-breakdown strong { font-size:1rem; line-height:1.25; }
+.home-page .home-impact-breakdown span { font-size:.75rem; line-height:1.35; overflow-wrap:anywhere; }
+@media (max-width:540px) { .home-page .home-impact-breakdown { grid-template-columns:1fr; gap:.55rem; } }
 .editorial-section { padding-block:2.25rem 1.8rem; border-bottom:1px solid #dfe7ef; }
 .editorial-heading { display:flex; justify-content:space-between; gap:.75rem 1.5rem; flex-wrap:wrap; align-items:baseline; margin-bottom:1.15rem; }
 .editorial-heading h2 { margin:0; font-size:clamp(1.5rem,2.6vw,1.95rem); letter-spacing:-.025em; line-height:1.22; color:#102542; }
@@ -215,7 +220,14 @@
       <div class="home-impact-item"><strong>800+</strong><span>Citations</span></div>
       <div class="home-impact-item"><strong>40</strong><span>Publications</span></div>
       <div class="home-impact-item"><strong>6</strong><span>PhD research projects</span></div>
-      <div class="home-impact-item"><strong>~AUD $1M</strong><span>Research Grants &amp; PhD Funding</span></div>
+      <div class="home-impact-item home-impact-funding">
+        <strong>~AUD $1M</strong>
+        <span>Research Grants &amp; PhD Funding</span>
+        <div class="home-impact-breakdown">
+          <div><strong>$809K+</strong><span>Funded Research Projects</span></div>
+          <div><strong>$125K+</strong><span>Earlier Grants &amp; Scholarships</span></div>
+        </div>
+      </div>
     </section>
 
     <section class="container editorial-section" aria-labelledby="focus-title">
