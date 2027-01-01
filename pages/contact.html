@@ -120,6 +120,13 @@ Contact | Dr Ahmad Mohsin
   ]
 }
 </script>
+<style>
+  .contact-options-with-qr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 1.5rem; }
+  .linkedin-contact-qr { justify-self: end; display: flex; flex-direction: column; align-items: center; gap: 0.25rem; color: #174b7a; text-decoration: none; font-size: 0.88rem; font-weight: 600; line-height: 1.45; text-align: center; }
+  .linkedin-contact-qr img { width: 148px; height: 148px; display: block; background: #fff; image-rendering: pixelated; }
+  .linkedin-contact-qr:hover span, .linkedin-contact-qr:focus-visible span { text-decoration: underline; }
+  @media (max-width: 580px) { .contact-options-with-qr { grid-template-columns: 1fr; row-gap: 0.75rem; } .linkedin-contact-qr { justify-self: center; margin: 0.25rem 0; } }
+</style>
 </head>
 
 
@@ -146,10 +153,16 @@ Enquiries are welcome regarding research collaboration, industry partnerships, R
 
 
 
-<section class="contact-options" aria-labelledby="direct-contact">
+<section class="contact-options contact-options-with-qr" aria-labelledby="direct-contact">
+<div class="direct-contact-details">
 <h2 id="direct-contact">Direct contact</h2>
 <p><a class="button" href="mailto:a.mohsin@ecu.edu.au?subject=Research%20collaboration%20inquiry">Email a.mohsin@ecu.edu.au</a></p>
 <p>Edith Cowan University, Centre for Securing Digital Futures · <a href="https://orcid.org/0000-0001-9023-0851">ORCID</a></p>
+</div>
+<a class="linkedin-contact-qr" href="https://au.linkedin.com/in/ahmadmohsin" target="_blank" rel="noopener noreferrer" aria-label="Connect with Dr Ahmad Mohsin on LinkedIn (opens in a new tab)">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASgAAAEoCAAAAADObDPFAAADYUlEQVR42u3dS2rDMBQFULt0/1tW5wHxfnJDwrmz5mf3IMHFVpR7XZLJDwJQoECBAgVKQIECBQoUKFACChQoUKBACShQoECBAgVKQIECBerT8hu94G5+8Are//r8Kh5vPXS+RpSpBwoUKFAC6lSPyvaMXY+p9qmoZ13B49PzNaJMPVCgQIESUKd7VNQ7ot7y2otee1DUt6LH1+HzNaJMPVCgQIECJad7VLd3raBXdfvRMqJMPVCgBBQoUF/ao65NX4ru111Bz1pGlKkHCpSAAgXqw3pUt79k15Fnrz9lr0ctI8rUAwUKlIAC9eYedR8+cPR9ve7fT52vEQUKFChQoEDJa914+v5Y9/t20/0PjChTDxQoUAIK1MNJ7x9Vvd9W7VlRT9odp3q8ap8zokw9UKBAgQIluxoT9YfsOu+oT2XXNdmH09QDJaBAgQL1bT2qe70p21+q+55nz7P6/xlRph4oUKBACahkwvt61d9vmfat6fWx6nUxI8rUAwUKFCgB9VSPqu4vUN3XoLoP5+792ddXe5sRZeqBAgUKFCjZ1ZXufa/pfuLT+4Xr0Odk+5QRZeqBAgUKFCip9qhsn6r2lDv5fLe/db8HaESZeqBAgQIloJJp/y5M9/fvsv0p+rxondTpfTqNKFCgQIECBUq6Paq6z0B1XVK211Tv41kfZeqBAgVKQIF6KOP1Ubte0t2HINuruvuCRo8bUaYeKFCgQAmoUz0q/UHJ3tPdh6C6r0G2F1ofZeqBAgUKlID6rx41vY8Wfc6pvlQ9vh5l6oECBQqUgComvX9Ute889bsv0/XiK+hnRpSpBwoUKFACKplj9/WiHnb6vl62d93D540oUw8UKFCgQMkm7etRUU7tS1Xdb7O734IRZeqBAgUKlIA63aO6vajbV+7i39nznO7HbkSBAgUKFChQ0u1RUY/JrodayX6UvT6V7VfT37ExokCBAgUKFCiZ9qhqpuuaso/vjreGrzOiTD1QoECBAiXv6lFRb6muQ+/ui3AbUaYeKFCgBBSoN/eo7n2x3X247ud1912o7ndgRIECBQoUKFAy7VHd6zlP/W5e9P7s8a0zN/VAgQIFSkB1a85iYESBAgUKFCgBBQoUKFCgQAkoUKBAgQIloECBAgUKFCgBBQoUKFDfmT8uDbdmHkwz1QAAAABJRU5ErkJggg==" width="148" height="148" alt="Scannable QR code for Dr Ahmad Mohsin's LinkedIn profile" decoding="async">
+  <span>Connect on LinkedIn</span>
+</a>
 </section>
 <h2 id="enquiry-form">Research enquiry form</h2>
 <p>If the form does not load, <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4dlwtzjK9uW6oxekW8Kwu_TzMiSK2Z0zmWRP3oWLZ8aIvNA/viewform">open it in a new page</a> or email me directly.</p>
